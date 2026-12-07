@@ -270,6 +270,28 @@ class RunWithKafkaTests(unittest.TestCase):
         self.assertEqual((final["kafka"]["queued"], final["kafka"]["acked"]), (500, 500))
         self.assertEqual(final["kafka"]["acks"], "all")
 
+    def test_key_field_sets_message_key_from_order_fields(self):
+        """키 미지정이면 key=None, region·user_id 지정이면 주문의 해당 값, health_check는 None이다."""
+        for field in ("", "region", "user_id"):
+            with self.subTest(field=field):
+                out, producer, _ = make()
+                run(self.config(PRODUCER_KAFKA_KEY_FIELD=field), None, io.StringIO(), out)
+                for _, value, kwargs in producer.produced:
+                    doc = json.loads(value) if value.endswith(b"}") else None
+                    key = kwargs.get("key")
+                    if not field or (doc and doc.get("event_name") == "health_check"):
+                        self.assertIsNone(key)
+                    elif doc:
+                        context = doc["context"]
+                        expected = context["network"]["region"] if field == "region" else context["user_id"]
+                        self.assertEqual(key, expected.encode())
+                    else:
+                        self.assertIsNotNone(key)  # 깨진 JSON 불량도 원래 주문의 키를 쓴다
+
+    def test_invalid_key_field_is_rejected(self):
+        with self.assertRaises(ValueError):
+            self.config(PRODUCER_KAFKA_KEY_FIELD="order_id")
+
     def test_sigint_finishes_enqueue_ack_and_flush_without_corrupting_counts(self):
         for stage in ("enqueue", "ack", "flush", "flush_remaining", "delivery_failure"):
             with self.subTest(stage=stage):

@@ -1,0 +1,123 @@
+{
+ "spark_run_id": "66743d19-07d2-44c7-9142-88d8f2280e38",
+ "generator_run_ids": [
+  "4289bdb00ded484d9bcc4763de9fddf9",
+  "467409a9a12c43d28e290f66d3ebcc7a"
+ ],
+ "t0": "2026-12-07 09:31:01.955",
+ "partitions": 3,
+ "input_by_partition": {
+  "0": 2288555,
+  "1": 1959752,
+  "2": 2251889
+ },
+ "input_share": {
+  "0": 0.3521,
+  "1": 0.3015,
+  "2": 0.3464
+ },
+ "segments": [
+  {
+   "label": "warmup",
+   "batches": 24,
+   "trigger_avg_ms": 2735,
+   "trigger_max_ms": 8651,
+   "input_share": {
+    "0": 0.3514,
+    "1": 0.3017,
+    "2": 0.3469
+   },
+   "backlog_max": {
+    "0": 0,
+    "1": 0,
+    "2": 0
+   },
+   "backlog_total_max": 0
+  },
+  {
+   "label": "step-8k",
+   "batches": 24,
+   "trigger_avg_ms": 2956,
+   "trigger_max_ms": 3689,
+   "input_share": {
+    "0": 0.3511,
+    "1": 0.3013,
+    "2": 0.3476
+   },
+   "backlog_max": {
+    "0": 0,
+    "1": 0,
+    "2": 0
+   },
+   "backlog_total_max": 0
+  },
+  {
+   "label": "step-9k",
+   "batches": 24,
+   "trigger_avg_ms": 3188,
+   "trigger_max_ms": 3570,
+   "input_share": {
+    "0": 0.3527,
+    "1": 0.3012,
+    "2": 0.3462
+   },
+   "backlog_max": {
+    "0": 0,
+    "1": 0,
+    "2": 0
+   },
+   "backlog_total_max": 0
+  },
+  {
+   "label": "step-10k",
+   "batches": 24,
+   "trigger_avg_ms": 3566,
+   "trigger_max_ms": 4255,
+   "input_share": {
+    "0": 0.3526,
+    "1": 0.3013,
+    "2": 0.3461
+   },
+   "backlog_max": {
+    "0": 0,
+    "1": 0,
+    "2": 0
+   },
+   "backlog_total_max": 0
+  },
+  {
+   "label": "step-11k",
+   "batches": 24,
+   "trigger_avg_ms": 3870,
+   "trigger_max_ms": 4563,
+   "input_share": {
+    "0": 0.3522,
+    "1": 0.3012,
+    "2": 0.3466
+   },
+   "backlog_max": {
+    "0": 0,
+    "1": 0,
+    "2": 0
+   },
+   "backlog_total_max": 0
+  },
+  {
+   "label": "step-12k",
+   "batches": 23,
+   "trigger_avg_ms": 4430,
+   "trigger_max_ms": 7763,
+   "input_share": {
+    "0": 0.3518,
+    "1": 0.3023,
+    "2": 0.3459
+   },
+   "backlog_max": {
+    "0": 3326,
+    "1": 2803,
+    "2": 3230
+   },
+   "backlog_total_max": 9359
+  }
+ ]
+}

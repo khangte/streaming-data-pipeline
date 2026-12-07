@@ -1,6 +1,6 @@
 """confluent-kafka 비동기 Producer로 직렬화된 페이로드를 그대로 전송한다.
 
-원본 bytes는 재직렬화하지 않고 LF 없이 메시지 값으로 보내며 key는 지정하지 않는다.
+원본 bytes는 재직렬화하지 않고 LF 없이 메시지 값으로 보낸다. key는 기본 미지정이며, 측정용으로 이벤트 필드를 key로 줄 수 있다.
 전송 성공은 큐 등록이 아니라 delivery 콜백의 성공(ACK)이다.
 실패(delivery 최종 실패·fatal 오류·큐 포화 시간 초과)는 KafkaOutputError(OSError)로 알려
 main.run이 기존 출력 오류와 같은 경로(종료 코드 1)로 처리하게 한다.
@@ -137,15 +137,19 @@ class KafkaOutput:
         self._producer.poll(timeout)
         self._check()
 
-    def send(self, payload: bytes, event_timestamp: str | None) -> None:
-        """payload를 그대로 큐에 등록한다. event_timestamp는 생성 → Kafka 지연 계산용이며 None이면 해석 불가로 센다."""
+    def send(self, payload: bytes, event_timestamp: str | None, key: bytes | None = None) -> None:
+        """payload를 그대로 큐에 등록한다. event_timestamp는 생성 → Kafka 지연 계산용이며 None이면 해석 불가로 센다.
+
+        key가 None이면 키 없이 보내 librdkafka 기본 분배를 따른다.
+        """
         self.generated += 1
         self._check()
         deadline = time.monotonic() + self.config.queue_full_timeout_sec
         on_delivery = partial(self._on_delivery, event_timestamp)
+        extra = {"key": key} if key is not None else {}  # 키 미지정 호출은 기존과 같게 둔다
         while True:
             try:
-                self._producer.produce(self.config.topic, payload, on_delivery=on_delivery)
+                self._producer.produce(self.config.topic, payload, on_delivery=on_delivery, **extra)
                 self.queued += 1
                 return
             except BufferError:

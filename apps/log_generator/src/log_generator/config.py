@@ -16,6 +16,8 @@ from dotenv import dotenv_values
 OUTPUTS = ("stdout", "file", "kafka")
 # librdkafka compression.type 중 허용하는 값. 오타로 인한 기동 후 오류를 설정 단계에서 막는다.
 COMPRESSIONS = ("none", "gzip", "snappy", "lz4", "zstd")
+# 메시지 키로 쓸 이벤트 필드. 빈 값은 키 미지정(기본). 파티션 편중 측정용(PRD 02 '파티션 수와 메시지 키 측정').
+KEY_FIELDS = ("", "region", "user_id")
 # 실행 디렉터리에 따라 다른 .env를 읽지 않도록 프로젝트 루트(src/log_generator의 4단계 위)를 기준으로 한다.
 # 컨테이너 /app/src/log_generator처럼 경로가 얕으면 루트가 없으므로 파일 없이 환경변수만 쓴다.
 _PARENTS = Path(__file__).resolve().parents
@@ -39,6 +41,7 @@ class KafkaConfig:
     delivery_timeout_ms: int
     queue_full_timeout_sec: int  # 로컬 큐가 가득 찼을 때 poll하며 기다리는 최대 시간
     flush_timeout_sec: int  # 종료 시 flush 최대 대기 시간
+    key_field: str = ""  # 메시지 키로 쓸 이벤트 필드. 빈 값이면 키를 지정하지 않는다
 
 
 @dataclass(frozen=True)
@@ -170,7 +173,11 @@ def load_config(environ: Mapping[str, str] | None = None) -> Config:
         delivery_timeout_ms=_int(env, "PRODUCER_KAFKA_DELIVERY_TIMEOUT_MS", minimum=1),
         queue_full_timeout_sec=_int(env, "PRODUCER_KAFKA_QUEUE_FULL_TIMEOUT_SEC", minimum=1),
         flush_timeout_sec=_int(env, "PRODUCER_KAFKA_FLUSH_TIMEOUT_SEC", minimum=1),
+        # 측정용 선택 키라 기존 .env와 호환되도록 없으면 키 미지정으로 둔다.
+        key_field=(env.get("PRODUCER_KAFKA_KEY_FIELD") or "").strip(),
     )
+    if kafka.key_field not in KEY_FIELDS:
+        raise ConfigError(f"PRODUCER_KAFKA_KEY_FIELD must be one of {KEY_FIELDS}: {kafka.key_field!r}")
     if output == "kafka" and compression not in COMPRESSIONS:
         raise ConfigError(f"PRODUCER_KAFKA_COMPRESSION must be one of {COMPRESSIONS}: {compression!r}")
 

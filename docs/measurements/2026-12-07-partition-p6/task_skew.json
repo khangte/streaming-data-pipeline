@@ -1,0 +1,3035 @@
+{
+ "stages": 432,
+ "tasks_per_stage": 6,
+ "max_over_median": {
+  "median": 1.12,
+  "p90": 1.34
+ },
+ "min_over_max_median": 0.66,
+ "rows": [
+  {
+   "stage": 863,
+   "name": "save at <unknown>:0",
+   "min_ms": 7.0,
+   "median_ms": 31.0,
+   "max_ms": 38.0
+  },
+  {
+   "stage": 859,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 18.0,
+   "median_ms": 21.0,
+   "max_ms": 22.0
+  },
+  {
+   "stage": 858,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 603.0,
+   "median_ms": 664.0,
+   "max_ms": 716.0
+  },
+  {
+   "stage": 857,
+   "name": "save at <unknown>:0",
+   "min_ms": 29.0,
+   "median_ms": 39.0,
+   "max_ms": 42.0
+  },
+  {
+   "stage": 853,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 36.0,
+   "median_ms": 91.0,
+   "max_ms": 101.0
+  },
+  {
+   "stage": 852,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 924.0,
+   "median_ms": 1070.0,
+   "max_ms": 1185.0
+  },
+  {
+   "stage": 851,
+   "name": "save at <unknown>:0",
+   "min_ms": 40.0,
+   "median_ms": 68.0,
+   "max_ms": 91.0
+  },
+  {
+   "stage": 847,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 56.0,
+   "median_ms": 83.0,
+   "max_ms": 97.0
+  },
+  {
+   "stage": 846,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 1148.0,
+   "median_ms": 1403.0,
+   "max_ms": 1551.0
+  },
+  {
+   "stage": 845,
+   "name": "save at <unknown>:0",
+   "min_ms": 27.0,
+   "median_ms": 55.0,
+   "max_ms": 56.0
+  },
+  {
+   "stage": 841,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 59.0,
+   "median_ms": 68.0,
+   "max_ms": 75.0
+  },
+  {
+   "stage": 840,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 1007.0,
+   "median_ms": 1183.0,
+   "max_ms": 1295.0
+  },
+  {
+   "stage": 839,
+   "name": "save at <unknown>:0",
+   "min_ms": 43.0,
+   "median_ms": 56.0,
+   "max_ms": 60.0
+  },
+  {
+   "stage": 835,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 79.0,
+   "median_ms": 89.0,
+   "max_ms": 109.0
+  },
+  {
+   "stage": 834,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 875.0,
+   "median_ms": 1070.0,
+   "max_ms": 1211.0
+  },
+  {
+   "stage": 833,
+   "name": "save at <unknown>:0",
+   "min_ms": 40.0,
+   "median_ms": 79.0,
+   "max_ms": 98.0
+  },
+  {
+   "stage": 829,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 39.0,
+   "median_ms": 60.0,
+   "max_ms": 63.0
+  },
+  {
+   "stage": 828,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 723.0,
+   "median_ms": 993.0,
+   "max_ms": 1080.0
+  },
+  {
+   "stage": 827,
+   "name": "save at <unknown>:0",
+   "min_ms": 48.0,
+   "median_ms": 142.0,
+   "max_ms": 161.0
+  },
+  {
+   "stage": 823,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 35.0,
+   "median_ms": 54.0,
+   "max_ms": 66.0
+  },
+  {
+   "stage": 822,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 662.0,
+   "median_ms": 936.0,
+   "max_ms": 1102.0
+  },
+  {
+   "stage": 821,
+   "name": "save at <unknown>:0",
+   "min_ms": 20.0,
+   "median_ms": 43.0,
+   "max_ms": 49.0
+  },
+  {
+   "stage": 817,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 57.0,
+   "median_ms": 72.0,
+   "max_ms": 73.0
+  },
+  {
+   "stage": 816,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 933.0,
+   "median_ms": 1090.0,
+   "max_ms": 1185.0
+  },
+  {
+   "stage": 815,
+   "name": "save at <unknown>:0",
+   "min_ms": 25.0,
+   "median_ms": 50.0,
+   "max_ms": 62.0
+  },
+  {
+   "stage": 811,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 125.0,
+   "median_ms": 145.0,
+   "max_ms": 171.0
+  },
+  {
+   "stage": 810,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 781.0,
+   "median_ms": 809.0,
+   "max_ms": 1027.0
+  },
+  {
+   "stage": 809,
+   "name": "save at <unknown>:0",
+   "min_ms": 40.0,
+   "median_ms": 53.0,
+   "max_ms": 55.0
+  },
+  {
+   "stage": 805,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 46.0,
+   "median_ms": 129.0,
+   "max_ms": 215.0
+  },
+  {
+   "stage": 804,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 1020.0,
+   "median_ms": 1102.0,
+   "max_ms": 1175.0
+  },
+  {
+   "stage": 803,
+   "name": "save at <unknown>:0",
+   "min_ms": 36.0,
+   "median_ms": 50.0,
+   "max_ms": 64.0
+  },
+  {
+   "stage": 799,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 47.0,
+   "median_ms": 53.0,
+   "max_ms": 61.0
+  },
+  {
+   "stage": 798,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 799.0,
+   "median_ms": 918.0,
+   "max_ms": 995.0
+  },
+  {
+   "stage": 797,
+   "name": "save at <unknown>:0",
+   "min_ms": 31.0,
+   "median_ms": 71.0,
+   "max_ms": 84.0
+  },
+  {
+   "stage": 793,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 74.0,
+   "median_ms": 123.0,
+   "max_ms": 132.0
+  },
+  {
+   "stage": 792,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 840.0,
+   "median_ms": 936.0,
+   "max_ms": 1149.0
+  },
+  {
+   "stage": 791,
+   "name": "save at <unknown>:0",
+   "min_ms": 40.0,
+   "median_ms": 51.0,
+   "max_ms": 70.0
+  },
+  {
+   "stage": 787,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 40.0,
+   "median_ms": 91.0,
+   "max_ms": 117.0
+  },
+  {
+   "stage": 786,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 799.0,
+   "median_ms": 890.0,
+   "max_ms": 959.0
+  },
+  {
+   "stage": 785,
+   "name": "save at <unknown>:0",
+   "min_ms": 72.0,
+   "median_ms": 101.0,
+   "max_ms": 129.0
+  },
+  {
+   "stage": 781,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 70.0,
+   "median_ms": 97.0,
+   "max_ms": 113.0
+  },
+  {
+   "stage": 780,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 889.0,
+   "median_ms": 1092.0,
+   "max_ms": 1174.0
+  },
+  {
+   "stage": 779,
+   "name": "save at <unknown>:0",
+   "min_ms": 36.0,
+   "median_ms": 54.0,
+   "max_ms": 67.0
+  },
+  {
+   "stage": 775,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 62.0,
+   "median_ms": 95.0,
+   "max_ms": 101.0
+  },
+  {
+   "stage": 774,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 781.0,
+   "median_ms": 970.0,
+   "max_ms": 1011.0
+  },
+  {
+   "stage": 773,
+   "name": "save at <unknown>:0",
+   "min_ms": 41.0,
+   "median_ms": 53.0,
+   "max_ms": 60.0
+  },
+  {
+   "stage": 769,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 53.0,
+   "median_ms": 67.0,
+   "max_ms": 74.0
+  },
+  {
+   "stage": 768,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 737.0,
+   "median_ms": 922.0,
+   "max_ms": 1017.0
+  },
+  {
+   "stage": 767,
+   "name": "save at <unknown>:0",
+   "min_ms": 44.0,
+   "median_ms": 48.0,
+   "max_ms": 56.0
+  },
+  {
+   "stage": 763,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 46.0,
+   "median_ms": 105.0,
+   "max_ms": 131.0
+  },
+  {
+   "stage": 762,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 942.0,
+   "median_ms": 1056.0,
+   "max_ms": 1219.0
+  },
+  {
+   "stage": 761,
+   "name": "save at <unknown>:0",
+   "min_ms": 33.0,
+   "median_ms": 39.0,
+   "max_ms": 40.0
+  },
+  {
+   "stage": 757,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 54.0,
+   "median_ms": 61.0,
+   "max_ms": 68.0
+  },
+  {
+   "stage": 756,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 828.0,
+   "median_ms": 899.0,
+   "max_ms": 944.0
+  },
+  {
+   "stage": 755,
+   "name": "save at <unknown>:0",
+   "min_ms": 42.0,
+   "median_ms": 67.0,
+   "max_ms": 79.0
+  },
+  {
+   "stage": 751,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 74.0,
+   "median_ms": 102.0,
+   "max_ms": 110.0
+  },
+  {
+   "stage": 750,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 805.0,
+   "median_ms": 837.0,
+   "max_ms": 923.0
+  },
+  {
+   "stage": 749,
+   "name": "save at <unknown>:0",
+   "min_ms": 35.0,
+   "median_ms": 52.0,
+   "max_ms": 56.0
+  },
+  {
+   "stage": 745,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 57.0,
+   "median_ms": 64.0,
+   "max_ms": 71.0
+  },
+  {
+   "stage": 744,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 829.0,
+   "median_ms": 1324.0,
+   "max_ms": 1689.0
+  },
+  {
+   "stage": 743,
+   "name": "save at <unknown>:0",
+   "min_ms": 130.0,
+   "median_ms": 143.0,
+   "max_ms": 155.0
+  },
+  {
+   "stage": 739,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 58.0,
+   "median_ms": 66.0,
+   "max_ms": 69.0
+  },
+  {
+   "stage": 738,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 802.0,
+   "median_ms": 1099.0,
+   "max_ms": 1128.0
+  },
+  {
+   "stage": 737,
+   "name": "save at <unknown>:0",
+   "min_ms": 29.0,
+   "median_ms": 48.0,
+   "max_ms": 65.0
+  },
+  {
+   "stage": 733,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 48.0,
+   "median_ms": 62.0,
+   "max_ms": 71.0
+  },
+  {
+   "stage": 732,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 904.0,
+   "median_ms": 1228.0,
+   "max_ms": 1620.0
+  },
+  {
+   "stage": 731,
+   "name": "save at <unknown>:0",
+   "min_ms": 51.0,
+   "median_ms": 61.0,
+   "max_ms": 66.0
+  },
+  {
+   "stage": 727,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 58.0,
+   "median_ms": 65.0,
+   "max_ms": 79.0
+  },
+  {
+   "stage": 726,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 737.0,
+   "median_ms": 986.0,
+   "max_ms": 1054.0
+  },
+  {
+   "stage": 725,
+   "name": "save at <unknown>:0",
+   "min_ms": 26.0,
+   "median_ms": 55.0,
+   "max_ms": 61.0
+  },
+  {
+   "stage": 721,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 65.0,
+   "median_ms": 133.0,
+   "max_ms": 203.0
+  },
+  {
+   "stage": 720,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 1211.0,
+   "median_ms": 1714.0,
+   "max_ms": 1887.0
+  },
+  {
+   "stage": 719,
+   "name": "save at <unknown>:0",
+   "min_ms": 21.0,
+   "median_ms": 52.0,
+   "max_ms": 58.0
+  },
+  {
+   "stage": 715,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 61.0,
+   "median_ms": 94.0,
+   "max_ms": 106.0
+  },
+  {
+   "stage": 714,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 698.0,
+   "median_ms": 852.0,
+   "max_ms": 877.0
+  },
+  {
+   "stage": 713,
+   "name": "save at <unknown>:0",
+   "min_ms": 37.0,
+   "median_ms": 43.0,
+   "max_ms": 48.0
+  },
+  {
+   "stage": 709,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 71.0,
+   "median_ms": 106.0,
+   "max_ms": 120.0
+  },
+  {
+   "stage": 708,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 734.0,
+   "median_ms": 851.0,
+   "max_ms": 978.0
+  },
+  {
+   "stage": 707,
+   "name": "save at <unknown>:0",
+   "min_ms": 35.0,
+   "median_ms": 39.0,
+   "max_ms": 49.0
+  },
+  {
+   "stage": 703,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 55.0,
+   "median_ms": 85.0,
+   "max_ms": 101.0
+  },
+  {
+   "stage": 702,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 672.0,
+   "median_ms": 825.0,
+   "max_ms": 906.0
+  },
+  {
+   "stage": 701,
+   "name": "save at <unknown>:0",
+   "min_ms": 42.0,
+   "median_ms": 57.0,
+   "max_ms": 58.0
+  },
+  {
+   "stage": 697,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 71.0,
+   "median_ms": 96.0,
+   "max_ms": 102.0
+  },
+  {
+   "stage": 696,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 859.0,
+   "median_ms": 945.0,
+   "max_ms": 1032.0
+  },
+  {
+   "stage": 695,
+   "name": "save at <unknown>:0",
+   "min_ms": 33.0,
+   "median_ms": 39.0,
+   "max_ms": 47.0
+  },
+  {
+   "stage": 691,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 65.0,
+   "median_ms": 83.0,
+   "max_ms": 98.0
+  },
+  {
+   "stage": 690,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 713.0,
+   "median_ms": 811.0,
+   "max_ms": 997.0
+  },
+  {
+   "stage": 689,
+   "name": "save at <unknown>:0",
+   "min_ms": 30.0,
+   "median_ms": 35.0,
+   "max_ms": 38.0
+  },
+  {
+   "stage": 685,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 53.0,
+   "median_ms": 62.0,
+   "max_ms": 73.0
+  },
+  {
+   "stage": 684,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 674.0,
+   "median_ms": 895.0,
+   "max_ms": 995.0
+  },
+  {
+   "stage": 683,
+   "name": "save at <unknown>:0",
+   "min_ms": 49.0,
+   "median_ms": 52.0,
+   "max_ms": 56.0
+  },
+  {
+   "stage": 679,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 42.0,
+   "median_ms": 87.0,
+   "max_ms": 88.0
+  },
+  {
+   "stage": 678,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 776.0,
+   "median_ms": 876.0,
+   "max_ms": 914.0
+  },
+  {
+   "stage": 677,
+   "name": "save at <unknown>:0",
+   "min_ms": 46.0,
+   "median_ms": 79.0,
+   "max_ms": 108.0
+  },
+  {
+   "stage": 673,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 37.0,
+   "median_ms": 55.0,
+   "max_ms": 59.0
+  },
+  {
+   "stage": 672,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 696.0,
+   "median_ms": 857.0,
+   "max_ms": 1072.0
+  },
+  {
+   "stage": 671,
+   "name": "save at <unknown>:0",
+   "min_ms": 21.0,
+   "median_ms": 46.0,
+   "max_ms": 51.0
+  },
+  {
+   "stage": 667,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 60.0,
+   "median_ms": 97.0,
+   "max_ms": 101.0
+  },
+  {
+   "stage": 666,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 784.0,
+   "median_ms": 828.0,
+   "max_ms": 962.0
+  },
+  {
+   "stage": 665,
+   "name": "save at <unknown>:0",
+   "min_ms": 31.0,
+   "median_ms": 37.0,
+   "max_ms": 52.0
+  },
+  {
+   "stage": 661,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 70.0,
+   "median_ms": 78.0,
+   "max_ms": 112.0
+  },
+  {
+   "stage": 660,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 700.0,
+   "median_ms": 823.0,
+   "max_ms": 982.0
+  },
+  {
+   "stage": 659,
+   "name": "save at <unknown>:0",
+   "min_ms": 37.0,
+   "median_ms": 46.0,
+   "max_ms": 50.0
+  },
+  {
+   "stage": 655,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 55.0,
+   "median_ms": 101.0,
+   "max_ms": 123.0
+  },
+  {
+   "stage": 654,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 760.0,
+   "median_ms": 997.0,
+   "max_ms": 1027.0
+  },
+  {
+   "stage": 653,
+   "name": "save at <unknown>:0",
+   "min_ms": 36.0,
+   "median_ms": 50.0,
+   "max_ms": 54.0
+  },
+  {
+   "stage": 649,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 69.0,
+   "median_ms": 85.0,
+   "max_ms": 102.0
+  },
+  {
+   "stage": 648,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 805.0,
+   "median_ms": 914.0,
+   "max_ms": 1001.0
+  },
+  {
+   "stage": 647,
+   "name": "save at <unknown>:0",
+   "min_ms": 37.0,
+   "median_ms": 50.0,
+   "max_ms": 51.0
+  },
+  {
+   "stage": 643,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 35.0,
+   "median_ms": 91.0,
+   "max_ms": 110.0
+  },
+  {
+   "stage": 642,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 753.0,
+   "median_ms": 820.0,
+   "max_ms": 922.0
+  },
+  {
+   "stage": 641,
+   "name": "save at <unknown>:0",
+   "min_ms": 35.0,
+   "median_ms": 45.0,
+   "max_ms": 64.0
+  },
+  {
+   "stage": 637,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 39.0,
+   "median_ms": 83.0,
+   "max_ms": 117.0
+  },
+  {
+   "stage": 636,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 676.0,
+   "median_ms": 832.0,
+   "max_ms": 993.0
+  },
+  {
+   "stage": 635,
+   "name": "save at <unknown>:0",
+   "min_ms": 48.0,
+   "median_ms": 65.0,
+   "max_ms": 77.0
+  },
+  {
+   "stage": 631,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 39.0,
+   "median_ms": 66.0,
+   "max_ms": 68.0
+  },
+  {
+   "stage": 630,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 607.0,
+   "median_ms": 825.0,
+   "max_ms": 866.0
+  },
+  {
+   "stage": 629,
+   "name": "save at <unknown>:0",
+   "min_ms": 23.0,
+   "median_ms": 48.0,
+   "max_ms": 50.0
+  },
+  {
+   "stage": 625,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 73.0,
+   "median_ms": 93.0,
+   "max_ms": 105.0
+  },
+  {
+   "stage": 624,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 627.0,
+   "median_ms": 825.0,
+   "max_ms": 920.0
+  },
+  {
+   "stage": 623,
+   "name": "save at <unknown>:0",
+   "min_ms": 40.0,
+   "median_ms": 44.0,
+   "max_ms": 51.0
+  },
+  {
+   "stage": 619,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 31.0,
+   "median_ms": 56.0,
+   "max_ms": 97.0
+  },
+  {
+   "stage": 618,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 649.0,
+   "median_ms": 828.0,
+   "max_ms": 913.0
+  },
+  {
+   "stage": 617,
+   "name": "save at <unknown>:0",
+   "min_ms": 27.0,
+   "median_ms": 46.0,
+   "max_ms": 47.0
+  },
+  {
+   "stage": 613,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 30.0,
+   "median_ms": 97.0,
+   "max_ms": 149.0
+  },
+  {
+   "stage": 612,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 834.0,
+   "median_ms": 987.0,
+   "max_ms": 1272.0
+  },
+  {
+   "stage": 611,
+   "name": "save at <unknown>:0",
+   "min_ms": 25.0,
+   "median_ms": 51.0,
+   "max_ms": 62.0
+  },
+  {
+   "stage": 607,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 53.0,
+   "median_ms": 72.0,
+   "max_ms": 75.0
+  },
+  {
+   "stage": 606,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 751.0,
+   "median_ms": 883.0,
+   "max_ms": 927.0
+  },
+  {
+   "stage": 605,
+   "name": "save at <unknown>:0",
+   "min_ms": 24.0,
+   "median_ms": 46.0,
+   "max_ms": 52.0
+  },
+  {
+   "stage": 601,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 54.0,
+   "median_ms": 118.0,
+   "max_ms": 132.0
+  },
+  {
+   "stage": 600,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 688.0,
+   "median_ms": 984.0,
+   "max_ms": 1101.0
+  },
+  {
+   "stage": 599,
+   "name": "save at <unknown>:0",
+   "min_ms": 64.0,
+   "median_ms": 94.0,
+   "max_ms": 114.0
+  },
+  {
+   "stage": 595,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 59.0,
+   "median_ms": 98.0,
+   "max_ms": 102.0
+  },
+  {
+   "stage": 594,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 646.0,
+   "median_ms": 744.0,
+   "max_ms": 876.0
+  },
+  {
+   "stage": 593,
+   "name": "save at <unknown>:0",
+   "min_ms": 53.0,
+   "median_ms": 65.0,
+   "max_ms": 78.0
+  },
+  {
+   "stage": 589,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 44.0,
+   "median_ms": 142.0,
+   "max_ms": 226.0
+  },
+  {
+   "stage": 588,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 747.0,
+   "median_ms": 885.0,
+   "max_ms": 934.0
+  },
+  {
+   "stage": 587,
+   "name": "save at <unknown>:0",
+   "min_ms": 24.0,
+   "median_ms": 47.0,
+   "max_ms": 49.0
+  },
+  {
+   "stage": 583,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 70.0,
+   "median_ms": 81.0,
+   "max_ms": 99.0
+  },
+  {
+   "stage": 582,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 672.0,
+   "median_ms": 829.0,
+   "max_ms": 941.0
+  },
+  {
+   "stage": 581,
+   "name": "save at <unknown>:0",
+   "min_ms": 33.0,
+   "median_ms": 48.0,
+   "max_ms": 63.0
+  },
+  {
+   "stage": 577,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 71.0,
+   "median_ms": 84.0,
+   "max_ms": 91.0
+  },
+  {
+   "stage": 576,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 651.0,
+   "median_ms": 968.0,
+   "max_ms": 1058.0
+  },
+  {
+   "stage": 575,
+   "name": "save at <unknown>:0",
+   "min_ms": 40.0,
+   "median_ms": 48.0,
+   "max_ms": 53.0
+  },
+  {
+   "stage": 571,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 47.0,
+   "median_ms": 59.0,
+   "max_ms": 72.0
+  },
+  {
+   "stage": 570,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 816.0,
+   "median_ms": 918.0,
+   "max_ms": 1099.0
+  },
+  {
+   "stage": 569,
+   "name": "save at <unknown>:0",
+   "min_ms": 34.0,
+   "median_ms": 38.0,
+   "max_ms": 47.0
+  },
+  {
+   "stage": 565,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 41.0,
+   "median_ms": 47.0,
+   "max_ms": 55.0
+  },
+  {
+   "stage": 564,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 668.0,
+   "median_ms": 706.0,
+   "max_ms": 895.0
+  },
+  {
+   "stage": 563,
+   "name": "save at <unknown>:0",
+   "min_ms": 30.0,
+   "median_ms": 44.0,
+   "max_ms": 54.0
+  },
+  {
+   "stage": 559,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 57.0,
+   "median_ms": 68.0,
+   "max_ms": 97.0
+  },
+  {
+   "stage": 558,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 625.0,
+   "median_ms": 687.0,
+   "max_ms": 755.0
+  },
+  {
+   "stage": 557,
+   "name": "save at <unknown>:0",
+   "min_ms": 25.0,
+   "median_ms": 51.0,
+   "max_ms": 63.0
+  },
+  {
+   "stage": 553,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 43.0,
+   "median_ms": 54.0,
+   "max_ms": 79.0
+  },
+  {
+   "stage": 552,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 654.0,
+   "median_ms": 804.0,
+   "max_ms": 873.0
+  },
+  {
+   "stage": 551,
+   "name": "save at <unknown>:0",
+   "min_ms": 40.0,
+   "median_ms": 58.0,
+   "max_ms": 70.0
+  },
+  {
+   "stage": 547,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 77.0,
+   "median_ms": 97.0,
+   "max_ms": 99.0
+  },
+  {
+   "stage": 546,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 719.0,
+   "median_ms": 806.0,
+   "max_ms": 1000.0
+  },
+  {
+   "stage": 545,
+   "name": "save at <unknown>:0",
+   "min_ms": 38.0,
+   "median_ms": 48.0,
+   "max_ms": 50.0
+  },
+  {
+   "stage": 541,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 51.0,
+   "median_ms": 56.0,
+   "max_ms": 59.0
+  },
+  {
+   "stage": 540,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 734.0,
+   "median_ms": 806.0,
+   "max_ms": 837.0
+  },
+  {
+   "stage": 539,
+   "name": "save at <unknown>:0",
+   "min_ms": 34.0,
+   "median_ms": 44.0,
+   "max_ms": 51.0
+  },
+  {
+   "stage": 535,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 60.0,
+   "median_ms": 64.0,
+   "max_ms": 67.0
+  },
+  {
+   "stage": 534,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 603.0,
+   "median_ms": 734.0,
+   "max_ms": 811.0
+  },
+  {
+   "stage": 533,
+   "name": "save at <unknown>:0",
+   "min_ms": 28.0,
+   "median_ms": 43.0,
+   "max_ms": 46.0
+  },
+  {
+   "stage": 529,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 72.0,
+   "median_ms": 83.0,
+   "max_ms": 111.0
+  },
+  {
+   "stage": 528,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 680.0,
+   "median_ms": 971.0,
+   "max_ms": 1024.0
+  },
+  {
+   "stage": 527,
+   "name": "save at <unknown>:0",
+   "min_ms": 26.0,
+   "median_ms": 36.0,
+   "max_ms": 41.0
+  },
+  {
+   "stage": 523,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 39.0,
+   "median_ms": 89.0,
+   "max_ms": 94.0
+  },
+  {
+   "stage": 522,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 622.0,
+   "median_ms": 713.0,
+   "max_ms": 787.0
+  },
+  {
+   "stage": 521,
+   "name": "save at <unknown>:0",
+   "min_ms": 25.0,
+   "median_ms": 37.0,
+   "max_ms": 40.0
+  },
+  {
+   "stage": 517,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 57.0,
+   "median_ms": 70.0,
+   "max_ms": 103.0
+  },
+  {
+   "stage": 516,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 620.0,
+   "median_ms": 779.0,
+   "max_ms": 889.0
+  },
+  {
+   "stage": 515,
+   "name": "save at <unknown>:0",
+   "min_ms": 42.0,
+   "median_ms": 61.0,
+   "max_ms": 67.0
+  },
+  {
+   "stage": 511,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 35.0,
+   "median_ms": 81.0,
+   "max_ms": 87.0
+  },
+  {
+   "stage": 510,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 716.0,
+   "median_ms": 752.0,
+   "max_ms": 794.0
+  },
+  {
+   "stage": 509,
+   "name": "save at <unknown>:0",
+   "min_ms": 36.0,
+   "median_ms": 84.0,
+   "max_ms": 91.0
+  },
+  {
+   "stage": 505,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 38.0,
+   "median_ms": 76.0,
+   "max_ms": 124.0
+  },
+  {
+   "stage": 504,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 663.0,
+   "median_ms": 736.0,
+   "max_ms": 963.0
+  },
+  {
+   "stage": 503,
+   "name": "save at <unknown>:0",
+   "min_ms": 25.0,
+   "median_ms": 39.0,
+   "max_ms": 47.0
+  },
+  {
+   "stage": 499,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 45.0,
+   "median_ms": 101.0,
+   "max_ms": 106.0
+  },
+  {
+   "stage": 498,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 589.0,
+   "median_ms": 773.0,
+   "max_ms": 918.0
+  },
+  {
+   "stage": 497,
+   "name": "save at <unknown>:0",
+   "min_ms": 26.0,
+   "median_ms": 39.0,
+   "max_ms": 46.0
+  },
+  {
+   "stage": 493,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 33.0,
+   "median_ms": 89.0,
+   "max_ms": 111.0
+  },
+  {
+   "stage": 492,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 555.0,
+   "median_ms": 765.0,
+   "max_ms": 856.0
+  },
+  {
+   "stage": 491,
+   "name": "save at <unknown>:0",
+   "min_ms": 26.0,
+   "median_ms": 44.0,
+   "max_ms": 54.0
+  },
+  {
+   "stage": 487,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 59.0,
+   "median_ms": 107.0,
+   "max_ms": 130.0
+  },
+  {
+   "stage": 486,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 608.0,
+   "median_ms": 778.0,
+   "max_ms": 910.0
+  },
+  {
+   "stage": 485,
+   "name": "save at <unknown>:0",
+   "min_ms": 38.0,
+   "median_ms": 41.0,
+   "max_ms": 42.0
+  },
+  {
+   "stage": 481,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 63.0,
+   "median_ms": 73.0,
+   "max_ms": 78.0
+  },
+  {
+   "stage": 480,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 681.0,
+   "median_ms": 842.0,
+   "max_ms": 926.0
+  },
+  {
+   "stage": 479,
+   "name": "save at <unknown>:0",
+   "min_ms": 29.0,
+   "median_ms": 44.0,
+   "max_ms": 50.0
+  },
+  {
+   "stage": 475,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 47.0,
+   "median_ms": 79.0,
+   "max_ms": 109.0
+  },
+  {
+   "stage": 474,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 570.0,
+   "median_ms": 710.0,
+   "max_ms": 753.0
+  },
+  {
+   "stage": 473,
+   "name": "save at <unknown>:0",
+   "min_ms": 15.0,
+   "median_ms": 47.0,
+   "max_ms": 59.0
+  },
+  {
+   "stage": 469,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 37.0,
+   "median_ms": 81.0,
+   "max_ms": 88.0
+  },
+  {
+   "stage": 468,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 640.0,
+   "median_ms": 715.0,
+   "max_ms": 893.0
+  },
+  {
+   "stage": 467,
+   "name": "save at <unknown>:0",
+   "min_ms": 35.0,
+   "median_ms": 85.0,
+   "max_ms": 91.0
+  },
+  {
+   "stage": 463,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 47.0,
+   "median_ms": 128.0,
+   "max_ms": 129.0
+  },
+  {
+   "stage": 462,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 648.0,
+   "median_ms": 776.0,
+   "max_ms": 846.0
+  },
+  {
+   "stage": 461,
+   "name": "save at <unknown>:0",
+   "min_ms": 27.0,
+   "median_ms": 52.0,
+   "max_ms": 60.0
+  },
+  {
+   "stage": 457,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 40.0,
+   "median_ms": 88.0,
+   "max_ms": 129.0
+  },
+  {
+   "stage": 456,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 647.0,
+   "median_ms": 827.0,
+   "max_ms": 867.0
+  },
+  {
+   "stage": 455,
+   "name": "save at <unknown>:0",
+   "min_ms": 18.0,
+   "median_ms": 32.0,
+   "max_ms": 44.0
+  },
+  {
+   "stage": 451,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 63.0,
+   "median_ms": 120.0,
+   "max_ms": 142.0
+  },
+  {
+   "stage": 450,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 672.0,
+   "median_ms": 788.0,
+   "max_ms": 818.0
+  },
+  {
+   "stage": 449,
+   "name": "save at <unknown>:0",
+   "min_ms": 33.0,
+   "median_ms": 46.0,
+   "max_ms": 53.0
+  },
+  {
+   "stage": 445,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 50.0,
+   "median_ms": 89.0,
+   "max_ms": 120.0
+  },
+  {
+   "stage": 444,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 660.0,
+   "median_ms": 831.0,
+   "max_ms": 1001.0
+  },
+  {
+   "stage": 443,
+   "name": "save at <unknown>:0",
+   "min_ms": 27.0,
+   "median_ms": 35.0,
+   "max_ms": 45.0
+  },
+  {
+   "stage": 439,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 57.0,
+   "median_ms": 84.0,
+   "max_ms": 90.0
+  },
+  {
+   "stage": 438,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 664.0,
+   "median_ms": 765.0,
+   "max_ms": 816.0
+  },
+  {
+   "stage": 437,
+   "name": "save at <unknown>:0",
+   "min_ms": 28.0,
+   "median_ms": 32.0,
+   "max_ms": 39.0
+  },
+  {
+   "stage": 433,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 49.0,
+   "median_ms": 63.0,
+   "max_ms": 71.0
+  },
+  {
+   "stage": 432,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 664.0,
+   "median_ms": 741.0,
+   "max_ms": 911.0
+  },
+  {
+   "stage": 431,
+   "name": "save at <unknown>:0",
+   "min_ms": 30.0,
+   "median_ms": 38.0,
+   "max_ms": 52.0
+  },
+  {
+   "stage": 427,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 44.0,
+   "median_ms": 53.0,
+   "max_ms": 55.0
+  },
+  {
+   "stage": 426,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 557.0,
+   "median_ms": 790.0,
+   "max_ms": 1127.0
+  },
+  {
+   "stage": 425,
+   "name": "save at <unknown>:0",
+   "min_ms": 34.0,
+   "median_ms": 43.0,
+   "max_ms": 66.0
+  },
+  {
+   "stage": 421,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 53.0,
+   "median_ms": 54.0,
+   "max_ms": 57.0
+  },
+  {
+   "stage": 420,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 644.0,
+   "median_ms": 705.0,
+   "max_ms": 724.0
+  },
+  {
+   "stage": 419,
+   "name": "save at <unknown>:0",
+   "min_ms": 33.0,
+   "median_ms": 39.0,
+   "max_ms": 59.0
+  },
+  {
+   "stage": 415,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 42.0,
+   "median_ms": 53.0,
+   "max_ms": 60.0
+  },
+  {
+   "stage": 414,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 549.0,
+   "median_ms": 659.0,
+   "max_ms": 718.0
+  },
+  {
+   "stage": 413,
+   "name": "save at <unknown>:0",
+   "min_ms": 17.0,
+   "median_ms": 29.0,
+   "max_ms": 38.0
+  },
+  {
+   "stage": 409,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 40.0,
+   "median_ms": 50.0,
+   "max_ms": 54.0
+  },
+  {
+   "stage": 408,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 568.0,
+   "median_ms": 664.0,
+   "max_ms": 897.0
+  },
+  {
+   "stage": 407,
+   "name": "save at <unknown>:0",
+   "min_ms": 23.0,
+   "median_ms": 38.0,
+   "max_ms": 39.0
+  },
+  {
+   "stage": 403,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 49.0,
+   "median_ms": 63.0,
+   "max_ms": 74.0
+  },
+  {
+   "stage": 402,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 667.0,
+   "median_ms": 790.0,
+   "max_ms": 908.0
+  },
+  {
+   "stage": 401,
+   "name": "save at <unknown>:0",
+   "min_ms": 33.0,
+   "median_ms": 59.0,
+   "max_ms": 65.0
+  },
+  {
+   "stage": 397,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 34.0,
+   "median_ms": 65.0,
+   "max_ms": 72.0
+  },
+  {
+   "stage": 396,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 710.0,
+   "median_ms": 889.0,
+   "max_ms": 913.0
+  },
+  {
+   "stage": 395,
+   "name": "save at <unknown>:0",
+   "min_ms": 35.0,
+   "median_ms": 38.0,
+   "max_ms": 41.0
+  },
+  {
+   "stage": 391,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 39.0,
+   "median_ms": 56.0,
+   "max_ms": 59.0
+  },
+  {
+   "stage": 390,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 636.0,
+   "median_ms": 735.0,
+   "max_ms": 758.0
+  },
+  {
+   "stage": 389,
+   "name": "save at <unknown>:0",
+   "min_ms": 24.0,
+   "median_ms": 33.0,
+   "max_ms": 44.0
+  },
+  {
+   "stage": 385,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 49.0,
+   "median_ms": 73.0,
+   "max_ms": 102.0
+  },
+  {
+   "stage": 384,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 631.0,
+   "median_ms": 725.0,
+   "max_ms": 983.0
+  },
+  {
+   "stage": 383,
+   "name": "save at <unknown>:0",
+   "min_ms": 31.0,
+   "median_ms": 44.0,
+   "max_ms": 52.0
+  },
+  {
+   "stage": 379,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 53.0,
+   "median_ms": 56.0,
+   "max_ms": 64.0
+  },
+  {
+   "stage": 378,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 547.0,
+   "median_ms": 638.0,
+   "max_ms": 700.0
+  },
+  {
+   "stage": 377,
+   "name": "save at <unknown>:0",
+   "min_ms": 30.0,
+   "median_ms": 38.0,
+   "max_ms": 40.0
+  },
+  {
+   "stage": 373,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 46.0,
+   "median_ms": 77.0,
+   "max_ms": 88.0
+  },
+  {
+   "stage": 372,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 592.0,
+   "median_ms": 680.0,
+   "max_ms": 796.0
+  },
+  {
+   "stage": 371,
+   "name": "save at <unknown>:0",
+   "min_ms": 25.0,
+   "median_ms": 36.0,
+   "max_ms": 42.0
+  },
+  {
+   "stage": 367,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 30.0,
+   "median_ms": 81.0,
+   "max_ms": 89.0
+  },
+  {
+   "stage": 366,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 547.0,
+   "median_ms": 616.0,
+   "max_ms": 645.0
+  },
+  {
+   "stage": 365,
+   "name": "save at <unknown>:0",
+   "min_ms": 22.0,
+   "median_ms": 37.0,
+   "max_ms": 39.0
+  },
+  {
+   "stage": 361,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 38.0,
+   "median_ms": 106.0,
+   "max_ms": 121.0
+  },
+  {
+   "stage": 360,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 762.0,
+   "median_ms": 856.0,
+   "max_ms": 1030.0
+  },
+  {
+   "stage": 359,
+   "name": "save at <unknown>:0",
+   "min_ms": 25.0,
+   "median_ms": 40.0,
+   "max_ms": 46.0
+  },
+  {
+   "stage": 355,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 51.0,
+   "median_ms": 79.0,
+   "max_ms": 84.0
+  },
+  {
+   "stage": 354,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 539.0,
+   "median_ms": 655.0,
+   "max_ms": 708.0
+  },
+  {
+   "stage": 353,
+   "name": "save at <unknown>:0",
+   "min_ms": 20.0,
+   "median_ms": 43.0,
+   "max_ms": 56.0
+  },
+  {
+   "stage": 349,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 38.0,
+   "median_ms": 52.0,
+   "max_ms": 58.0
+  },
+  {
+   "stage": 348,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 578.0,
+   "median_ms": 699.0,
+   "max_ms": 759.0
+  },
+  {
+   "stage": 347,
+   "name": "save at <unknown>:0",
+   "min_ms": 29.0,
+   "median_ms": 35.0,
+   "max_ms": 49.0
+  },
+  {
+   "stage": 343,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 34.0,
+   "median_ms": 59.0,
+   "max_ms": 61.0
+  },
+  {
+   "stage": 342,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 529.0,
+   "median_ms": 597.0,
+   "max_ms": 807.0
+  },
+  {
+   "stage": 341,
+   "name": "save at <unknown>:0",
+   "min_ms": 27.0,
+   "median_ms": 34.0,
+   "max_ms": 45.0
+  },
+  {
+   "stage": 337,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 71.0,
+   "median_ms": 91.0,
+   "max_ms": 105.0
+  },
+  {
+   "stage": 336,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 562.0,
+   "median_ms": 761.0,
+   "max_ms": 815.0
+  },
+  {
+   "stage": 335,
+   "name": "save at <unknown>:0",
+   "min_ms": 26.0,
+   "median_ms": 37.0,
+   "max_ms": 49.0
+  },
+  {
+   "stage": 331,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 44.0,
+   "median_ms": 55.0,
+   "max_ms": 64.0
+  },
+  {
+   "stage": 330,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 550.0,
+   "median_ms": 648.0,
+   "max_ms": 680.0
+  },
+  {
+   "stage": 329,
+   "name": "save at <unknown>:0",
+   "min_ms": 25.0,
+   "median_ms": 42.0,
+   "max_ms": 50.0
+  },
+  {
+   "stage": 325,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 50.0,
+   "median_ms": 86.0,
+   "max_ms": 88.0
+  },
+  {
+   "stage": 324,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 546.0,
+   "median_ms": 722.0,
+   "max_ms": 779.0
+  },
+  {
+   "stage": 323,
+   "name": "save at <unknown>:0",
+   "min_ms": 18.0,
+   "median_ms": 30.0,
+   "max_ms": 51.0
+  },
+  {
+   "stage": 319,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 45.0,
+   "median_ms": 108.0,
+   "max_ms": 108.0
+  },
+  {
+   "stage": 318,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 919.0,
+   "median_ms": 1096.0,
+   "max_ms": 1248.0
+  },
+  {
+   "stage": 317,
+   "name": "save at <unknown>:0",
+   "min_ms": 40.0,
+   "median_ms": 58.0,
+   "max_ms": 59.0
+  },
+  {
+   "stage": 313,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 62.0,
+   "median_ms": 97.0,
+   "max_ms": 99.0
+  },
+  {
+   "stage": 312,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 628.0,
+   "median_ms": 831.0,
+   "max_ms": 906.0
+  },
+  {
+   "stage": 311,
+   "name": "save at <unknown>:0",
+   "min_ms": 21.0,
+   "median_ms": 34.0,
+   "max_ms": 43.0
+  },
+  {
+   "stage": 307,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 42.0,
+   "median_ms": 58.0,
+   "max_ms": 61.0
+  },
+  {
+   "stage": 306,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 650.0,
+   "median_ms": 819.0,
+   "max_ms": 874.0
+  },
+  {
+   "stage": 305,
+   "name": "save at <unknown>:0",
+   "min_ms": 33.0,
+   "median_ms": 41.0,
+   "max_ms": 47.0
+  },
+  {
+   "stage": 301,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 51.0,
+   "median_ms": 59.0,
+   "max_ms": 63.0
+  },
+  {
+   "stage": 300,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 674.0,
+   "median_ms": 770.0,
+   "max_ms": 865.0
+  },
+  {
+   "stage": 299,
+   "name": "save at <unknown>:0",
+   "min_ms": 23.0,
+   "median_ms": 44.0,
+   "max_ms": 57.0
+  },
+  {
+   "stage": 295,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 58.0,
+   "median_ms": 62.0,
+   "max_ms": 69.0
+  },
+  {
+   "stage": 294,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 648.0,
+   "median_ms": 751.0,
+   "max_ms": 813.0
+  },
+  {
+   "stage": 293,
+   "name": "save at <unknown>:0",
+   "min_ms": 44.0,
+   "median_ms": 72.0,
+   "max_ms": 114.0
+  },
+  {
+   "stage": 289,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 38.0,
+   "median_ms": 107.0,
+   "max_ms": 130.0
+  },
+  {
+   "stage": 288,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 650.0,
+   "median_ms": 828.0,
+   "max_ms": 834.0
+  },
+  {
+   "stage": 287,
+   "name": "save at <unknown>:0",
+   "min_ms": 25.0,
+   "median_ms": 30.0,
+   "max_ms": 34.0
+  },
+  {
+   "stage": 283,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 41.0,
+   "median_ms": 84.0,
+   "max_ms": 97.0
+  },
+  {
+   "stage": 282,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 547.0,
+   "median_ms": 729.0,
+   "max_ms": 779.0
+  },
+  {
+   "stage": 281,
+   "name": "save at <unknown>:0",
+   "min_ms": 23.0,
+   "median_ms": 52.0,
+   "max_ms": 55.0
+  },
+  {
+   "stage": 277,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 45.0,
+   "median_ms": 62.0,
+   "max_ms": 75.0
+  },
+  {
+   "stage": 276,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 530.0,
+   "median_ms": 848.0,
+   "max_ms": 986.0
+  },
+  {
+   "stage": 275,
+   "name": "save at <unknown>:0",
+   "min_ms": 17.0,
+   "median_ms": 40.0,
+   "max_ms": 43.0
+  },
+  {
+   "stage": 271,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 35.0,
+   "median_ms": 64.0,
+   "max_ms": 77.0
+  },
+  {
+   "stage": 270,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 602.0,
+   "median_ms": 743.0,
+   "max_ms": 903.0
+  },
+  {
+   "stage": 269,
+   "name": "save at <unknown>:0",
+   "min_ms": 43.0,
+   "median_ms": 57.0,
+   "max_ms": 63.0
+  },
+  {
+   "stage": 265,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 93.0,
+   "median_ms": 119.0,
+   "max_ms": 137.0
+  },
+  {
+   "stage": 264,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 573.0,
+   "median_ms": 638.0,
+   "max_ms": 764.0
+  },
+  {
+   "stage": 263,
+   "name": "save at <unknown>:0",
+   "min_ms": 44.0,
+   "median_ms": 62.0,
+   "max_ms": 72.0
+  },
+  {
+   "stage": 259,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 58.0,
+   "median_ms": 67.0,
+   "max_ms": 70.0
+  },
+  {
+   "stage": 258,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 513.0,
+   "median_ms": 636.0,
+   "max_ms": 671.0
+  },
+  {
+   "stage": 257,
+   "name": "save at <unknown>:0",
+   "min_ms": 52.0,
+   "median_ms": 58.0,
+   "max_ms": 61.0
+  },
+  {
+   "stage": 253,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 86.0,
+   "median_ms": 108.0,
+   "max_ms": 133.0
+  },
+  {
+   "stage": 252,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 709.0,
+   "median_ms": 769.0,
+   "max_ms": 917.0
+  },
+  {
+   "stage": 251,
+   "name": "save at <unknown>:0",
+   "min_ms": 29.0,
+   "median_ms": 74.0,
+   "max_ms": 77.0
+  },
+  {
+   "stage": 247,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 60.0,
+   "median_ms": 92.0,
+   "max_ms": 103.0
+  },
+  {
+   "stage": 246,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 571.0,
+   "median_ms": 643.0,
+   "max_ms": 749.0
+  },
+  {
+   "stage": 245,
+   "name": "save at <unknown>:0",
+   "min_ms": 15.0,
+   "median_ms": 31.0,
+   "max_ms": 32.0
+  },
+  {
+   "stage": 241,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 55.0,
+   "median_ms": 73.0,
+   "max_ms": 77.0
+  },
+  {
+   "stage": 240,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 526.0,
+   "median_ms": 713.0,
+   "max_ms": 830.0
+  },
+  {
+   "stage": 239,
+   "name": "save at <unknown>:0",
+   "min_ms": 21.0,
+   "median_ms": 44.0,
+   "max_ms": 48.0
+  },
+  {
+   "stage": 235,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 73.0,
+   "median_ms": 95.0,
+   "max_ms": 101.0
+  },
+  {
+   "stage": 234,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 544.0,
+   "median_ms": 842.0,
+   "max_ms": 977.0
+  },
+  {
+   "stage": 233,
+   "name": "save at <unknown>:0",
+   "min_ms": 23.0,
+   "median_ms": 31.0,
+   "max_ms": 35.0
+  },
+  {
+   "stage": 229,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 47.0,
+   "median_ms": 59.0,
+   "max_ms": 68.0
+  },
+  {
+   "stage": 228,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 538.0,
+   "median_ms": 643.0,
+   "max_ms": 825.0
+  },
+  {
+   "stage": 227,
+   "name": "save at <unknown>:0",
+   "min_ms": 24.0,
+   "median_ms": 45.0,
+   "max_ms": 52.0
+  },
+  {
+   "stage": 223,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 42.0,
+   "median_ms": 62.0,
+   "max_ms": 126.0
+  },
+  {
+   "stage": 222,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 497.0,
+   "median_ms": 641.0,
+   "max_ms": 671.0
+  },
+  {
+   "stage": 221,
+   "name": "save at <unknown>:0",
+   "min_ms": 33.0,
+   "median_ms": 42.0,
+   "max_ms": 47.0
+  },
+  {
+   "stage": 217,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 60.0,
+   "median_ms": 72.0,
+   "max_ms": 78.0
+  },
+  {
+   "stage": 216,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 539.0,
+   "median_ms": 699.0,
+   "max_ms": 814.0
+  },
+  {
+   "stage": 215,
+   "name": "save at <unknown>:0",
+   "min_ms": 34.0,
+   "median_ms": 40.0,
+   "max_ms": 45.0
+  },
+  {
+   "stage": 211,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 44.0,
+   "median_ms": 86.0,
+   "max_ms": 129.0
+  },
+  {
+   "stage": 210,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 577.0,
+   "median_ms": 814.0,
+   "max_ms": 901.0
+  },
+  {
+   "stage": 209,
+   "name": "save at <unknown>:0",
+   "min_ms": 27.0,
+   "median_ms": 41.0,
+   "max_ms": 45.0
+  },
+  {
+   "stage": 205,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 71.0,
+   "median_ms": 77.0,
+   "max_ms": 98.0
+  },
+  {
+   "stage": 204,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 594.0,
+   "median_ms": 852.0,
+   "max_ms": 987.0
+  },
+  {
+   "stage": 203,
+   "name": "save at <unknown>:0",
+   "min_ms": 30.0,
+   "median_ms": 35.0,
+   "max_ms": 37.0
+  },
+  {
+   "stage": 199,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 57.0,
+   "median_ms": 94.0,
+   "max_ms": 98.0
+  },
+  {
+   "stage": 198,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 527.0,
+   "median_ms": 698.0,
+   "max_ms": 868.0
+  },
+  {
+   "stage": 197,
+   "name": "save at <unknown>:0",
+   "min_ms": 30.0,
+   "median_ms": 34.0,
+   "max_ms": 35.0
+  },
+  {
+   "stage": 193,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 65.0,
+   "median_ms": 96.0,
+   "max_ms": 167.0
+  },
+  {
+   "stage": 192,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 520.0,
+   "median_ms": 722.0,
+   "max_ms": 826.0
+  },
+  {
+   "stage": 191,
+   "name": "save at <unknown>:0",
+   "min_ms": 28.0,
+   "median_ms": 38.0,
+   "max_ms": 38.0
+  },
+  {
+   "stage": 187,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 47.0,
+   "median_ms": 94.0,
+   "max_ms": 94.0
+  },
+  {
+   "stage": 186,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 613.0,
+   "median_ms": 650.0,
+   "max_ms": 704.0
+  },
+  {
+   "stage": 185,
+   "name": "save at <unknown>:0",
+   "min_ms": 27.0,
+   "median_ms": 41.0,
+   "max_ms": 43.0
+  },
+  {
+   "stage": 181,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 46.0,
+   "median_ms": 93.0,
+   "max_ms": 138.0
+  },
+  {
+   "stage": 180,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 516.0,
+   "median_ms": 687.0,
+   "max_ms": 861.0
+  },
+  {
+   "stage": 179,
+   "name": "save at <unknown>:0",
+   "min_ms": 29.0,
+   "median_ms": 33.0,
+   "max_ms": 35.0
+  },
+  {
+   "stage": 175,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 52.0,
+   "median_ms": 56.0,
+   "max_ms": 61.0
+  },
+  {
+   "stage": 174,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 557.0,
+   "median_ms": 711.0,
+   "max_ms": 763.0
+  },
+  {
+   "stage": 173,
+   "name": "save at <unknown>:0",
+   "min_ms": 22.0,
+   "median_ms": 39.0,
+   "max_ms": 45.0
+  },
+  {
+   "stage": 169,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 51.0,
+   "median_ms": 61.0,
+   "max_ms": 69.0
+  },
+  {
+   "stage": 168,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 685.0,
+   "median_ms": 951.0,
+   "max_ms": 1109.0
+  },
+  {
+   "stage": 167,
+   "name": "save at <unknown>:0",
+   "min_ms": 24.0,
+   "median_ms": 45.0,
+   "max_ms": 48.0
+  },
+  {
+   "stage": 163,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 41.0,
+   "median_ms": 54.0,
+   "max_ms": 58.0
+  },
+  {
+   "stage": 162,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 604.0,
+   "median_ms": 715.0,
+   "max_ms": 794.0
+  },
+  {
+   "stage": 161,
+   "name": "save at <unknown>:0",
+   "min_ms": 30.0,
+   "median_ms": 35.0,
+   "max_ms": 38.0
+  },
+  {
+   "stage": 157,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 39.0,
+   "median_ms": 94.0,
+   "max_ms": 105.0
+  },
+  {
+   "stage": 156,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 678.0,
+   "median_ms": 727.0,
+   "max_ms": 747.0
+  },
+  {
+   "stage": 155,
+   "name": "save at <unknown>:0",
+   "min_ms": 25.0,
+   "median_ms": 45.0,
+   "max_ms": 62.0
+  },
+  {
+   "stage": 151,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 39.0,
+   "median_ms": 63.0,
+   "max_ms": 67.0
+  },
+  {
+   "stage": 150,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 597.0,
+   "median_ms": 703.0,
+   "max_ms": 761.0
+  },
+  {
+   "stage": 149,
+   "name": "save at <unknown>:0",
+   "min_ms": 22.0,
+   "median_ms": 35.0,
+   "max_ms": 37.0
+  },
+  {
+   "stage": 145,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 37.0,
+   "median_ms": 50.0,
+   "max_ms": 54.0
+  },
+  {
+   "stage": 144,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 548.0,
+   "median_ms": 643.0,
+   "max_ms": 871.0
+  },
+  {
+   "stage": 143,
+   "name": "save at <unknown>:0",
+   "min_ms": 14.0,
+   "median_ms": 46.0,
+   "max_ms": 46.0
+  },
+  {
+   "stage": 139,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 34.0,
+   "median_ms": 45.0,
+   "max_ms": 53.0
+  },
+  {
+   "stage": 138,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 464.0,
+   "median_ms": 562.0,
+   "max_ms": 637.0
+  },
+  {
+   "stage": 137,
+   "name": "save at <unknown>:0",
+   "min_ms": 22.0,
+   "median_ms": 31.0,
+   "max_ms": 31.0
+  },
+  {
+   "stage": 133,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 30.0,
+   "median_ms": 38.0,
+   "max_ms": 41.0
+  },
+  {
+   "stage": 132,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 358.0,
+   "median_ms": 437.0,
+   "max_ms": 601.0
+  },
+  {
+   "stage": 131,
+   "name": "save at <unknown>:0",
+   "min_ms": 21.0,
+   "median_ms": 75.0,
+   "max_ms": 120.0
+  },
+  {
+   "stage": 127,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 36.0,
+   "median_ms": 50.0,
+   "max_ms": 56.0
+  },
+  {
+   "stage": 126,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 367.0,
+   "median_ms": 391.0,
+   "max_ms": 431.0
+  },
+  {
+   "stage": 125,
+   "name": "save at <unknown>:0",
+   "min_ms": 16.0,
+   "median_ms": 27.0,
+   "max_ms": 36.0
+  },
+  {
+   "stage": 121,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 34.0,
+   "median_ms": 35.0,
+   "max_ms": 37.0
+  },
+  {
+   "stage": 120,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 381.0,
+   "median_ms": 470.0,
+   "max_ms": 543.0
+  },
+  {
+   "stage": 119,
+   "name": "save at <unknown>:0",
+   "min_ms": 17.0,
+   "median_ms": 28.0,
+   "max_ms": 35.0
+  },
+  {
+   "stage": 115,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 33.0,
+   "median_ms": 44.0,
+   "max_ms": 45.0
+  },
+  {
+   "stage": 114,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 319.0,
+   "median_ms": 480.0,
+   "max_ms": 509.0
+  },
+  {
+   "stage": 113,
+   "name": "save at <unknown>:0",
+   "min_ms": 15.0,
+   "median_ms": 38.0,
+   "max_ms": 48.0
+  },
+  {
+   "stage": 109,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 33.0,
+   "median_ms": 39.0,
+   "max_ms": 42.0
+  },
+  {
+   "stage": 108,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 372.0,
+   "median_ms": 625.0,
+   "max_ms": 657.0
+  },
+  {
+   "stage": 107,
+   "name": "save at <unknown>:0",
+   "min_ms": 15.0,
+   "median_ms": 36.0,
+   "max_ms": 43.0
+  },
+  {
+   "stage": 103,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 30.0,
+   "median_ms": 43.0,
+   "max_ms": 45.0
+  },
+  {
+   "stage": 102,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 398.0,
+   "median_ms": 423.0,
+   "max_ms": 487.0
+  },
+  {
+   "stage": 101,
+   "name": "save at <unknown>:0",
+   "min_ms": 17.0,
+   "median_ms": 46.0,
+   "max_ms": 47.0
+  },
+  {
+   "stage": 97,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 31.0,
+   "median_ms": 44.0,
+   "max_ms": 44.0
+  },
+  {
+   "stage": 96,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 333.0,
+   "median_ms": 540.0,
+   "max_ms": 558.0
+  },
+  {
+   "stage": 95,
+   "name": "save at <unknown>:0",
+   "min_ms": 23.0,
+   "median_ms": 27.0,
+   "max_ms": 30.0
+  },
+  {
+   "stage": 91,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 34.0,
+   "median_ms": 37.0,
+   "max_ms": 40.0
+  },
+  {
+   "stage": 90,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 346.0,
+   "median_ms": 378.0,
+   "max_ms": 479.0
+  },
+  {
+   "stage": 89,
+   "name": "save at <unknown>:0",
+   "min_ms": 35.0,
+   "median_ms": 49.0,
+   "max_ms": 61.0
+  },
+  {
+   "stage": 85,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 32.0,
+   "median_ms": 43.0,
+   "max_ms": 48.0
+  },
+  {
+   "stage": 84,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 374.0,
+   "median_ms": 475.0,
+   "max_ms": 532.0
+  },
+  {
+   "stage": 83,
+   "name": "save at <unknown>:0",
+   "min_ms": 12.0,
+   "median_ms": 40.0,
+   "max_ms": 45.0
+  },
+  {
+   "stage": 79,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 29.0,
+   "median_ms": 46.0,
+   "max_ms": 47.0
+  },
+  {
+   "stage": 78,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 385.0,
+   "median_ms": 466.0,
+   "max_ms": 588.0
+  },
+  {
+   "stage": 77,
+   "name": "save at <unknown>:0",
+   "min_ms": 22.0,
+   "median_ms": 35.0,
+   "max_ms": 38.0
+  },
+  {
+   "stage": 73,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 33.0,
+   "median_ms": 42.0,
+   "max_ms": 46.0
+  },
+  {
+   "stage": 72,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 377.0,
+   "median_ms": 444.0,
+   "max_ms": 528.0
+  },
+  {
+   "stage": 71,
+   "name": "save at <unknown>:0",
+   "min_ms": 20.0,
+   "median_ms": 34.0,
+   "max_ms": 38.0
+  },
+  {
+   "stage": 67,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 49.0,
+   "median_ms": 172.0,
+   "max_ms": 178.0
+  },
+  {
+   "stage": 66,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 330.0,
+   "median_ms": 389.0,
+   "max_ms": 510.0
+  },
+  {
+   "stage": 65,
+   "name": "save at <unknown>:0",
+   "min_ms": 12.0,
+   "median_ms": 35.0,
+   "max_ms": 71.0
+  },
+  {
+   "stage": 61,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 30.0,
+   "median_ms": 53.0,
+   "max_ms": 58.0
+  },
+  {
+   "stage": 60,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 380.0,
+   "median_ms": 493.0,
+   "max_ms": 555.0
+  },
+  {
+   "stage": 59,
+   "name": "save at <unknown>:0",
+   "min_ms": 15.0,
+   "median_ms": 39.0,
+   "max_ms": 40.0
+  },
+  {
+   "stage": 55,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 29.0,
+   "median_ms": 55.0,
+   "max_ms": 56.0
+  },
+  {
+   "stage": 54,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 325.0,
+   "median_ms": 445.0,
+   "max_ms": 464.0
+  },
+  {
+   "stage": 53,
+   "name": "save at <unknown>:0",
+   "min_ms": 16.0,
+   "median_ms": 49.0,
+   "max_ms": 66.0
+  },
+  {
+   "stage": 49,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 31.0,
+   "median_ms": 41.0,
+   "max_ms": 51.0
+  },
+  {
+   "stage": 48,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 385.0,
+   "median_ms": 456.0,
+   "max_ms": 556.0
+  },
+  {
+   "stage": 47,
+   "name": "save at NativeMethodAccessorImpl.java:0",
+   "min_ms": 24.0,
+   "median_ms": 40.0,
+   "max_ms": 44.0
+  },
+  {
+   "stage": 43,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 46.0,
+   "median_ms": 51.0,
+   "max_ms": 53.0
+  },
+  {
+   "stage": 42,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 387.0,
+   "median_ms": 412.0,
+   "max_ms": 447.0
+  },
+  {
+   "stage": 41,
+   "name": "save at NativeMethodAccessorImpl.java:0",
+   "min_ms": 49.0,
+   "median_ms": 56.0,
+   "max_ms": 61.0
+  },
+  {
+   "stage": 37,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 37.0,
+   "median_ms": 43.0,
+   "max_ms": 46.0
+  },
+  {
+   "stage": 36,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 463.0,
+   "median_ms": 522.0,
+   "max_ms": 564.0
+  },
+  {
+   "stage": 35,
+   "name": "save at NativeMethodAccessorImpl.java:0",
+   "min_ms": 27.0,
+   "median_ms": 40.0,
+   "max_ms": 46.0
+  },
+  {
+   "stage": 31,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 29.0,
+   "median_ms": 51.0,
+   "max_ms": 52.0
+  },
+  {
+   "stage": 30,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 369.0,
+   "median_ms": 531.0,
+   "max_ms": 641.0
+  },
+  {
+   "stage": 29,
+   "name": "save at NativeMethodAccessorImpl.java:0",
+   "min_ms": 16.0,
+   "median_ms": 52.0,
+   "max_ms": 70.0
+  },
+  {
+   "stage": 25,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 55.0,
+   "median_ms": 64.0,
+   "max_ms": 73.0
+  },
+  {
+   "stage": 24,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 425.0,
+   "median_ms": 542.0,
+   "max_ms": 717.0
+  },
+  {
+   "stage": 23,
+   "name": "save at NativeMethodAccessorImpl.java:0",
+   "min_ms": 36.0,
+   "median_ms": 64.0,
+   "max_ms": 67.0
+  },
+  {
+   "stage": 19,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 40.0,
+   "median_ms": 51.0,
+   "max_ms": 73.0
+  },
+  {
+   "stage": 18,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 379.0,
+   "median_ms": 456.0,
+   "max_ms": 531.0
+  },
+  {
+   "stage": 17,
+   "name": "save at NativeMethodAccessorImpl.java:0",
+   "min_ms": 25.0,
+   "median_ms": 71.0,
+   "max_ms": 79.0
+  },
+  {
+   "stage": 13,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 64.0,
+   "median_ms": 83.0,
+   "max_ms": 88.0
+  },
+  {
+   "stage": 12,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 542.0,
+   "median_ms": 624.0,
+   "max_ms": 761.0
+  },
+  {
+   "stage": 11,
+   "name": "save at NativeMethodAccessorImpl.java:0",
+   "min_ms": 44.0,
+   "median_ms": 108.0,
+   "max_ms": 113.0
+  },
+  {
+   "stage": 7,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 142.0,
+   "median_ms": 225.0,
+   "max_ms": 230.0
+  },
+  {
+   "stage": 6,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 1216.0,
+   "median_ms": 1323.0,
+   "max_ms": 1350.0
+  },
+  {
+   "stage": 5,
+   "name": "save at NativeMethodAccessorImpl.java:0",
+   "min_ms": 34.0,
+   "median_ms": 170.0,
+   "max_ms": 174.0
+  },
+  {
+   "stage": 1,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 133.0,
+   "median_ms": 491.0,
+   "max_ms": 492.0
+  },
+  {
+   "stage": 0,
+   "name": "call at /opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/cli",
+   "min_ms": 678.0,
+   "median_ms": 3769.0,
+   "max_ms": 3769.0
+  }
+ ]
+}

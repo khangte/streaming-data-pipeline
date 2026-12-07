@@ -1,0 +1,4 @@
+Topic: raw.ecommerce.orders.v1	TopicId: OZgIBh1ySFuAiqDmBVDMtw	PartitionCount: 3	ReplicationFactor: 1	Configs: min.insync.replicas=1,cleanup.policy=delete,segment.bytes=134217728,retention.ms=3600000,message.timestamp.type=LogAppendTime,retention.bytes=8589934592,segment.ms=300000
+	Topic: raw.ecommerce.orders.v1	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: raw.ecommerce.orders.v1	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: raw.ecommerce.orders.v1	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 

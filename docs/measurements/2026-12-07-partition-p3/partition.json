@@ -1,0 +1,123 @@
+{
+ "spark_run_id": "fb52018e-18e3-4269-a823-966991663a4e",
+ "generator_run_ids": [
+  "48eb205587504221adcad2bb60b3e6fa",
+  "fde5399508334de6b950b99b20036ed1"
+ ],
+ "t0": "2026-12-07 08:51:01.060",
+ "partitions": 3,
+ "input_by_partition": {
+  "0": 2194099,
+  "1": 2187753,
+  "2": 2173056
+ },
+ "input_share": {
+  "0": 0.3347,
+  "1": 0.3338,
+  "2": 0.3315
+ },
+ "segments": [
+  {
+   "label": "warmup",
+   "batches": 23,
+   "trigger_avg_ms": 2930,
+   "trigger_max_ms": 11286,
+   "input_share": {
+    "0": 0.3384,
+    "1": 0.335,
+    "2": 0.3266
+   },
+   "backlog_max": {
+    "0": 0,
+    "1": 0,
+    "2": 0
+   },
+   "backlog_total_max": 0
+  },
+  {
+   "label": "step-8k",
+   "batches": 24,
+   "trigger_avg_ms": 2805,
+   "trigger_max_ms": 3633,
+   "input_share": {
+    "0": 0.3384,
+    "1": 0.331,
+    "2": 0.3306
+   },
+   "backlog_max": {
+    "0": 0,
+    "1": 0,
+    "2": 0
+   },
+   "backlog_total_max": 0
+  },
+  {
+   "label": "step-9k",
+   "batches": 24,
+   "trigger_avg_ms": 3155,
+   "trigger_max_ms": 3837,
+   "input_share": {
+    "0": 0.3326,
+    "1": 0.3359,
+    "2": 0.3315
+   },
+   "backlog_max": {
+    "0": 0,
+    "1": 0,
+    "2": 0
+   },
+   "backlog_total_max": 0
+  },
+  {
+   "label": "step-10k",
+   "batches": 24,
+   "trigger_avg_ms": 3820,
+   "trigger_max_ms": 4787,
+   "input_share": {
+    "0": 0.3305,
+    "1": 0.3341,
+    "2": 0.3354
+   },
+   "backlog_max": {
+    "0": 0,
+    "1": 0,
+    "2": 0
+   },
+   "backlog_total_max": 0
+  },
+  {
+   "label": "step-11k",
+   "batches": 24,
+   "trigger_avg_ms": 4221,
+   "trigger_max_ms": 5952,
+   "input_share": {
+    "0": 0.3351,
+    "1": 0.3329,
+    "2": 0.332
+   },
+   "backlog_max": {
+    "0": 0,
+    "1": 0,
+    "2": 0
+   },
+   "backlog_total_max": 0
+  },
+  {
+   "label": "step-12k",
+   "batches": 24,
+   "trigger_avg_ms": 3814,
+   "trigger_max_ms": 4522,
+   "input_share": {
+    "0": 0.3356,
+    "1": 0.334,
+    "2": 0.3303
+   },
+   "backlog_max": {
+    "0": 0,
+    "1": 0,
+    "2": 0
+   },
+   "backlog_total_max": 0
+  }
+ ]
+}
