@@ -1,0 +1,52 @@
+2026-12-08T05:30:48.272
+log-etlm-2-spark-1
+usage_usec 1574540930
+user_usec 1478620598
+system_usec 95920332
+nice_usec 0
+nr_periods 7234
+nr_throttled 1294
+throttled_usec 77153200
+nr_bursts 0
+burst_usec 0
+2707357696
+low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+log-etlm-2-clickhouse-1
+usage_usec 307930603
+user_usec 242628014
+system_usec 65302589
+nice_usec 0
+nr_periods 8164
+nr_throttled 459
+throttled_usec 51380733
+nr_bursts 0
+burst_usec 0
+1302679552
+low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+log-etlm-2-kafka-1
+usage_usec 327838707
+user_usec 230595804
+system_usec 97242902
+nice_usec 0
+nr_periods 8145
+nr_throttled 14
+throttled_usec 469390
+nr_bursts 0
+burst_usec 0
+1793892352
+low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
