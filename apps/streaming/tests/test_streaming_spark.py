@@ -407,6 +407,16 @@ class TestProcessBatch:
 class TestEventTimeWindow:
     """이벤트 시각 범위 규칙: [NOW − 24시간, NOW + 5분] 밖 주문은 DLQ."""
 
+    def test_1단_통과_행만_캐시_원문을_비운다(self, spark, mutate):
+        """1단 통과 정상 주문은 raw_value가 null이고, 1단 미통과 행과 시각 범위 밖 DLQ 행은 원문을 유지한다."""
+        valid = mutate(lambda d: d.update(event_timestamp=at(dt.timedelta(0))))
+        spaced = json.dumps(json.loads(valid), indent=1).encode()  # 공백 때문에 1단 미통과, 결과는 정상 주문
+        late = mutate(lambda d: d.update(event_timestamp=at(-dt.timedelta(hours=25))))
+        rows = classify_batch(frame(spark, [valid, spaced, late])).orderBy("kafka_offset").collect()
+        assert [r["result"]["outcome"] for r in rows] == ["order", "order", "dlq"]
+        assert [r["event"] is not None for r in rows] == [True, False, True]
+        assert [r["raw_value"] for r in rows] == [None, bytearray(spaced), bytearray(late)]
+
     def outcomes(self, spark, values):
         """값 목록을 분류해 offset 순 result 구조체 dict 목록을 돌려준다."""
         return [r["result"].asDict() for r in classify_batch(frame(spark, values)).orderBy("kafka_offset").collect()]
@@ -769,7 +779,7 @@ def test_혼합_경로와_기존_경로의_출력이_같다(spark):
     mixed = transforms.classify_batch(source, now, cached)
     legacy = legacy_classify_batch(source, now).persist()
     try:
-        assert len(cached) == 2 and all(frame_.is_cached for frame_ in cached)
+        assert len(cached) == 1 and all(frame_.is_cached for frame_ in cached)
         counts = monitoring.summarize_batch(mixed, now)[0]
         assert counts == monitoring.summarize_batch(legacy, now)[0]
         assert set(counts) == {transforms.ORDER, transforms.EXCLUDED, transforms.DLQ}
@@ -783,8 +793,7 @@ def test_혼합_경로와_기존_경로의_출력이_같다(spark):
             return sorted((r["key"], {k: v for k, v in json.loads(r["value"]).items() if k != "detected_at"})
                           for r in records)
         assert dlq(mixed) == dlq(legacy)
-        # 1단 통과 행이 실제로 Python 경로를 건너뛰었는지 확인한다(생성기 정상과 health_check는 95% 안팎).
-        assert cached[1].count() < len(values) * 0.2
+        assert "Union" not in mixed._jdf.queryExecution().executedPlan().toString()
     finally:
         legacy.unpersist()
         for frame_ in cached:

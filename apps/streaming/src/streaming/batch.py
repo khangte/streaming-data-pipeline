@@ -43,8 +43,8 @@ def process_batch(batch: DataFrame, batch_id: int, config: Config, query_context
     try:
         action_clock = time.perf_counter()
         try:
-            # 혼합 검증의 파싱 결과와 1단 미통과 행의 UDF 결과를 캐시한다(PRD 03 '분류 단계 혼합 검증 설계').
-            # 첫 집계 action이 두 캐시를 채우므로 이 구간에 파싱, 1단 판정, UDF 실행이 모두 들어간다.
+            # 단일 DataFrame의 분류 결과를 캐시한다(PRD 03 '분류 단계 혼합 검증 설계' 구조 변경).
+            # 첫 집계 action이 캐시를 채우므로 이 구간에 파싱, 1단 판정, UDF 실행이 모두 들어간다.
             classified = classify_batch(batch, callback_started_at, cached)
             counts, latency = summarize_batch(classified, callback_started_at, config.latency_metrics_enabled)
             metrics["kafka_to_callback_start_ms"] = latency

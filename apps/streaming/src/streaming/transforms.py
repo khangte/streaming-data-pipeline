@@ -267,7 +267,18 @@ KAFKA_COLUMNS = ("kafka_topic", "kafka_partition", "kafka_offset", "kafka_append
 # Arrow 직렬화로 Python 워커 입출력 비용을 줄인다(PRD 03 'Spark 튜닝' S1). 분류 결과는 pickle UDF와 같다(대조 테스트).
 classify_udf = F.udf(classify, CLASSIFICATION_SCHEMA, useArrow=True)
 
-# 혼합 검증 1단(PRD 03 '분류 단계 혼합 검증 설계'). 1단 통과 행은 Python UDF를 거치지 않는다.
+
+def _classify_fallback(value, fast):
+    """1단 통과 표식은 즉시 반환하고 실제 null 원문은 기존 분류에 전달한다."""
+    if fast:
+        return None
+    return classify(value)
+
+
+# 1단 통과 표식과 실제 Kafka null을 구분하면서 Arrow 직렬화를 사용한다.
+classify_fallback_udf = F.udf(_classify_fallback, CLASSIFICATION_SCHEMA, useArrow=True)
+
+# 혼합 검증 1단(PRD 03 '분류 단계 혼합 검증 설계'). 1단 통과 행은 UDF에서 classify를 실행하지 않는다.
 TIMESTAMP_FORMAT = "yyyy-MM-dd'T'HH:mm:ss.SSSX"
 # 왕복 비교와 null 검사가 구조(타입, 필수, 추가 필드)를 맡으므로 조건식으로 바꾸지 않는 키워드.
 _STRUCTURE_KEYWORDS = frozenset({"$schema", "$id", "title", "description", "type", "required",
@@ -386,10 +397,18 @@ EVENT_TIME_MAX_AHEAD = timedelta(minutes=5)
 _EPOCH = datetime(1970, 1, 1, tzinfo=timezone.utc)
 
 
-def _event_time_window(result: Column, raw_value: Column, callback_started_at: datetime) -> Column:
-    """order 결과 중 event_timestamp가 허용 범위 밖이면 DLQ 결과로 바꾼 result 표현식을 반환한다."""
+def _event_time_window(result: Column, raw_value: Column, callback_started_at: datetime,
+                       event: Column | None = None) -> Column:
+    """order 결과 중 event_timestamp가 허용 범위 밖이면 DLQ 결과로 바꾼 result 표현식을 반환한다.
+
+    event(1단 파싱 결과)를 넘기면 1단 통과 행은 파싱된 값을 쓰고 미통과 행만 원문을 다시 읽는다.
+    1단 통과 행은 왕복 비교로 원문 문자열과 같음이 보장된다.
+    """
     lower, upper = callback_started_at - EVENT_TIME_MAX_AGE, callback_started_at + EVENT_TIME_MAX_AHEAD
     text = F.get_json_object(raw_value.cast("string"), "$.event_timestamp")
+    if event is not None:
+        # 정상 주문 대부분의 JSON 재파싱을 없앤다(PRD 03 '분류 단계 혼합 검증 설계' 추가 변경).
+        text = F.when(event.isNotNull(), event["event_timestamp"]).otherwise(text)
     # order 행은 classify가 형식·변환 가능을 이미 확인했다. 다른 행에서 ANSI 파싱 오류가 나지 않게 try_를 쓴다.
     event_time = F.try_to_timestamp(text, F.lit("yyyy-MM-dd'T'HH:mm:ss.SSSX"))
     # F.lit(datetime)은 1582년 이전 시각을 율리우스력으로 바꿔 어긋나므로 epoch 마이크로초로 넘긴다.
@@ -408,10 +427,11 @@ def classify_batch(source: DataFrame, callback_started_at: datetime, cached: lis
     """Kafka 소스 DataFrame에 원문, 추적 컬럼, 분류 결과(result 구조체), 1단 파싱 결과(event)를 붙인다.
 
     혼합 검증(PRD 03 '분류 단계 혼합 검증 설계'): 모든 행을 from_json으로 한 번 파싱해 1단 판정을 하고, 1단 미통과
-    행만 classify_udf로 판정한다. event는 1단 통과 행에만 있고 미통과 행은 null이다.
+    행은 원문을, 통과 행은 null 표식을 Arrow UDF에 넘긴다. event는 1단 통과 행에만 있다.
+    raw_value는 1단 통과 행 중 DLQ가 아닌 행에서 null이다. 원문은 1단 미통과 행과 DLQ 행에만 남는다.
     timestampType이 LogAppendTime이 아니면 이벤트 불량이 아닌 설정 오류이므로 raise_error로 작업을 실패시킨다.
     callback_started_at(UTC aware)은 이벤트 시각 범위 규칙의 기준 시각이다. classify()는 시계를 쓰지 않는다.
-    cached에 리스트를 넘기면 파싱 결과와 UDF 결과를 persist하고 해당 DataFrame을 넣는다. 해제는 호출자가 한다.
+    cached에 리스트를 넘기면 분류 결과를 persist하고 해당 DataFrame을 넣는다. 해제는 호출자가 한다.
     """
     parsed = source.select(
         F.col("value").alias("raw_value"),
@@ -426,20 +446,23 @@ def classify_batch(source: DataFrame, callback_started_at: datetime, cached: lis
         F.from_json(F.col("value").cast("string"), ORDER_EVENT_SCHEMA).alias("event"),
     )
     parsed = parsed.withColumn("fast", spark_fast_valid(F.col("raw_value"), F.col("event")))
+    fallback = classify_fallback_udf(
+        F.when(F.col("fast"), F.lit(None).cast("binary")).otherwise(F.col("raw_value")), F.col("fast"))
+    classified = parsed.select(
+        "raw_value", *KAFKA_COLUMNS,
+        F.when(F.col("fast"), _fast_result(F.col("event"))).otherwise(fallback).alias("result"),
+        F.when(F.col("fast"), F.col("event")).otherwise(F.lit(None).cast(ORDER_EVENT_SCHEMA)).alias("event"))
+    classified = classified.withColumn("result", _event_time_window(
+        F.col("result"), F.col("raw_value"), callback_started_at, F.col("event")))
+    # 1단 통과 행은 쓰기에 event만 쓰므로 원문을 캐시에 두지 않는다(같은 절 추가 변경). DLQ 행은 원문을 메시지에 넣으므로 유지한다.
+    classified = classified.withColumn("raw_value", F.when(
+        F.col("event").isNotNull() & (F.col("result.outcome") != DLQ),
+        F.lit(None).cast("binary")).otherwise(F.col("raw_value")))
     if cached is not None:
-        # 두 갈래가 Kafka 원본을 각각 읽지 않도록 파싱 결과를 캐시한다.
-        parsed = parsed.persist()
-        cached.append(parsed)
-    columns = ("raw_value", *KAFKA_COLUMNS)
-    fast = parsed.filter(F.col("fast")).select(*columns, _fast_result(F.col("event")).alias("result"), "event")
-    slow = parsed.filter(~F.col("fast")).select(*columns, classify_udf(F.col("raw_value")).alias("result"),
-                                                F.lit(None).cast(ORDER_EVENT_SCHEMA).alias("event"))
-    if cached is not None:
-        # 집계, 정상 출력, DLQ 쓰기마다 UDF가 다시 실행되지 않도록 1단 미통과 행의 분류 결과를 캐시한다.
-        slow = slow.persist()
-        cached.append(slow)
-    classified = fast.unionByName(slow)
-    return classified.withColumn("result", _event_time_window(F.col("result"), F.col("raw_value"), callback_started_at))
+        # 집계와 두 출력에서 같은 분류 결과를 사용하도록 전체 결과를 캐시한다.
+        classified = classified.persist()
+        cached.append(classified)
+    return classified
 
 
 def select_orders(classified: DataFrame) -> DataFrame:
