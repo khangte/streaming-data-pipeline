@@ -37,14 +37,15 @@ def process_batch(batch: DataFrame, batch_id: int, config: Config, query_context
                "classification_and_metrics_action_ms": None,
                "orders_write_action_ms": None, "dlq_write_action_ms": None,
                "kafka_to_callback_start_ms": None}
-    classified = None
+    cached = []
     counts = {}
     stage = "classification_and_metrics_action"
     try:
         action_clock = time.perf_counter()
         try:
-            # 집계·정상 출력·DLQ 쓰기마다 UDF가 다시 실행되지 않도록 분류 결과를 캐시한다.
-            classified = classify_batch(batch, callback_started_at).persist()
+            # 혼합 검증의 파싱 결과와 1단 미통과 행의 UDF 결과를 캐시한다(PRD 03 '분류 단계 혼합 검증 설계').
+            # 첫 집계 action이 두 캐시를 채우므로 이 구간에 파싱, 1단 판정, UDF 실행이 모두 들어간다.
+            classified = classify_batch(batch, callback_started_at, cached)
             counts, latency = summarize_batch(classified, callback_started_at, config.latency_metrics_enabled)
             metrics["kafka_to_callback_start_ms"] = latency
         finally:
@@ -71,8 +72,8 @@ def process_batch(batch: DataFrame, batch_id: int, config: Config, query_context
         raise
     finally:
         try:
-            if classified is not None:
-                classified.unpersist()
+            for frame in cached:
+                frame.unpersist()
         except Exception:
             metrics["status"] = "failed"
             metrics["failed_stage"] = "cache_cleanup"

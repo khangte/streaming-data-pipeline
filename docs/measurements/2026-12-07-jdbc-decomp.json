@@ -1,0 +1,1996 @@
+{
+ "conditions": "PRD 03 JDBC 쓰기 시간 분해와 스파이크 배치 단계 시간 측정(2026-12-07). Spark local[3], numPartitions 3, batchsize 50000, async_insert=0. 새 체크포인트와 latest.",
+ "runs": {
+  "steady": {
+   "window_desc": "steady.csv 600초, 판정 구간 앞 120초 제외(10:39:22~10:47:22 UTC), 5,000/7,500 EPS",
+   "window": [
+    "2026-12-07T10:39:22",
+    "2026-12-07T10:47:22"
+   ],
+   "batches_n": 96,
+   "phases_ms": {
+    "n": {
+     "avg": 32581.1,
+     "p50": 37208.0,
+     "p95": 37518,
+     "max": 47656,
+     "n": 96
+    },
+    "trig": {
+     "avg": 2513.2,
+     "p50": 2410.0,
+     "p95": 3584,
+     "max": 7218,
+     "n": 96
+    },
+    "cls": {
+     "avg": 1336.4,
+     "p50": 1284.5,
+     "p95": 1935.0,
+     "max": 4296.3,
+     "n": 96
+    },
+    "ow": {
+     "avg": 936.8,
+     "p50": 900.7,
+     "p95": 1394.0,
+     "max": 2060.9,
+     "n": 96
+    },
+    "dw": {
+     "avg": 149.1,
+     "p50": 143.2,
+     "p95": 218.0,
+     "max": 386.8,
+     "n": 96
+    },
+    "other": {
+     "avg": 90.9,
+     "p50": 85.7,
+     "p95": 117.3,
+     "max": 474.0,
+     "n": 96
+    }
+   },
+   "detail_ms": {
+    "agg_span": {
+     "avg": 1209.0,
+     "p50": 1177.5,
+     "p95": 1818.0,
+     "max": 3839.0,
+     "n": 96
+    },
+    "cb_to_first_job": {
+     "avg": 120.9,
+     "p50": 108.5,
+     "p95": 169.0,
+     "max": 446.0,
+     "n": 96
+    },
+    "gap_agg_to_orders": {
+     "avg": 149.4,
+     "p50": 137.5,
+     "p95": 216.0,
+     "max": 403.0,
+     "n": 96
+    },
+    "orders_save_job": {
+     "avg": 781.6,
+     "p50": 762.0,
+     "p95": 1196.0,
+     "max": 1660.0,
+     "n": 96
+    },
+    "gap_orders_to_dlq": {
+     "avg": 82.1,
+     "p50": 78.5,
+     "p95": 121.0,
+     "max": 203.0,
+     "n": 96
+    },
+    "dlq_save_job": {
+     "avg": 78.6,
+     "p50": 73.0,
+     "p95": 113.0,
+     "max": 256.0,
+     "n": 96
+    },
+    "driver_total": {
+     "avg": 444.1,
+     "p50": 420.5,
+     "p95": 605.0,
+     "max": 1463.0,
+     "n": 96
+    }
+   },
+   "write_job": {
+    "job_ms": {
+     "avg": 781.6,
+     "p50": 762.0,
+     "p95": 1196.0,
+     "max": 1660.0,
+     "n": 96
+    },
+    "max_task_ms": {
+     "avg": 775.6,
+     "p50": 756.0,
+     "p95": 1192,
+     "max": 1624,
+     "n": 96
+    },
+    "min_task_ms": {
+     "avg": 692.9,
+     "p50": 695.0,
+     "p95": 1007,
+     "max": 1381,
+     "n": 96
+    },
+    "job_minus_max_task": {
+     "avg": 6.0,
+     "p50": 5.0,
+     "p95": 9.0,
+     "max": 36.0,
+     "n": 96
+    },
+    "max_over_median_run": {
+     "avg": 1.0,
+     "p50": 1.0,
+     "p95": 1.1,
+     "max": 1.4,
+     "n": 96
+    },
+    "bytes_max_over_min": {
+     "avg": 1.1,
+     "p50": 1.1,
+     "p95": 1.2,
+     "max": 1.4,
+     "n": 96
+    },
+    "rows_max": {
+     "avg": 9661.9,
+     "p50": 10819.0,
+     "p95": 11581,
+     "max": 14368,
+     "n": 96
+    },
+    "rows_min": {
+     "avg": 8778.8,
+     "p50": 9790.5,
+     "p95": 10461,
+     "max": 13105,
+     "n": 96
+    },
+    "rows_max_over_min": {
+     "avg": 1.1,
+     "p50": 1.1,
+     "p95": 1.2,
+     "max": 1.4,
+     "n": 96
+    },
+    "insert_ms_max": {
+     "avg": 273.1,
+     "p50": 272.0,
+     "p95": 415,
+     "max": 542,
+     "n": 96
+    },
+    "insert_ms_sum": {
+     "avg": 756.3,
+     "p50": 770.0,
+     "p95": 1081,
+     "max": 1553,
+     "n": 96
+    },
+    "task_sum_run": {
+     "avg": 2187.2,
+     "p50": 2165.5,
+     "p95": 3270,
+     "max": 4400,
+     "n": 96
+    },
+    "task_sum_cpu_ms": {
+     "avg": 1244.1,
+     "p50": 1242.1,
+     "p95": 1778.4,
+     "max": 2925.2,
+     "n": 96
+    },
+    "task_sum_gc": {
+     "avg": 65.0,
+     "p50": 57.0,
+     "p95": 126,
+     "max": 219,
+     "n": 96
+    },
+    "task_sched_delay_max": {
+     "avg": 5.2,
+     "p50": 4.0,
+     "p95": 12,
+     "max": 40,
+     "n": 96
+    },
+    "slowest_task_has_most_bytes_ratio": 0.781
+   },
+   "paired_task_vs_insert": {
+    "rows": {
+     "avg": 9231.5,
+     "p50": 10110.5,
+     "p95": 11248,
+     "max": 14368,
+     "n": 288
+    },
+    "task_duration": {
+     "avg": 735.9,
+     "p50": 726.5,
+     "p95": 1106,
+     "max": 1624,
+     "n": 288
+    },
+    "task_run": {
+     "avg": 729.1,
+     "p50": 721.5,
+     "p95": 1097,
+     "max": 1593,
+     "n": 288
+    },
+    "task_cpu_ms": {
+     "avg": 414.7,
+     "p50": 409.7,
+     "p95": 613.2,
+     "max": 1024.4,
+     "n": 288
+    },
+    "task_gc": {
+     "avg": 21.7,
+     "p50": 19.0,
+     "p95": 42,
+     "max": 73,
+     "n": 288
+    },
+    "server_ms": {
+     "avg": 252.1,
+     "p50": 252.5,
+     "p95": 377,
+     "max": 542,
+     "n": 288
+    },
+    "net_recv_ms": {
+     "avg": 2.9,
+     "p50": 1.9,
+     "p95": 8.2,
+     "max": 36.5,
+     "n": 288
+    },
+    "server_rt_ms": {
+     "avg": 502.0,
+     "p50": 504.0,
+     "p95": 746.7,
+     "max": 1088.4,
+     "n": 288
+    },
+    "server_cpu_ms": {
+     "avg": 193.2,
+     "p50": 192.6,
+     "p95": 272.4,
+     "max": 417.9,
+     "n": 288
+    },
+    "written_bytes": {
+     "avg": 2659805.0,
+     "p50": 2912965.0,
+     "p95": 3240565,
+     "max": 4139125,
+     "n": 288
+    },
+    "query_len": {
+     "avg": 574.0,
+     "p50": 574.0,
+     "p95": 574,
+     "max": 574,
+     "n": 288
+    },
+    "client_side_ms": {
+     "avg": 477.0,
+     "p50": 457.5,
+     "p95": 743,
+     "max": 1308,
+     "n": 288
+    },
+    "insert_start_after_launch_ms": {
+     "avg": 479.8,
+     "p50": 460.6,
+     "p95": 754.7,
+     "max": 1335.4,
+     "n": 288
+    },
+    "insert_end_before_task_end_ms": {
+     "avg": 4.3,
+     "p50": 2.1,
+     "p95": 18.5,
+     "max": 88.1,
+     "n": 288
+    },
+    "pairs": 288,
+    "unmatched_tasks": 0
+   },
+   "metadata_select_where_1_0_ms": {
+    "avg": 3.1,
+    "p50": 3,
+    "p95": 6,
+    "max": 26,
+    "n": 289
+   },
+   "agg_jobs": null
+  },
+  "spike": {
+   "window_desc": "spike.csv의 12,000 EPS 150초(10:53:40~10:56:20 UTC)",
+   "window": [
+    "2026-12-07T10:53:40",
+    "2026-12-07T10:56:20"
+   ],
+   "batches_n": 31,
+   "phases_ms": {
+    "n": {
+     "avg": 59048.3,
+     "p50": 59883,
+     "p95": 64999,
+     "max": 64999,
+     "n": 31
+    },
+    "trig": {
+     "avg": 4889.5,
+     "p50": 4925,
+     "p95": 5814,
+     "max": 7270,
+     "n": 31
+    },
+    "cls": {
+     "avg": 2702.0,
+     "p50": 2671.1,
+     "p95": 3292.0,
+     "max": 3434.3,
+     "n": 31
+    },
+    "ow": {
+     "avg": 1795.8,
+     "p50": 1758.1,
+     "p95": 2446.8,
+     "max": 3304.6,
+     "n": 31
+    },
+    "dw": {
+     "avg": 271.3,
+     "p50": 244.9,
+     "p95": 472.5,
+     "max": 478.5,
+     "n": 31
+    },
+    "other": {
+     "avg": 120.5,
+     "p50": 108.8,
+     "p95": 190.5,
+     "max": 283.7,
+     "n": 31
+    }
+   },
+   "detail_ms": {
+    "agg_span": {
+     "avg": 2532.4,
+     "p50": 2499.0,
+     "p95": 3174.0,
+     "max": 3228.0,
+     "n": 31
+    },
+    "cb_to_first_job": {
+     "avg": 162.7,
+     "p50": 151.0,
+     "p95": 316.0,
+     "max": 421.0,
+     "n": 31
+    },
+    "gap_agg_to_orders": {
+     "avg": 180.3,
+     "p50": 160.0,
+     "p95": 271.0,
+     "max": 429.0,
+     "n": 31
+    },
+    "orders_save_job": {
+     "avg": 1607.9,
+     "p50": 1548.0,
+     "p95": 2257.0,
+     "max": 3007.0,
+     "n": 31
+    },
+    "gap_orders_to_dlq": {
+     "avg": 101.7,
+     "p50": 94.0,
+     "p95": 185.0,
+     "max": 188.0,
+     "n": 31
+    },
+    "dlq_save_job": {
+     "avg": 183.3,
+     "p50": 164.0,
+     "p95": 325.0,
+     "max": 370.0,
+     "n": 31
+    },
+    "driver_total": {
+     "avg": 566.0,
+     "p50": 528.0,
+     "p95": 772.0,
+     "max": 879.0,
+     "n": 31
+    }
+   },
+   "write_job": {
+    "job_ms": {
+     "avg": 1607.9,
+     "p50": 1548.0,
+     "p95": 2257.0,
+     "max": 3007.0,
+     "n": 31
+    },
+    "max_task_ms": {
+     "avg": 1601.0,
+     "p50": 1542,
+     "p95": 2250,
+     "max": 2994,
+     "n": 31
+    },
+    "min_task_ms": {
+     "avg": 1418.9,
+     "p50": 1394,
+     "p95": 2128,
+     "max": 2297,
+     "n": 31
+    },
+    "job_minus_max_task": {
+     "avg": 6.9,
+     "p50": 6.0,
+     "p95": 13.0,
+     "max": 14.0,
+     "n": 31
+    },
+    "max_over_median_run": {
+     "avg": 1.0,
+     "p50": 1.0,
+     "p95": 1.1,
+     "max": 1.1,
+     "n": 31
+    },
+    "bytes_max_over_min": {
+     "avg": 1.1,
+     "p50": 1.1,
+     "p95": 1.2,
+     "max": 1.3,
+     "n": 31
+    },
+    "rows_max": {
+     "avg": 17551.6,
+     "p50": 18271,
+     "p95": 20066,
+     "max": 20113,
+     "n": 31
+    },
+    "rows_min": {
+     "avg": 15855.3,
+     "p50": 16252,
+     "p95": 18157,
+     "max": 18185,
+     "n": 31
+    },
+    "rows_max_over_min": {
+     "avg": 1.1,
+     "p50": 1.1,
+     "p95": 1.2,
+     "max": 1.3,
+     "n": 31
+    },
+    "insert_ms_max": {
+     "avg": 521.2,
+     "p50": 490,
+     "p95": 855,
+     "max": 945,
+     "n": 31
+    },
+    "insert_ms_sum": {
+     "avg": 1466.7,
+     "p50": 1401,
+     "p95": 2467,
+     "max": 2501,
+     "n": 31
+    },
+    "task_sum_run": {
+     "avg": 4534.9,
+     "p50": 4427,
+     "p95": 6511,
+     "max": 8019,
+     "n": 31
+    },
+    "task_sum_cpu_ms": {
+     "avg": 2632.7,
+     "p50": 2655.9,
+     "p95": 3640.3,
+     "max": 3698.8,
+     "n": 31
+    },
+    "task_sum_gc": {
+     "avg": 118.7,
+     "p50": 105,
+     "p95": 231,
+     "max": 249,
+     "n": 31
+    },
+    "task_sched_delay_max": {
+     "avg": 4.0,
+     "p50": 3,
+     "p95": 10,
+     "max": 11,
+     "n": 31
+    },
+    "slowest_task_has_most_bytes_ratio": 0.774
+   },
+   "paired_task_vs_insert": {
+    "rows": {
+     "avg": 16724.0,
+     "p50": 17457,
+     "p95": 19120,
+     "max": 20113,
+     "n": 93
+    },
+    "task_duration": {
+     "avg": 1518.8,
+     "p50": 1490,
+     "p95": 2158,
+     "max": 2994,
+     "n": 93
+    },
+    "task_run": {
+     "avg": 1511.6,
+     "p50": 1485,
+     "p95": 2151,
+     "max": 2983,
+     "n": 93
+    },
+    "task_cpu_ms": {
+     "avg": 877.6,
+     "p50": 902.2,
+     "p95": 1209.8,
+     "max": 1284.7,
+     "n": 93
+    },
+    "task_gc": {
+     "avg": 39.6,
+     "p50": 35,
+     "p95": 77,
+     "max": 83,
+     "n": 93
+    },
+    "server_ms": {
+     "avg": 488.9,
+     "p50": 469,
+     "p95": 818,
+     "max": 945,
+     "n": 93
+    },
+    "net_recv_ms": {
+     "avg": 5.0,
+     "p50": 3.5,
+     "p95": 13.9,
+     "max": 34.2,
+     "n": 93
+    },
+    "server_rt_ms": {
+     "avg": 974.3,
+     "p50": 934.7,
+     "p95": 1626.0,
+     "max": 1867.9,
+     "n": 93
+    },
+    "server_cpu_ms": {
+     "avg": 358.1,
+     "p50": 356.4,
+     "p95": 488.9,
+     "max": 504.6,
+     "n": 93
+    },
+    "written_bytes": {
+     "avg": 4817662.3,
+     "p50": 5028757,
+     "p95": 5507701,
+     "max": 5793685,
+     "n": 93
+    },
+    "query_len": {
+     "avg": 574.0,
+     "p50": 574,
+     "p95": 574,
+     "max": 574,
+     "n": 93
+    },
+    "client_side_ms": {
+     "avg": 1022.8,
+     "p50": 996,
+     "p95": 1554,
+     "max": 2038,
+     "n": 93
+    },
+    "insert_start_after_launch_ms": {
+     "avg": 1027.3,
+     "p50": 997.4,
+     "p95": 1559.7,
+     "max": 2046.7,
+     "n": 93
+    },
+    "insert_end_before_task_end_ms": {
+     "avg": 2.8,
+     "p50": 1.8,
+     "p95": 8.9,
+     "max": 35.0,
+     "n": 93
+    },
+    "pairs": 93,
+    "unmatched_tasks": 0
+   },
+   "metadata_select_where_1_0_ms": {
+    "avg": 4.0,
+    "p50": 3,
+    "p95": 7,
+    "max": 46,
+    "n": 93
+   },
+   "agg_jobs": null
+  },
+  "spike_base5000": {
+   "window_desc": "spike.csv 앞 5,000 EPS 구간(워밍업 120초 이후 180초)",
+   "window": [
+    "2026-12-07T10:50:40",
+    "2026-12-07T10:53:40"
+   ],
+   "batches_n": 36,
+   "phases_ms": {
+    "n": {
+     "avg": 24946.8,
+     "p50": 24966.0,
+     "p95": 25000,
+     "max": 25006,
+     "n": 36
+    },
+    "trig": {
+     "avg": 2449.3,
+     "p50": 2402.0,
+     "p95": 2949,
+     "max": 3110,
+     "n": 36
+    },
+    "cls": {
+     "avg": 1281.7,
+     "p50": 1272.4,
+     "p95": 1556.6,
+     "max": 1808.3,
+     "n": 36
+    },
+    "ow": {
+     "avg": 883.5,
+     "p50": 850.1,
+     "p95": 1187.8,
+     "max": 1208.6,
+     "n": 36
+    },
+    "dw": {
+     "avg": 185.7,
+     "p50": 171.0,
+     "p95": 297.0,
+     "max": 365.8,
+     "n": 36
+    },
+    "other": {
+     "avg": 98.4,
+     "p50": 93.9,
+     "p95": 132.6,
+     "max": 161.9,
+     "n": 36
+    }
+   },
+   "detail_ms": {
+    "agg_span": {
+     "avg": 1141.4,
+     "p50": 1115.5,
+     "p95": 1351.0,
+     "max": 1662.0,
+     "n": 36
+    },
+    "cb_to_first_job": {
+     "avg": 129.6,
+     "p50": 132.0,
+     "p95": 185.0,
+     "max": 199.0,
+     "n": 36
+    },
+    "gap_agg_to_orders": {
+     "avg": 181.2,
+     "p50": 169.0,
+     "p95": 248.0,
+     "max": 292.0,
+     "n": 36
+    },
+    "orders_save_job": {
+     "avg": 696.5,
+     "p50": 682.5,
+     "p95": 967.0,
+     "max": 993.0,
+     "n": 36
+    },
+    "gap_orders_to_dlq": {
+     "avg": 111.5,
+     "p50": 102.0,
+     "p95": 151.0,
+     "max": 198.0,
+     "n": 36
+    },
+    "dlq_save_job": {
+     "avg": 89.5,
+     "p50": 81.0,
+     "p95": 163.0,
+     "max": 243.0,
+     "n": 36
+    },
+    "driver_total": {
+     "avg": 521.8,
+     "p50": 512.5,
+     "p95": 610.0,
+     "max": 635.0,
+     "n": 36
+    }
+   },
+   "write_job": {
+    "job_ms": {
+     "avg": 696.5,
+     "p50": 682.5,
+     "p95": 967.0,
+     "max": 993.0,
+     "n": 36
+    },
+    "max_task_ms": {
+     "avg": 689.9,
+     "p50": 676.0,
+     "p95": 959,
+     "max": 985,
+     "n": 36
+    },
+    "min_task_ms": {
+     "avg": 616.2,
+     "p50": 605.5,
+     "p95": 878,
+     "max": 911,
+     "n": 36
+    },
+    "job_minus_max_task": {
+     "avg": 6.6,
+     "p50": 6.0,
+     "p95": 10.0,
+     "max": 12.0,
+     "n": 36
+    },
+    "max_over_median_run": {
+     "avg": 1.0,
+     "p50": 1.0,
+     "p95": 1.1,
+     "max": 1.1,
+     "n": 36
+    },
+    "bytes_max_over_min": {
+     "avg": 1.1,
+     "p50": 1.1,
+     "p95": 1.3,
+     "max": 1.3,
+     "n": 36
+    },
+    "rows_max": {
+     "avg": 7479.3,
+     "p50": 7443.0,
+     "p95": 8012,
+     "max": 8022,
+     "n": 36
+    },
+    "rows_min": {
+     "avg": 6644.7,
+     "p50": 6693.0,
+     "p95": 7029,
+     "max": 7078,
+     "n": 36
+    },
+    "rows_max_over_min": {
+     "avg": 1.1,
+     "p50": 1.1,
+     "p95": 1.3,
+     "max": 1.3,
+     "n": 36
+    },
+    "insert_ms_max": {
+     "avg": 242.3,
+     "p50": 230.0,
+     "p95": 439,
+     "max": 447,
+     "n": 36
+    },
+    "insert_ms_sum": {
+     "avg": 674.1,
+     "p50": 641.0,
+     "p95": 1198,
+     "max": 1217,
+     "n": 36
+    },
+    "task_sum_run": {
+     "avg": 1943.7,
+     "p50": 1890.5,
+     "p95": 2732,
+     "max": 2850,
+     "n": 36
+    },
+    "task_sum_cpu_ms": {
+     "avg": 1073.9,
+     "p50": 1060.5,
+     "p95": 1261.9,
+     "max": 1292.8,
+     "n": 36
+    },
+    "task_sum_gc": {
+     "avg": 75.1,
+     "p50": 69.0,
+     "p95": 126,
+     "max": 150,
+     "n": 36
+    },
+    "task_sched_delay_max": {
+     "avg": 6.1,
+     "p50": 6.0,
+     "p95": 11,
+     "max": 12,
+     "n": 36
+    },
+    "slowest_task_has_most_bytes_ratio": 0.75
+   },
+   "paired_task_vs_insert": {
+    "rows": {
+     "avg": 7076.1,
+     "p50": 7089.5,
+     "p95": 7674,
+     "max": 8022,
+     "n": 108
+    },
+    "task_duration": {
+     "avg": 656.0,
+     "p50": 636.0,
+     "p95": 911,
+     "max": 985,
+     "n": 108
+    },
+    "task_run": {
+     "avg": 647.9,
+     "p50": 627.5,
+     "p95": 901,
+     "max": 976,
+     "n": 108
+    },
+    "task_cpu_ms": {
+     "avg": 358.0,
+     "p50": 350.7,
+     "p95": 429.8,
+     "max": 462.3,
+     "n": 108
+    },
+    "task_gc": {
+     "avg": 25.0,
+     "p50": 23.0,
+     "p95": 42,
+     "max": 50,
+     "n": 108
+    },
+    "server_ms": {
+     "avg": 224.7,
+     "p50": 220.0,
+     "p95": 353,
+     "max": 447,
+     "n": 108
+    },
+    "net_recv_ms": {
+     "avg": 2.6,
+     "p50": 1.5,
+     "p95": 10.3,
+     "max": 21.0,
+     "n": 108
+    },
+    "server_rt_ms": {
+     "avg": 447.1,
+     "p50": 437.9,
+     "p95": 715.7,
+     "max": 904.0,
+     "n": 108
+    },
+    "server_cpu_ms": {
+     "avg": 174.0,
+     "p50": 166.2,
+     "p95": 239.0,
+     "max": 337.6,
+     "n": 108
+    },
+    "written_bytes": {
+     "avg": 2039050.3,
+     "p50": 2042917.0,
+     "p95": 2211253,
+     "max": 2311477,
+     "n": 108
+    },
+    "query_len": {
+     "avg": 574.0,
+     "p50": 574.0,
+     "p95": 574,
+     "max": 574,
+     "n": 108
+    },
+    "client_side_ms": {
+     "avg": 423.2,
+     "p50": 413.0,
+     "p95": 553,
+     "max": 639,
+     "n": 108
+    },
+    "insert_start_after_launch_ms": {
+     "avg": 423.4,
+     "p50": 409.1,
+     "p95": 553.2,
+     "max": 644.9,
+     "n": 108
+    },
+    "insert_end_before_task_end_ms": {
+     "avg": 8.2,
+     "p50": 3.4,
+     "p95": 40.7,
+     "max": 63.4,
+     "n": 108
+    },
+    "pairs": 108,
+    "unmatched_tasks": 0
+   },
+   "metadata_select_where_1_0_ms": {
+    "avg": 3.6,
+    "p50": 3.0,
+    "p95": 6,
+    "max": 17,
+    "n": 108
+   },
+   "agg_jobs": null
+  },
+  "stages_base5000": {
+   "window_desc": "stage.csv 5,000 EPS(60초 이후 120초), 모든 job 태스크 수집",
+   "window": [
+    "2026-12-07T11:09:12",
+    "2026-12-07T11:11:10"
+   ],
+   "batches_n": 23,
+   "phases_ms": {
+    "n": {
+     "avg": 24968.1,
+     "p50": 24989,
+     "p95": 25013,
+     "max": 25018,
+     "n": 23
+    },
+    "trig": {
+     "avg": 2186.6,
+     "p50": 2190,
+     "p95": 2546,
+     "max": 2716,
+     "n": 23
+    },
+    "cls": {
+     "avg": 1118.9,
+     "p50": 1086.0,
+     "p95": 1259.9,
+     "max": 1615.3,
+     "n": 23
+    },
+    "ow": {
+     "avg": 817.0,
+     "p50": 781.5,
+     "p95": 1041.9,
+     "max": 1132.3,
+     "n": 23
+    },
+    "dw": {
+     "avg": 155.0,
+     "p50": 154.9,
+     "p95": 206.5,
+     "max": 216.6,
+     "n": 23
+    },
+    "other": {
+     "avg": 95.6,
+     "p50": 92.9,
+     "p95": 119.7,
+     "max": 137.3,
+     "n": 23
+    }
+   },
+   "detail_ms": {
+    "agg_span": {
+     "avg": 951.6,
+     "p50": 912.0,
+     "p95": 1087.0,
+     "max": 1383.0,
+     "n": 23
+    },
+    "cb_to_first_job": {
+     "avg": 159.3,
+     "p50": 166.0,
+     "p95": 200.0,
+     "max": 225.0,
+     "n": 23
+    },
+    "gap_agg_to_orders": {
+     "avg": 167.4,
+     "p50": 160.0,
+     "p95": 210.0,
+     "max": 240.0,
+     "n": 23
+    },
+    "orders_save_job": {
+     "avg": 643.3,
+     "p50": 622.0,
+     "p95": 796.0,
+     "max": 941.0,
+     "n": 23
+    },
+    "gap_orders_to_dlq": {
+     "avg": 93.0,
+     "p50": 89.0,
+     "p95": 115.0,
+     "max": 119.0,
+     "n": 23
+    },
+    "dlq_save_job": {
+     "avg": 75.5,
+     "p50": 72.0,
+     "p95": 115.0,
+     "max": 118.0,
+     "n": 23
+    },
+    "driver_total": {
+     "avg": 516.3,
+     "p50": 513.0,
+     "p95": 636.0,
+     "max": 646.0,
+     "n": 23
+    }
+   },
+   "write_job": {
+    "job_ms": {
+     "avg": 643.3,
+     "p50": 622.0,
+     "p95": 796.0,
+     "max": 941.0,
+     "n": 23
+    },
+    "max_task_ms": {
+     "avg": 636.7,
+     "p50": 614,
+     "p95": 791,
+     "max": 933,
+     "n": 23
+    },
+    "min_task_ms": {
+     "avg": 550.4,
+     "p50": 535,
+     "p95": 698,
+     "max": 791,
+     "n": 23
+    },
+    "job_minus_max_task": {
+     "avg": 6.5,
+     "p50": 6.0,
+     "p95": 9.0,
+     "max": 14.0,
+     "n": 23
+    },
+    "max_over_median_run": {
+     "avg": 1.0,
+     "p50": 1.0,
+     "p95": 1.1,
+     "max": 1.1,
+     "n": 23
+    },
+    "bytes_max_over_min": {
+     "avg": 1.1,
+     "p50": 1.1,
+     "p95": 1.2,
+     "max": 1.2,
+     "n": 23
+    },
+    "rows_max": {
+     "avg": 7441.7,
+     "p50": 7407,
+     "p95": 7688,
+     "max": 7777,
+     "n": 23
+    },
+    "rows_min": {
+     "avg": 6702.3,
+     "p50": 6724,
+     "p95": 6931,
+     "max": 6981,
+     "n": 23
+    },
+    "rows_max_over_min": {
+     "avg": 1.1,
+     "p50": 1.1,
+     "p95": 1.2,
+     "max": 1.2,
+     "n": 23
+    },
+    "insert_ms_max": {
+     "avg": 220.8,
+     "p50": 205,
+     "p95": 325,
+     "max": 357,
+     "n": 23
+    },
+    "insert_ms_sum": {
+     "avg": 594.1,
+     "p50": 555,
+     "p95": 848,
+     "max": 862,
+     "n": 23
+    },
+    "task_sum_run": {
+     "avg": 1770.1,
+     "p50": 1672,
+     "p95": 2145,
+     "max": 2575,
+     "n": 23
+    },
+    "task_sum_cpu_ms": {
+     "avg": 944.4,
+     "p50": 900.8,
+     "p95": 1245.0,
+     "max": 1302.7,
+     "n": 23
+    },
+    "task_sum_gc": {
+     "avg": 71.1,
+     "p50": 57,
+     "p95": 114,
+     "max": 315,
+     "n": 23
+    },
+    "task_sched_delay_max": {
+     "avg": 6.7,
+     "p50": 6,
+     "p95": 12,
+     "max": 12,
+     "n": 23
+    },
+    "slowest_task_has_most_bytes_ratio": 0.783
+   },
+   "paired_task_vs_insert": {
+    "rows": {
+     "avg": 7075.7,
+     "p50": 7067,
+     "p95": 7576,
+     "max": 7777,
+     "n": 69
+    },
+    "task_duration": {
+     "avg": 598.1,
+     "p50": 574,
+     "p95": 791,
+     "max": 933,
+     "n": 69
+    },
+    "task_run": {
+     "avg": 590.0,
+     "p50": 567,
+     "p95": 782,
+     "max": 926,
+     "n": 69
+    },
+    "task_cpu_ms": {
+     "avg": 314.8,
+     "p50": 299.8,
+     "p95": 422.1,
+     "max": 444.2,
+     "n": 69
+    },
+    "task_gc": {
+     "avg": 23.7,
+     "p50": 19,
+     "p95": 38,
+     "max": 105,
+     "n": 69
+    },
+    "server_ms": {
+     "avg": 198.0,
+     "p50": 191,
+     "p95": 323,
+     "max": 357,
+     "n": 69
+    },
+    "net_recv_ms": {
+     "avg": 1.9,
+     "p50": 1.4,
+     "p95": 5.4,
+     "max": 10.1,
+     "n": 69
+    },
+    "server_rt_ms": {
+     "avg": 393.8,
+     "p50": 379.8,
+     "p95": 641.8,
+     "max": 712.1,
+     "n": 69
+    },
+    "server_cpu_ms": {
+     "avg": 153.8,
+     "p50": 150.5,
+     "p95": 203.1,
+     "max": 226.1,
+     "n": 69
+    },
+    "written_bytes": {
+     "avg": 2038945.5,
+     "p50": 2036437,
+     "p95": 2183029,
+     "max": 2240917,
+     "n": 69
+    },
+    "query_len": {
+     "avg": 574.0,
+     "p50": 574,
+     "p95": 574,
+     "max": 574,
+     "n": 69
+    },
+    "client_side_ms": {
+     "avg": 392.0,
+     "p50": 379,
+     "p95": 526,
+     "max": 727,
+     "n": 69
+    },
+    "insert_start_after_launch_ms": {
+     "avg": 392.5,
+     "p50": 375.4,
+     "p95": 529.8,
+     "max": 728.1,
+     "n": 69
+    },
+    "insert_end_before_task_end_ms": {
+     "avg": 7.9,
+     "p50": 3.1,
+     "p95": 34.7,
+     "max": 60.5,
+     "n": 69
+    },
+    "pairs": 69,
+    "unmatched_tasks": 0
+   },
+   "metadata_select_where_1_0_ms": {
+    "avg": 3.0,
+    "p50": 3,
+    "p95": 6,
+    "max": 11,
+    "n": 69
+   },
+   "agg_jobs": {
+    "agg_job0_ms": {
+     "avg": 799.9,
+     "p50": 778.0,
+     "p95": 908.0,
+     "max": 1123.0,
+     "n": 23
+    },
+    "agg_job0_tasks": {
+     "avg": 3.0,
+     "p50": 3,
+     "p95": 3,
+     "max": 3,
+     "n": 23
+    },
+    "agg_job0_max_task_run_ms": {
+     "avg": 788.4,
+     "p50": 768,
+     "p95": 897,
+     "max": 1105,
+     "n": 23
+    },
+    "agg_job0_sum_task_run_ms": {
+     "avg": 2255.3,
+     "p50": 2175,
+     "p95": 2606,
+     "max": 3173,
+     "n": 23
+    },
+    "agg_job0_sum_task_jvm_cpu_ms": {
+     "avg": 538.1,
+     "p50": 526.9,
+     "p95": 639.9,
+     "max": 697.2,
+     "n": 23
+    },
+    "agg_job0_sum_gc_ms": {
+     "avg": 27.9,
+     "p50": 26,
+     "p95": 48,
+     "max": 81,
+     "n": 23
+    },
+    "agg_job1_ms": {
+     "avg": 89.2,
+     "p50": 80.0,
+     "p95": 133.0,
+     "max": 170.0,
+     "n": 23
+    },
+    "agg_job1_tasks": {
+     "avg": 3.0,
+     "p50": 3,
+     "p95": 3,
+     "max": 3,
+     "n": 23
+    },
+    "agg_job1_max_task_run_ms": {
+     "avg": 74.3,
+     "p50": 67,
+     "p95": 104,
+     "max": 144,
+     "n": 23
+    },
+    "agg_job1_sum_task_run_ms": {
+     "avg": 213.4,
+     "p50": 191,
+     "p95": 305,
+     "max": 398,
+     "n": 23
+    },
+    "agg_job1_sum_task_jvm_cpu_ms": {
+     "avg": 162.1,
+     "p50": 165.4,
+     "p95": 175.8,
+     "max": 214.1,
+     "n": 23
+    },
+    "agg_job1_sum_gc_ms": {
+     "avg": 4.3,
+     "p50": 0,
+     "p95": 24,
+     "max": 42,
+     "n": 23
+    },
+    "agg_job2_ms": {
+     "avg": 34.7,
+     "p50": 29.0,
+     "p95": 54.0,
+     "max": 76.0,
+     "n": 23
+    },
+    "agg_job2_tasks": {
+     "avg": 1.0,
+     "p50": 1,
+     "p95": 1,
+     "max": 1,
+     "n": 23
+    },
+    "agg_job2_max_task_run_ms": {
+     "avg": 21.9,
+     "p50": 18,
+     "p95": 35,
+     "max": 67,
+     "n": 23
+    },
+    "agg_job2_sum_task_run_ms": {
+     "avg": 21.9,
+     "p50": 18,
+     "p95": 35,
+     "max": 67,
+     "n": 23
+    },
+    "agg_job2_sum_task_jvm_cpu_ms": {
+     "avg": 18.8,
+     "p50": 18.2,
+     "p95": 26.2,
+     "max": 28.8,
+     "n": 23
+    },
+    "agg_job2_sum_gc_ms": {
+     "avg": 0.4,
+     "p50": 0,
+     "p95": 0,
+     "max": 9,
+     "n": 23
+    }
+   }
+  },
+  "stages_spike": {
+   "window_desc": "stage.csv 12,000 EPS(11:11:30~11:13:40 UTC)",
+   "window": [
+    "2026-12-07T11:11:30",
+    "2026-12-07T11:13:40"
+   ],
+   "batches_n": 26,
+   "phases_ms": {
+    "n": {
+     "avg": 59722.3,
+     "p50": 59793.5,
+     "p95": 60063,
+     "max": 62690,
+     "n": 26
+    },
+    "trig": {
+     "avg": 4229.1,
+     "p50": 4145.5,
+     "p95": 5279,
+     "max": 5301,
+     "n": 26
+    },
+    "cls": {
+     "avg": 2365.0,
+     "p50": 2323.7,
+     "p95": 2718.0,
+     "max": 3156.1,
+     "n": 26
+    },
+    "ow": {
+     "avg": 1543.5,
+     "p50": 1467.3,
+     "p95": 2086.8,
+     "max": 2472.5,
+     "n": 26
+    },
+    "dw": {
+     "avg": 220.4,
+     "p50": 202.8,
+     "p95": 341.1,
+     "max": 355.5,
+     "n": 26
+    },
+    "other": {
+     "avg": 100.1,
+     "p50": 98.5,
+     "p95": 120.3,
+     "max": 126.5,
+     "n": 26
+    }
+   },
+   "detail_ms": {
+    "agg_span": {
+     "avg": 2233.3,
+     "p50": 2186.0,
+     "p95": 2578.0,
+     "max": 3023.0,
+     "n": 26
+    },
+    "cb_to_first_job": {
+     "avg": 124.7,
+     "p50": 119.5,
+     "p95": 172.0,
+     "max": 183.0,
+     "n": 26
+    },
+    "gap_agg_to_orders": {
+     "avg": 156.5,
+     "p50": 143.0,
+     "p95": 245.0,
+     "max": 288.0,
+     "n": 26
+    },
+    "orders_save_job": {
+     "avg": 1380.8,
+     "p50": 1324.5,
+     "p95": 1869.0,
+     "max": 2313.0,
+     "n": 26
+    },
+    "gap_orders_to_dlq": {
+     "avg": 85.6,
+     "p50": 81.0,
+     "p95": 116.0,
+     "max": 182.0,
+     "n": 26
+    },
+    "dlq_save_job": {
+     "avg": 147.3,
+     "p50": 128.0,
+     "p95": 255.0,
+     "max": 276.0,
+     "n": 26
+    },
+    "driver_total": {
+     "avg": 467.6,
+     "p50": 454.0,
+     "p95": 593.0,
+     "max": 602.0,
+     "n": 26
+    }
+   },
+   "write_job": {
+    "job_ms": {
+     "avg": 1380.8,
+     "p50": 1324.5,
+     "p95": 1869.0,
+     "max": 2313.0,
+     "n": 26
+    },
+    "max_task_ms": {
+     "avg": 1374.2,
+     "p50": 1313.0,
+     "p95": 1858,
+     "max": 2304,
+     "n": 26
+    },
+    "min_task_ms": {
+     "avg": 1258.5,
+     "p50": 1202.5,
+     "p95": 1842,
+     "max": 2099,
+     "n": 26
+    },
+    "job_minus_max_task": {
+     "avg": 6.6,
+     "p50": 6.0,
+     "p95": 13.0,
+     "max": 16.0,
+     "n": 26
+    },
+    "max_over_median_run": {
+     "avg": 1.0,
+     "p50": 1.0,
+     "p95": 1.1,
+     "max": 1.1,
+     "n": 26
+    },
+    "bytes_max_over_min": {
+     "avg": 1.1,
+     "p50": 1.1,
+     "p95": 1.2,
+     "max": 1.2,
+     "n": 26
+    },
+    "rows_max": {
+     "avg": 17813.6,
+     "p50": 17797.0,
+     "p95": 18593,
+     "max": 18878,
+     "n": 26
+    },
+    "rows_min": {
+     "avg": 15978.4,
+     "p50": 16143.5,
+     "p95": 16481,
+     "max": 16826,
+     "n": 26
+    },
+    "rows_max_over_min": {
+     "avg": 1.1,
+     "p50": 1.1,
+     "p95": 1.2,
+     "max": 1.2,
+     "n": 26
+    },
+    "insert_ms_max": {
+     "avg": 444.9,
+     "p50": 418.0,
+     "p95": 593,
+     "max": 798,
+     "n": 26
+    },
+    "insert_ms_sum": {
+     "avg": 1278.3,
+     "p50": 1218.0,
+     "p95": 1683,
+     "max": 2242,
+     "n": 26
+    },
+    "task_sum_run": {
+     "avg": 3931.8,
+     "p50": 3735.5,
+     "p95": 5522,
+     "max": 6538,
+     "n": 26
+    },
+    "task_sum_cpu_ms": {
+     "avg": 2357.3,
+     "p50": 2305.8,
+     "p95": 2813.8,
+     "max": 3603.2,
+     "n": 26
+    },
+    "task_sum_gc": {
+     "avg": 110.7,
+     "p50": 91.5,
+     "p95": 204,
+     "max": 315,
+     "n": 26
+    },
+    "task_sched_delay_max": {
+     "avg": 3.4,
+     "p50": 3.0,
+     "p95": 5,
+     "max": 5,
+     "n": 26
+    },
+    "slowest_task_has_most_bytes_ratio": 0.923
+   },
+   "paired_task_vs_insert": {
+    "rows": {
+     "avg": 16918.6,
+     "p50": 16864.0,
+     "p95": 18355,
+     "max": 18878,
+     "n": 78
+    },
+    "task_duration": {
+     "avg": 1316.9,
+     "p50": 1250.5,
+     "p95": 1858,
+     "max": 2304,
+     "n": 78
+    },
+    "task_run": {
+     "avg": 1310.6,
+     "p50": 1245.5,
+     "p95": 1849,
+     "max": 2298,
+     "n": 78
+    },
+    "task_cpu_ms": {
+     "avg": 785.8,
+     "p50": 769.4,
+     "p95": 986.6,
+     "max": 1266.1,
+     "n": 78
+    },
+    "task_gc": {
+     "avg": 36.9,
+     "p50": 30.5,
+     "p95": 68,
+     "max": 105,
+     "n": 78
+    },
+    "server_ms": {
+     "avg": 426.1,
+     "p50": 406.0,
+     "p95": 593,
+     "max": 798,
+     "n": 78
+    },
+    "net_recv_ms": {
+     "avg": 6.2,
+     "p50": 3.2,
+     "p95": 36.6,
+     "max": 51.2,
+     "n": 78
+    },
+    "server_rt_ms": {
+     "avg": 850.1,
+     "p50": 809.8,
+     "p95": 1183.4,
+     "max": 1592.1,
+     "n": 78
+    },
+    "server_cpu_ms": {
+     "avg": 313.3,
+     "p50": 300.2,
+     "p95": 391.3,
+     "max": 436.2,
+     "n": 78
+    },
+    "written_bytes": {
+     "avg": 4873709.6,
+     "p50": 4857973.0,
+     "p95": 5287381,
+     "max": 5438005,
+     "n": 78
+    },
+    "query_len": {
+     "avg": 574.0,
+     "p50": 574.0,
+     "p95": 574,
+     "max": 574,
+     "n": 78
+    },
+    "client_side_ms": {
+     "avg": 884.5,
+     "p50": 843.5,
+     "p95": 1137,
+     "max": 1777,
+     "n": 78
+    },
+    "insert_start_after_launch_ms": {
+     "avg": 889.1,
+     "p50": 848.1,
+     "p95": 1142.5,
+     "max": 1779.8,
+     "n": 78
+    },
+    "insert_end_before_task_end_ms": {
+     "avg": 1.9,
+     "p50": 1.7,
+     "p95": 3.5,
+     "max": 10.4,
+     "n": 78
+    },
+    "pairs": 78,
+    "unmatched_tasks": 0
+   },
+   "metadata_select_where_1_0_ms": {
+    "avg": 3.1,
+    "p50": 3.0,
+    "p95": 6,
+    "max": 21,
+    "n": 78
+   },
+   "agg_jobs": {
+    "agg_job0_ms": {
+     "avg": 1959.3,
+     "p50": 1923.0,
+     "p95": 2292.0,
+     "max": 2594.0,
+     "n": 26
+    },
+    "agg_job0_tasks": {
+     "avg": 3.0,
+     "p50": 3.0,
+     "p95": 3,
+     "max": 3,
+     "n": 26
+    },
+    "agg_job0_max_task_run_ms": {
+     "avg": 1947.7,
+     "p50": 1914.0,
+     "p95": 2283,
+     "max": 2582,
+     "n": 26
+    },
+    "agg_job0_sum_task_run_ms": {
+     "avg": 5685.2,
+     "p50": 5599.5,
+     "p95": 6670,
+     "max": 7656,
+     "n": 26
+    },
+    "agg_job0_sum_task_jvm_cpu_ms": {
+     "avg": 1295.6,
+     "p50": 1301.1,
+     "p95": 1462.7,
+     "max": 1555.1,
+     "n": 26
+    },
+    "agg_job0_sum_gc_ms": {
+     "avg": 90.2,
+     "p50": 82.5,
+     "p95": 144,
+     "max": 177,
+     "n": 26
+    },
+    "agg_job1_ms": {
+     "avg": 209.1,
+     "p50": 196.5,
+     "p95": 292.0,
+     "max": 303.0,
+     "n": 26
+    },
+    "agg_job1_tasks": {
+     "avg": 3.0,
+     "p50": 3.0,
+     "p95": 3,
+     "max": 3,
+     "n": 26
+    },
+    "agg_job1_max_task_run_ms": {
+     "avg": 192.4,
+     "p50": 184.5,
+     "p95": 278,
+     "max": 278,
+     "n": 26
+    },
+    "agg_job1_sum_task_run_ms": {
+     "avg": 538.2,
+     "p50": 519.5,
+     "p95": 739,
+     "max": 771,
+     "n": 26
+    },
+    "agg_job1_sum_task_jvm_cpu_ms": {
+     "avg": 325.3,
+     "p50": 314.8,
+     "p95": 410.6,
+     "max": 465.5,
+     "n": 26
+    },
+    "agg_job1_sum_gc_ms": {
+     "avg": 0.0,
+     "p50": 0.0,
+     "p95": 0,
+     "max": 0,
+     "n": 26
+    },
+    "agg_job2_ms": {
+     "avg": 35.8,
+     "p50": 33.0,
+     "p95": 68.0,
+     "max": 82.0,
+     "n": 26
+    },
+    "agg_job2_tasks": {
+     "avg": 1.0,
+     "p50": 1.0,
+     "p95": 1,
+     "max": 1,
+     "n": 26
+    },
+    "agg_job2_max_task_run_ms": {
+     "avg": 24.3,
+     "p50": 22.5,
+     "p95": 36,
+     "max": 56,
+     "n": 26
+    },
+    "agg_job2_sum_task_run_ms": {
+     "avg": 24.3,
+     "p50": 22.5,
+     "p95": 36,
+     "max": 56,
+     "n": 26
+    },
+    "agg_job2_sum_task_jvm_cpu_ms": {
+     "avg": 23.4,
+     "p50": 22.5,
+     "p95": 32.4,
+     "max": 50.9,
+     "n": 26
+    },
+    "agg_job2_sum_gc_ms": {
+     "avg": 0.0,
+     "p50": 0.0,
+     "p95": 0,
+     "max": 0,
+     "n": 26
+    }
+   }
+  }
+ },
+ "jstack_sample_5000eps": {
+  "jstack_samples": 923,
+  "write_thread_samples": 222,
+  "category_ratio": {
+   "spark_from_json_parse": 0.329,
+   "network_read_response": 0.189,
+   "spark_plan_and_row_convert_other": 0.167,
+   "driver_set_values_addBatch": 0.158,
+   "driver_executeBatch_other": 0.117,
+   "driver_compress": 0.023,
+   "network_write_request": 0.014,
+   "spark_cache_read": 0.005
+  },
+  "category_samples": {
+   "spark_plan_and_row_convert_other": 37,
+   "spark_from_json_parse": 73,
+   "driver_compress": 5,
+   "driver_set_values_addBatch": 35,
+   "network_read_response": 42,
+   "driver_executeBatch_other": 26,
+   "spark_cache_read": 1,
+   "network_write_request": 3
+  },
+  "direct_callee_of_savePartition": [
+   [
+    "at scala.collection.Iterator$$anon$9.hasNext",
+    107
+   ],
+   [
+    "at com.clickhouse.jdbc.PreparedStatementImpl.executeBatch",
+    71
+   ],
+   [
+    "at org.apache.spark.sql.execution.datasources.jdbc.JdbcUtils$$$Lambda$6372/0x000072e2d08055c0.apply",
+    11
+   ],
+   [
+    "at com.clickhouse.jdbc.PreparedStatementImpl.addBatch",
+    11
+   ],
+   [
+    "at org.apache.spark.sql.execution.datasources.jdbc.JdbcUtils$$$Lambda$6373/0x000072e2d0805808.apply",
+    7
+   ],
+   [
+    "at scala.collection.Iterator$$anon$9.next",
+    7
+   ],
+   [
+    "at org.apache.spark.sql.execution.datasources.jdbc.JdbcUtils$$$Lambda$6375/0x000072e2d0805c98.apply",
+    4
+   ],
+   [
+    "at org.apache.spark.sql.execution.datasources.jdbc.JdbcUtils$$$Lambda$6376/0x000072e2d0805ee0.apply",
+    1
+   ],
+   [
+    "at org.apache.spark.sql.jdbc.JdbcDialect$$Lambda$5915/0x000072e2d0702290.apply",
+    1
+   ],
+   [
+    "at org.apache.spark.sql.execution.datasources.jdbc.JdbcUtils$$$Lambda$6374/0x000072e2d0805a50.apply",
+    1
+   ],
+   [
+    "(savePartition 자체)",
+    1
+   ]
+  ],
+  "top_frames": [
+   [
+    "at sun.nio.ch.SocketDispatcher.read0(java.base@17.0.20.1/Native Method)",
+    42
+   ],
+   [
+    "at com.clickhouse.jdbc.StatementImpl.escapedSQLToNative(StatementImpl.java:150)",
+    17
+   ],
+   [
+    "at java.lang.String.replace(java.base@17.0.20.1/String.java:2975)",
+    10
+   ],
+   [
+    "at java.lang.StringBuilder.replace(java.base@17.0.20.1/StringBuilder.java:307)",
+    8
+   ],
+   [
+    "at org.apache.spark.sql.catalyst.json.JacksonParser.parseJsonToken(JacksonParser.scala:492)",
+    7
+   ],
+   [
+    "at scala.collection.ArrayOps$.map$extension(ArrayOps.scala:936)",
+    7
+   ],
+   [
+    "at org.apache.spark.unsafe.Platform.copyMemory(Platform.java:274)",
+    7
+   ],
+   [
+    "at java.io.InputStreamReader.<init>(java.base@17.0.20.1/InputStreamReader.java:115)",
+    6
+   ],
+   [
+    "at java.util.Arrays.copyOf(java.base@17.0.20.1/Arrays.java:3537)",
+    6
+   ],
+   [
+    "at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.processNext(Unknown Source)",
+    5
+   ],
+   [
+    "at org.apache.spark.unsafe.Platform.copyMemory(Platform.java:264)",
+    5
+   ],
+   [
+    "at com.clickhouse.jdbc.PreparedStatementImpl.encodeObject(PreparedStatementImpl.java:756)",
+    5
+   ],
+   [
+    "at com.fasterxml.jackson.core.sym.CharsToNameCanonicalizer$Bucket.has(CharsToNameCanonicalizer.java:902)",
+    5
+   ],
+   [
+    "at scala.collection.ArrayOps$.map$extension(ArrayOps.scala:932)",
+    5
+   ],
+   [
+    "at com.fasterxml.jackson.core.sym.CharsToNameCanonicalizer.findSymbol(CharsToNameCanonicalizer.java:527)",
+    5
+   ]
+  ]
+ }
+}

@@ -1,0 +1,165 @@
+{
+  "python": "3.10.12",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "versions": {
+    "pyspark": "4.2.1",
+    "jsonschema": "4.26.0",
+    "jsonschema-rs": "0.61.2"
+  },
+  "transforms_sha256": "b7a59a9c641a7b926575021e8675361206c4d749bf7b1b61f7d5de34e3f93cc0",
+  "seed": 1,
+  "user_pool_size": 500,
+  "records_per_round": 40000,
+  "rounds": 5,
+  "outcome_counts": {
+    "order": 34000,
+    "excluded": 4000,
+    "dlq": 2000
+  },
+  "anomaly_counts": {
+    "malformed_json": 639,
+    "invalid_amount_type": 702,
+    "missing_order_id": 659
+  },
+  "dlq_code_counts": {
+    "SCHEMA_REQUIRED": 659,
+    "SCHEMA_TYPE": 702,
+    "INVALID_JSON": 639
+  },
+  "result_parity_records": 40000,
+  "plain_round_ns": [
+    1317301255,
+    1476266890,
+    1547209205,
+    1335981829,
+    1343549317
+  ],
+  "profiled_round_ns": [
+    1693551707,
+    1701775912,
+    1655002857,
+    1634714470,
+    1844077468
+  ],
+  "exclusive_component_round_ns": [
+    {
+      "json_loads_with_hooks": 493493723,
+      "stage1_rs_and_date_time": 245507449,
+      "amount_calc": 46930825,
+      "conversion_timestamp_and_long": 66925889,
+      "result_build": 32555701,
+      "stage2_strict": 433161137,
+      "schema_error_details": 3837001,
+      "semantic_pools": 110174960
+    },
+    {
+      "json_loads_with_hooks": 494776241,
+      "stage1_rs_and_date_time": 244541966,
+      "amount_calc": 47568003,
+      "conversion_timestamp_and_long": 67884917,
+      "result_build": 33107316,
+      "stage2_strict": 438568898,
+      "schema_error_details": 3706852,
+      "semantic_pools": 111138444
+    },
+    {
+      "json_loads_with_hooks": 483913618,
+      "stage1_rs_and_date_time": 240194996,
+      "amount_calc": 45959731,
+      "conversion_timestamp_and_long": 65387718,
+      "result_build": 31354932,
+      "stage2_strict": 422912952,
+      "schema_error_details": 3516102,
+      "semantic_pools": 107885228
+    },
+    {
+      "json_loads_with_hooks": 477849876,
+      "stage1_rs_and_date_time": 237389106,
+      "amount_calc": 45925074,
+      "conversion_timestamp_and_long": 65060554,
+      "result_build": 31157749,
+      "stage2_strict": 416976609,
+      "schema_error_details": 3421513,
+      "semantic_pools": 106204303
+    },
+    {
+      "json_loads_with_hooks": 531642444,
+      "stage1_rs_and_date_time": 267615741,
+      "amount_calc": 50628973,
+      "conversion_timestamp_and_long": 72258261,
+      "result_build": 35339462,
+      "stage2_strict": 480205740,
+      "schema_error_details": 4252727,
+      "semantic_pools": 118619193
+    }
+  ],
+  "component_call_counts": [
+    {
+      "json_loads_with_hooks": 40000,
+      "stage1_rs_and_date_time": 39361,
+      "amount_calc": 102000,
+      "semantic_pools_and_amount": 34000,
+      "conversion_timestamp_and_long": 34000,
+      "result_build": 38639,
+      "stage2_strict": 1361,
+      "schema_result_build": 1361,
+      "schema_error_details": 1361
+    },
+    {
+      "json_loads_with_hooks": 40000,
+      "stage1_rs_and_date_time": 39361,
+      "amount_calc": 102000,
+      "semantic_pools_and_amount": 34000,
+      "conversion_timestamp_and_long": 34000,
+      "result_build": 38639,
+      "stage2_strict": 1361,
+      "schema_result_build": 1361,
+      "schema_error_details": 1361
+    },
+    {
+      "json_loads_with_hooks": 40000,
+      "stage1_rs_and_date_time": 39361,
+      "amount_calc": 102000,
+      "semantic_pools_and_amount": 34000,
+      "conversion_timestamp_and_long": 34000,
+      "result_build": 38639,
+      "stage2_strict": 1361,
+      "schema_result_build": 1361,
+      "schema_error_details": 1361
+    },
+    {
+      "json_loads_with_hooks": 40000,
+      "stage1_rs_and_date_time": 39361,
+      "amount_calc": 102000,
+      "semantic_pools_and_amount": 34000,
+      "conversion_timestamp_and_long": 34000,
+      "result_build": 38639,
+      "stage2_strict": 1361,
+      "schema_result_build": 1361,
+      "schema_error_details": 1361
+    },
+    {
+      "json_loads_with_hooks": 40000,
+      "stage1_rs_and_date_time": 39361,
+      "amount_calc": 102000,
+      "semantic_pools_and_amount": 34000,
+      "conversion_timestamp_and_long": 34000,
+      "result_build": 38639,
+      "stage2_strict": 1361,
+      "schema_result_build": 1361,
+      "schema_error_details": 1361
+    }
+  ],
+  "median_plain_us_per_record": 33.589,
+  "median_component_us_per_record": {
+    "json_loads_with_hooks": 12.337,
+    "stage1_rs_and_date_time": 6.114,
+    "amount_calc": 1.173,
+    "conversion_timestamp_and_long": 1.673,
+    "result_build": 0.814,
+    "stage2_strict": 10.829,
+    "schema_error_details": 0.093,
+    "semantic_pools": 2.754,
+    "event_time_window": null
+  }
+}

@@ -1,0 +1,44 @@
+2026-12-07T14:08:21.322
+ 23:08:21 up  5:29,  2 users,  load average: 0.80, 2.06, 2.65
+               total        used        free      shared  buff/cache   available
+Mem:     12544802816  3558572032  2609307648    49250304  6647971840  8986230784
+Swap:     4294967296    37068800  4257898496
+procs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 1  0  36200 2548152 527660 5964500    0    1   484  2015 8826   18 19  7 74  0  0  0
+ 1  0  36200 2227684 527676 5966496    0    0     0    92 5841 7649 13 10 76  0  0  0
+ 0  0  36200 2226676 527692 5966496    0    0     0    32 6567 9691  2  3 94  0  0  0
+
+프로세스 CPU 및 메모리 상위
+    PID COMMAND         %CPU %MEM   RSS
+ 229266 claude           5.3  3.2 400064
+ 230022 codex            3.8  1.0 124336
+   5066 MainThread       2.5  2.2 274936
+ 349179 2.1.335-4bf1cf4  1.4  2.2 280536
+ 230090 codex            0.8  2.1 264552
+ 229097 tmux: server     0.7  0.0 10328
+    991 server           0.6  0.1 16412
+ 361539 bash             0.3  0.0  2468
+ 350915 bash             0.3  0.0  2452
+ 349370 python           0.2  0.9 119392
+   4134 MainThread       0.2  1.0 128584
+ 361538 docker           0.2  0.2 30788
+ 350913 docker           0.1  0.2 31160
+   5038 MainThread       0.1  0.5 69560
+   2500 docker-desktop-  0.0  0.2 32684
+ 229478 python           0.0  0.8 108348
+   4480 MainThread       0.0  0.6 78188
+ 349226 uv               0.0  0.4 60124
+   5045 MainThread       0.0  0.5 64220
+ 230184 codex            0.0  0.5 67276
+
+컨테이너 상태
+log-etlm-2-host-monitor-1 0.30% 3.312MiB / 256MiB 4.49MB / 0B
+log-etlm-2-clickhouse-1 16.12% 675.1MiB / 4GiB 514MB / 7.22GB
+log-etlm-2-kafka-1 1.30% 1.119GiB / 2GiB 135MB / 5.87GB
+some avg10=1.03 avg60=1.61 avg300=3.56 total=719416546
+full avg10=0.00 avg60=0.00 avg300=0.00 total=0
+some avg10=0.01 avg60=0.11 avg300=0.03 total=9355269
+full avg10=0.01 avg60=0.11 avg300=0.03 total=8876229
+some avg10=0.23 avg60=0.07 avg300=0.01 total=113346722
+full avg10=0.00 avg60=0.01 avg300=0.00 total=96070415

@@ -1,0 +1,1239 @@
+{"at": "2026-12-07T12:54:00.087258+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:00.759075+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:01.269272+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:01.780230+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:02.297580+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:02.808231+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:03.325308+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:03.856956+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:04.380050+00:00", "rdds": [{"id": 39, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 8640488, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:04.937217+00:00", "rdds": [{"id": 39, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 8640488, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:05.445519+00:00", "rdds": [{"id": 39, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 8640488, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:05.956357+00:00", "rdds": [{"id": 39, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 8640488, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:06.471670+00:00", "rdds": [{"id": 39, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 8640488, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:06.981041+00:00", "rdds": [{"id": 39, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 8640488, "diskUsed": 0}, {"id": 48, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 310816, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:07.496535+00:00", "rdds": [{"id": 39, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 8640488, "diskUsed": 0}, {"id": 48, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 310816, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:08.013373+00:00", "rdds": [{"id": 39, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 8640488, "diskUsed": 0}, {"id": 48, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 310816, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:08.520358+00:00", "rdds": [{"id": 39, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 8640488, "diskUsed": 0}, {"id": 48, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 310816, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:09.033636+00:00", "rdds": [{"id": 39, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 8640488, "diskUsed": 0}, {"id": 48, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 310816, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:09.561473+00:00", "rdds": [{"id": 39, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 8640488, "diskUsed": 0}, {"id": 48, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 310816, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:10.080866+00:00", "rdds": [{"id": 39, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 8640488, "diskUsed": 0}, {"id": 48, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 310816, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:10.609163+00:00", "rdds": [{"id": 39, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 8640488, "diskUsed": 0}, {"id": 48, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 310816, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:11.117508+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:11.624365+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:12.131906+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:12.648795+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:13.163034+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:13.672550+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:14.180639+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:14.696812+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:15.210385+00:00", "rdds": [{"id": 115, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 83121440, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:15.724330+00:00", "rdds": [{"id": 115, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 83121440, "diskUsed": 0}, {"id": 124, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 2898504, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:16.320285+00:00", "rdds": [{"id": 115, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 83121440, "diskUsed": 0}, {"id": 124, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 2898504, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:16.831241+00:00", "rdds": [{"id": 115, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 83121440, "diskUsed": 0}, {"id": 124, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 2898504, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:17.347919+00:00", "rdds": [{"id": 115, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 83121440, "diskUsed": 0}, {"id": 124, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 2898504, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:17.854438+00:00", "rdds": [{"id": 115, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 83121440, "diskUsed": 0}, {"id": 124, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 2898504, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:18.361885+00:00", "rdds": [{"id": 115, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 83121440, "diskUsed": 0}, {"id": 124, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 2898504, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:18.870665+00:00", "rdds": [{"id": 115, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 83121440, "diskUsed": 0}, {"id": 124, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 2898504, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:19.377988+00:00", "rdds": [{"id": 115, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 83121440, "diskUsed": 0}, {"id": 124, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 2898504, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:19.885104+00:00", "rdds": [{"id": 115, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 83121440, "diskUsed": 0}, {"id": 124, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 2898504, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:20.401191+00:00", "rdds": [{"id": 115, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 83121440, "diskUsed": 0}, {"id": 124, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 2898504, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:20.922067+00:00", "rdds": [{"id": 115, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 83121440, "diskUsed": 0}, {"id": 124, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 2898504, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:21.456514+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:21.967387+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:22.477904+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:22.986201+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:23.514013+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:24.025507+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:24.534089+00:00", "rdds": [{"id": 191, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 77464992, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:25.052737+00:00", "rdds": [{"id": 191, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 77464992, "diskUsed": 0}, {"id": 200, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 2723552, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:25.580988+00:00", "rdds": [{"id": 191, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 77464992, "diskUsed": 0}, {"id": 200, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 2723552, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:26.090142+00:00", "rdds": [{"id": 191, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 77464992, "diskUsed": 0}, {"id": 200, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 2723552, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:26.596037+00:00", "rdds": [{"id": 191, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 77464992, "diskUsed": 0}, {"id": 200, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 2723552, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:27.108538+00:00", "rdds": [{"id": 191, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 77464992, "diskUsed": 0}, {"id": 200, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 2723552, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:27.619956+00:00", "rdds": [{"id": 191, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 77464992, "diskUsed": 0}, {"id": 200, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 2723552, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:28.125317+00:00", "rdds": [{"id": 191, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 77464992, "diskUsed": 0}, {"id": 200, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 2723552, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:28.632002+00:00", "rdds": [{"id": 191, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 77464992, "diskUsed": 0}, {"id": 200, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 2723552, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:29.149618+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:29.656140+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:30.167292+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:30.685960+00:00", "rdds": [{"id": 267, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 55095128, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:31.197311+00:00", "rdds": [{"id": 267, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 55095128, "diskUsed": 0}, {"id": 276, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1955992, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:31.878655+00:00", "rdds": [{"id": 267, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 55095128, "diskUsed": 0}, {"id": 276, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1955992, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:32.386868+00:00", "rdds": [{"id": 267, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 55095128, "diskUsed": 0}, {"id": 276, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1955992, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:32.909199+00:00", "rdds": [{"id": 267, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 55095128, "diskUsed": 0}, {"id": 276, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1955992, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:33.416149+00:00", "rdds": [{"id": 267, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 55095128, "diskUsed": 0}, {"id": 276, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1955992, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:33.921291+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:34.426830+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:34.934054+00:00", "rdds": [{"id": 343, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 36045792, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:35.448459+00:00", "rdds": [{"id": 343, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 36045792, "diskUsed": 0}, {"id": 352, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1223472, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:35.954011+00:00", "rdds": [{"id": 343, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 36045792, "diskUsed": 0}, {"id": 352, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1223472, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:36.460121+00:00", "rdds": [{"id": 343, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 36045792, "diskUsed": 0}, {"id": 352, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1223472, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:36.967872+00:00", "rdds": [{"id": 343, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 36045792, "diskUsed": 0}, {"id": 352, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1223472, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:37.484259+00:00", "rdds": [{"id": 343, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 36045792, "diskUsed": 0}, {"id": 352, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1223472, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:37.990012+00:00", "rdds": [{"id": 343, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 36045792, "diskUsed": 0}, {"id": 352, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1223472, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:38.497007+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:39.006048+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:39.513682+00:00", "rdds": [{"id": 419, "numPartitions": 3, "numCachedPartitions": 1, "memoryUsed": 10646544, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:40.025481+00:00", "rdds": [{"id": 419, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 34108480, "diskUsed": 0}, {"id": 428, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1147464, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:40.551233+00:00", "rdds": [{"id": 419, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 34108480, "diskUsed": 0}, {"id": 428, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1147464, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:41.056919+00:00", "rdds": [{"id": 419, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 34108480, "diskUsed": 0}, {"id": 428, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1147464, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:41.566934+00:00", "rdds": [{"id": 419, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 34108480, "diskUsed": 0}, {"id": 428, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1147464, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:42.081623+00:00", "rdds": [{"id": 419, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 34108480, "diskUsed": 0}, {"id": 428, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1147464, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:42.591120+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:43.097412+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:43.603548+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:44.116105+00:00", "rdds": [{"id": 495, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 33186496, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:44.638176+00:00", "rdds": [{"id": 495, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 33186496, "diskUsed": 0}, {"id": 504, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1180064, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:45.148391+00:00", "rdds": [{"id": 495, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 33186496, "diskUsed": 0}, {"id": 504, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1180064, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:45.660841+00:00", "rdds": [{"id": 495, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 33186496, "diskUsed": 0}, {"id": 504, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1180064, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:46.167459+00:00", "rdds": [{"id": 495, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 33186496, "diskUsed": 0}, {"id": 504, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1180064, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:46.677950+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:47.419695+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:47.962198+00:00", "rdds": [{"id": 571, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 28130600, "diskUsed": 0}, {"id": 580, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 982264, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:48.471946+00:00", "rdds": [{"id": 571, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 28130600, "diskUsed": 0}, {"id": 580, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 982264, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:48.977938+00:00", "rdds": [{"id": 571, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 28130600, "diskUsed": 0}, {"id": 580, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 982264, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:49.482842+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:49.989134+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:50.492778+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:50.998052+00:00", "rdds": [{"id": 647, "numPartitions": 3, "numCachedPartitions": 1, "memoryUsed": 8517640, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:51.509966+00:00", "rdds": [{"id": 647, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 27199648, "diskUsed": 0}, {"id": 656, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 890032, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:52.017598+00:00", "rdds": [{"id": 647, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 27199648, "diskUsed": 0}, {"id": 656, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 890032, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:52.526106+00:00", "rdds": [{"id": 647, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 27199648, "diskUsed": 0}, {"id": 656, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 890032, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:53.031546+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:53.535561+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:54.039273+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:54.543089+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:55.047211+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:55.551112+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:56.056263+00:00", "rdds": [{"id": 723, "numPartitions": 3, "numCachedPartitions": 2, "memoryUsed": 24504688, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:56.563008+00:00", "rdds": [{"id": 723, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37554248, "diskUsed": 0}, {"id": 732, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1342008, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:57.070373+00:00", "rdds": [{"id": 723, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37554248, "diskUsed": 0}, {"id": 732, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1342008, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:57.576472+00:00", "rdds": [{"id": 723, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37554248, "diskUsed": 0}, {"id": 732, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1342008, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:58.093515+00:00", "rdds": [{"id": 723, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37554248, "diskUsed": 0}, {"id": 732, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1342008, "diskUsed": 0}]}
+{"at": "2026-12-07T12:54:58.603919+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:59.119564+00:00", "rdds": []}
+{"at": "2026-12-07T12:54:59.623674+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:00.127928+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:00.631527+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:01.136536+00:00", "rdds": [{"id": 799, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37589944, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:01.664994+00:00", "rdds": [{"id": 799, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37589944, "diskUsed": 0}, {"id": 808, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1313400, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:02.168946+00:00", "rdds": [{"id": 799, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37589944, "diskUsed": 0}, {"id": 808, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1313400, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:02.917380+00:00", "rdds": [{"id": 799, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37589944, "diskUsed": 0}, {"id": 808, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1313400, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:03.421584+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:03.925476+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:04.430147+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:04.934953+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:05.445482+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:05.981420+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:06.498969+00:00", "rdds": [{"id": 875, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37628624, "diskUsed": 0}, {"id": 884, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1296792, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:07.003356+00:00", "rdds": [{"id": 875, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37628624, "diskUsed": 0}, {"id": 884, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1296792, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:07.507127+00:00", "rdds": [{"id": 875, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37628624, "diskUsed": 0}, {"id": 884, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1296792, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:08.013730+00:00", "rdds": [{"id": 875, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37628624, "diskUsed": 0}, {"id": 884, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1296792, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:08.519919+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:09.023658+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:09.527037+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:10.031401+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:10.535909+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:11.040824+00:00", "rdds": [{"id": 951, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37506440, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:11.574311+00:00", "rdds": [{"id": 951, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37506440, "diskUsed": 0}, {"id": 960, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1297728, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:12.083881+00:00", "rdds": [{"id": 951, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37506440, "diskUsed": 0}, {"id": 960, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1297728, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:12.589489+00:00", "rdds": [{"id": 951, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37506440, "diskUsed": 0}, {"id": 960, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1297728, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:13.097624+00:00", "rdds": [{"id": 951, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37506440, "diskUsed": 0}, {"id": 960, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1297728, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:13.601553+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:14.105585+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:14.609834+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:15.114999+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:15.620253+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:16.128026+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:16.647881+00:00", "rdds": [{"id": 1027, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37603688, "diskUsed": 0}, {"id": 1036, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1354216, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:17.156185+00:00", "rdds": [{"id": 1027, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37603688, "diskUsed": 0}, {"id": 1036, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1354216, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:17.660992+00:00", "rdds": [{"id": 1027, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37603688, "diskUsed": 0}, {"id": 1036, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1354216, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:18.355392+00:00", "rdds": [{"id": 1027, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37603688, "diskUsed": 0}, {"id": 1036, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1354216, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:18.860825+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:19.364936+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:19.869115+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:20.372839+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:20.877389+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:21.390842+00:00", "rdds": [{"id": 1103, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37599560, "diskUsed": 0}, {"id": 1112, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1251696, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:21.914252+00:00", "rdds": [{"id": 1103, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37599560, "diskUsed": 0}, {"id": 1112, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1251696, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:22.431311+00:00", "rdds": [{"id": 1103, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37599560, "diskUsed": 0}, {"id": 1112, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1251696, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:22.937036+00:00", "rdds": [{"id": 1103, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37599560, "diskUsed": 0}, {"id": 1112, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1251696, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:23.440727+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:23.944976+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:24.449031+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:24.952959+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:25.456661+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:25.965527+00:00", "rdds": [{"id": 1179, "numPartitions": 3, "numCachedPartitions": 1, "memoryUsed": 11307680, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:26.470985+00:00", "rdds": [{"id": 1179, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37596040, "diskUsed": 0}, {"id": 1188, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1273976, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:26.980467+00:00", "rdds": [{"id": 1179, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37596040, "diskUsed": 0}, {"id": 1188, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1273976, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:27.485591+00:00", "rdds": [{"id": 1179, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37596040, "diskUsed": 0}, {"id": 1188, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1273976, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:28.006090+00:00", "rdds": [{"id": 1179, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37596040, "diskUsed": 0}, {"id": 1188, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1273976, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:28.515441+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:29.019165+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:29.523203+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:30.027401+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:30.531523+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:31.035672+00:00", "rdds": [{"id": 1255, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37641232, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:31.541844+00:00", "rdds": [{"id": 1255, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37641232, "diskUsed": 0}, {"id": 1264, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1290160, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:32.046856+00:00", "rdds": [{"id": 1255, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37641232, "diskUsed": 0}, {"id": 1264, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1290160, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:32.559172+00:00", "rdds": [{"id": 1255, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37641232, "diskUsed": 0}, {"id": 1264, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1290160, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:33.063501+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:33.687051+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:34.191429+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:34.696023+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:35.199821+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:35.703571+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:36.211389+00:00", "rdds": [{"id": 1331, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37425440, "diskUsed": 0}, {"id": 1340, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1341112, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:36.717502+00:00", "rdds": [{"id": 1331, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37425440, "diskUsed": 0}, {"id": 1340, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1341112, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:37.223338+00:00", "rdds": [{"id": 1331, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37425440, "diskUsed": 0}, {"id": 1340, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1341112, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:37.728610+00:00", "rdds": [{"id": 1331, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37425440, "diskUsed": 0}, {"id": 1340, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1341112, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:38.232905+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:38.736693+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:39.240621+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:39.744250+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:40.248461+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:40.752701+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:41.262471+00:00", "rdds": [{"id": 1407, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37573712, "diskUsed": 0}, {"id": 1416, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1209864, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:41.766257+00:00", "rdds": [{"id": 1407, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37573712, "diskUsed": 0}, {"id": 1416, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1209864, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:42.270081+00:00", "rdds": [{"id": 1407, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37573712, "diskUsed": 0}, {"id": 1416, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1209864, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:42.786749+00:00", "rdds": [{"id": 1407, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37573712, "diskUsed": 0}, {"id": 1416, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1209864, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:43.291478+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:43.794259+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:44.298159+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:44.801983+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:45.305945+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:45.810171+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:46.315211+00:00", "rdds": [{"id": 1483, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37623264, "diskUsed": 0}, {"id": 1492, "numPartitions": 3, "numCachedPartitions": 2, "memoryUsed": 830488, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:46.819723+00:00", "rdds": [{"id": 1483, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37623264, "diskUsed": 0}, {"id": 1492, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1328064, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:47.329423+00:00", "rdds": [{"id": 1483, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37623264, "diskUsed": 0}, {"id": 1492, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1328064, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:47.836239+00:00", "rdds": [{"id": 1483, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37623264, "diskUsed": 0}, {"id": 1492, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1328064, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:48.340870+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:48.948951+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:49.453672+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:49.957591+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:50.461259+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:50.965480+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:51.476198+00:00", "rdds": [{"id": 1559, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37358368, "diskUsed": 0}, {"id": 1568, "numPartitions": 3, "numCachedPartitions": 2, "memoryUsed": 804776, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:51.981018+00:00", "rdds": [{"id": 1559, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37358368, "diskUsed": 0}, {"id": 1568, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1259736, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:52.489133+00:00", "rdds": [{"id": 1559, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37358368, "diskUsed": 0}, {"id": 1568, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1259736, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:53.002250+00:00", "rdds": [{"id": 1559, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37358368, "diskUsed": 0}, {"id": 1568, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1259736, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:53.515628+00:00", "rdds": [{"id": 1559, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37358368, "diskUsed": 0}, {"id": 1568, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1259736, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:54.020221+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:54.524658+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:55.029187+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:55.534439+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:56.040609+00:00", "rdds": [{"id": 1635, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37612744, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:56.545526+00:00", "rdds": [{"id": 1635, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37612744, "diskUsed": 0}, {"id": 1644, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1322352, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:57.051266+00:00", "rdds": [{"id": 1635, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37612744, "diskUsed": 0}, {"id": 1644, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1322352, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:57.574055+00:00", "rdds": [{"id": 1635, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37612744, "diskUsed": 0}, {"id": 1644, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1322352, "diskUsed": 0}]}
+{"at": "2026-12-07T12:55:58.078887+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:58.585470+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:59.089515+00:00", "rdds": []}
+{"at": "2026-12-07T12:55:59.593269+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:00.097543+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:00.601083+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:01.108445+00:00", "rdds": [{"id": 1711, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37533176, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:01.620638+00:00", "rdds": [{"id": 1711, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37533176, "diskUsed": 0}, {"id": 1720, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1296624, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:02.126286+00:00", "rdds": [{"id": 1711, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37533176, "diskUsed": 0}, {"id": 1720, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1296624, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:02.633036+00:00", "rdds": [{"id": 1711, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37533176, "diskUsed": 0}, {"id": 1720, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1296624, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:03.137134+00:00", "rdds": [{"id": 1711, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37533176, "diskUsed": 0}, {"id": 1720, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1296624, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:03.641491+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:04.211420+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:04.715198+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:05.218948+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:05.722403+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:06.229260+00:00", "rdds": [{"id": 1787, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37382616, "diskUsed": 0}, {"id": 1796, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1290648, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:06.733508+00:00", "rdds": [{"id": 1787, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37382616, "diskUsed": 0}, {"id": 1796, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1290648, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:07.237550+00:00", "rdds": [{"id": 1787, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37382616, "diskUsed": 0}, {"id": 1796, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1290648, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:07.742791+00:00", "rdds": [{"id": 1787, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37382616, "diskUsed": 0}, {"id": 1796, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1290648, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:08.249000+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:08.752940+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:09.256364+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:09.759808+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:10.264065+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:10.775906+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:11.287748+00:00", "rdds": [{"id": 1863, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37515816, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:11.792289+00:00", "rdds": [{"id": 1863, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37515816, "diskUsed": 0}, {"id": 1872, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1345632, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:12.296831+00:00", "rdds": [{"id": 1863, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37515816, "diskUsed": 0}, {"id": 1872, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1345632, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:12.803548+00:00", "rdds": [{"id": 1863, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37515816, "diskUsed": 0}, {"id": 1872, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1345632, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:13.308083+00:00", "rdds": [{"id": 1863, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37515816, "diskUsed": 0}, {"id": 1872, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1345632, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:13.812722+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:14.316426+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:14.819878+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:15.323951+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:15.827488+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:16.331280+00:00", "rdds": [{"id": 1939, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37553504, "diskUsed": 0}, {"id": 1948, "numPartitions": 3, "numCachedPartitions": 1, "memoryUsed": 416200, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:16.845962+00:00", "rdds": [{"id": 1939, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37553504, "diskUsed": 0}, {"id": 1948, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1383680, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:17.349946+00:00", "rdds": [{"id": 1939, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37553504, "diskUsed": 0}, {"id": 1948, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1383680, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:17.856436+00:00", "rdds": [{"id": 1939, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37553504, "diskUsed": 0}, {"id": 1948, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1383680, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:18.364348+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:18.870206+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:19.445446+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:19.949472+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:20.453258+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:20.956643+00:00", "rdds": [{"id": 2015, "numPartitions": 3, "numCachedPartitions": 1, "memoryUsed": 11196696, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:21.460190+00:00", "rdds": [{"id": 2015, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37570144, "diskUsed": 0}, {"id": 2024, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1318400, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:21.965559+00:00", "rdds": [{"id": 2015, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37570144, "diskUsed": 0}, {"id": 2024, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1318400, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:22.470474+00:00", "rdds": [{"id": 2015, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37570144, "diskUsed": 0}, {"id": 2024, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1318400, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:22.975471+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:23.478816+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:23.982593+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:24.485627+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:24.989131+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:25.492442+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:25.996448+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:26.537191+00:00", "rdds": [{"id": 2091, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37496376, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:27.052378+00:00", "rdds": [{"id": 2091, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37496376, "diskUsed": 0}, {"id": 2100, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1339504, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:27.562124+00:00", "rdds": [{"id": 2091, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37496376, "diskUsed": 0}, {"id": 2100, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1339504, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:28.066131+00:00", "rdds": [{"id": 2091, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37496376, "diskUsed": 0}, {"id": 2100, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1339504, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:28.571774+00:00", "rdds": [{"id": 2091, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37496376, "diskUsed": 0}, {"id": 2100, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1339504, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:29.076021+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:29.579715+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:30.083711+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:30.587521+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:31.091456+00:00", "rdds": [{"id": 2167, "numPartitions": 3, "numCachedPartitions": 2, "memoryUsed": 24493184, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:31.596596+00:00", "rdds": [{"id": 2167, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37316616, "diskUsed": 0}, {"id": 2176, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1288280, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:32.101121+00:00", "rdds": [{"id": 2167, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37316616, "diskUsed": 0}, {"id": 2176, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1288280, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:32.606203+00:00", "rdds": [{"id": 2167, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37316616, "diskUsed": 0}, {"id": 2176, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1288280, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:33.114831+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:33.618230+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:34.121870+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:34.682622+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:35.186667+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:35.690328+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:36.194392+00:00", "rdds": [{"id": 2243, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37587288, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:36.765179+00:00", "rdds": [{"id": 2243, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37587288, "diskUsed": 0}, {"id": 2252, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1304488, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:37.288323+00:00", "rdds": [{"id": 2243, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37587288, "diskUsed": 0}, {"id": 2252, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1304488, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:37.793951+00:00", "rdds": [{"id": 2243, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37587288, "diskUsed": 0}, {"id": 2252, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1304488, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:38.298728+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:38.803598+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:39.306791+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:39.810464+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:40.313763+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:40.817189+00:00", "rdds": [{"id": 2319, "numPartitions": 3, "numCachedPartitions": 1, "memoryUsed": 11686424, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:41.320498+00:00", "rdds": [{"id": 2319, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37279176, "diskUsed": 0}, {"id": 2328, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1300240, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:41.847393+00:00", "rdds": [{"id": 2319, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37279176, "diskUsed": 0}, {"id": 2328, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1300240, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:42.351605+00:00", "rdds": [{"id": 2319, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37279176, "diskUsed": 0}, {"id": 2328, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1300240, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:42.855028+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:43.360573+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:43.864618+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:44.368531+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:44.872288+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:45.375959+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:45.880179+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:46.384201+00:00", "rdds": [{"id": 2395, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37634416, "diskUsed": 0}, {"id": 2404, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1264376, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:46.892476+00:00", "rdds": [{"id": 2395, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37634416, "diskUsed": 0}, {"id": 2404, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1264376, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:47.401776+00:00", "rdds": [{"id": 2395, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37634416, "diskUsed": 0}, {"id": 2404, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1264376, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:47.906049+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:48.409749+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:48.913105+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:49.416521+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:49.977760+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:50.481524+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:50.986579+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:51.490882+00:00", "rdds": [{"id": 2471, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37685824, "diskUsed": 0}, {"id": 2480, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1290504, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:51.999928+00:00", "rdds": [{"id": 2471, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37685824, "diskUsed": 0}, {"id": 2480, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1290504, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:52.504390+00:00", "rdds": [{"id": 2471, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37685824, "diskUsed": 0}, {"id": 2480, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1290504, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:53.010288+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:53.513887+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:54.017045+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:54.520254+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:55.024384+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:55.527999+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:56.033092+00:00", "rdds": [{"id": 2547, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37815208, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:56.537341+00:00", "rdds": [{"id": 2547, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37815208, "diskUsed": 0}, {"id": 2556, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1305760, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:57.041664+00:00", "rdds": [{"id": 2547, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37815208, "diskUsed": 0}, {"id": 2556, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1305760, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:57.547820+00:00", "rdds": [{"id": 2547, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37815208, "diskUsed": 0}, {"id": 2556, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1305760, "diskUsed": 0}]}
+{"at": "2026-12-07T12:56:58.051730+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:58.556265+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:59.060018+00:00", "rdds": []}
+{"at": "2026-12-07T12:56:59.563326+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:00.066471+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:00.573525+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:01.081543+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:01.593375+00:00", "rdds": [{"id": 2623, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37601368, "diskUsed": 0}, {"id": 2632, "numPartitions": 3, "numCachedPartitions": 1, "memoryUsed": 401648, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:02.096948+00:00", "rdds": [{"id": 2623, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37601368, "diskUsed": 0}, {"id": 2632, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1295752, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:02.600735+00:00", "rdds": [{"id": 2623, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37601368, "diskUsed": 0}, {"id": 2632, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1295752, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:03.104859+00:00", "rdds": [{"id": 2623, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37601368, "diskUsed": 0}, {"id": 2632, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1295752, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:03.608038+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:04.110999+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:04.614674+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:05.195338+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:05.698853+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:06.202126+00:00", "rdds": [{"id": 2699, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37539160, "diskUsed": 0}, {"id": 2708, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1321128, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:06.709518+00:00", "rdds": [{"id": 2699, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37539160, "diskUsed": 0}, {"id": 2708, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1321128, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:07.213936+00:00", "rdds": [{"id": 2699, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37539160, "diskUsed": 0}, {"id": 2708, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1321128, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:07.718482+00:00", "rdds": [{"id": 2699, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37539160, "diskUsed": 0}, {"id": 2708, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1321128, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:08.221972+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:08.725480+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:09.228964+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:09.732501+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:10.235883+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:10.739112+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:11.248206+00:00", "rdds": [{"id": 2775, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37549144, "diskUsed": 0}, {"id": 2784, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1324504, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:11.751753+00:00", "rdds": [{"id": 2775, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37549144, "diskUsed": 0}, {"id": 2784, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1324504, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:12.255473+00:00", "rdds": [{"id": 2775, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37549144, "diskUsed": 0}, {"id": 2784, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1324504, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:12.759803+00:00", "rdds": [{"id": 2775, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37549144, "diskUsed": 0}, {"id": 2784, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1324504, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:13.265168+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:13.769307+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:14.272927+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:14.776688+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:15.280235+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:15.783769+00:00", "rdds": [{"id": 2851, "numPartitions": 3, "numCachedPartitions": 1, "memoryUsed": 11025984, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:16.287384+00:00", "rdds": [{"id": 2851, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37600168, "diskUsed": 0}, {"id": 2860, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1295528, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:16.793924+00:00", "rdds": [{"id": 2851, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37600168, "diskUsed": 0}, {"id": 2860, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1295528, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:17.298690+00:00", "rdds": [{"id": 2851, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37600168, "diskUsed": 0}, {"id": 2860, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1295528, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:17.803281+00:00", "rdds": [{"id": 2851, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37600168, "diskUsed": 0}, {"id": 2860, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1295528, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:18.307130+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:18.811241+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:19.315302+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:19.818795+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:20.391414+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:20.897906+00:00", "rdds": [{"id": 2927, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37429328, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:21.402677+00:00", "rdds": [{"id": 2927, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37429328, "diskUsed": 0}, {"id": 2936, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1276832, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:21.906141+00:00", "rdds": [{"id": 2927, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37429328, "diskUsed": 0}, {"id": 2936, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1276832, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:22.411525+00:00", "rdds": [{"id": 2927, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37429328, "diskUsed": 0}, {"id": 2936, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1276832, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:22.917049+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:23.425037+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:23.928237+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:24.431538+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:24.935574+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:25.438731+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:25.942210+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:26.446414+00:00", "rdds": [{"id": 3003, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37452776, "diskUsed": 0}, {"id": 3012, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1300320, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:26.959930+00:00", "rdds": [{"id": 3003, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37452776, "diskUsed": 0}, {"id": 3012, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1300320, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:27.465179+00:00", "rdds": [{"id": 3003, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37452776, "diskUsed": 0}, {"id": 3012, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1300320, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:27.968882+00:00", "rdds": [{"id": 3003, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37452776, "diskUsed": 0}, {"id": 3012, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1300320, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:28.472510+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:28.975844+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:29.479644+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:29.983251+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:30.487098+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:30.990916+00:00", "rdds": [{"id": 3079, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37632832, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:31.495138+00:00", "rdds": [{"id": 3079, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37632832, "diskUsed": 0}, {"id": 3088, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1315264, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:32.003069+00:00", "rdds": [{"id": 3079, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37632832, "diskUsed": 0}, {"id": 3088, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1315264, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:32.508649+00:00", "rdds": [{"id": 3079, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37632832, "diskUsed": 0}, {"id": 3088, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1315264, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:33.022279+00:00", "rdds": [{"id": 3079, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37632832, "diskUsed": 0}, {"id": 3088, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1315264, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:33.526367+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:34.029683+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:34.532577+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:35.035526+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:35.632578+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:36.144751+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:36.650510+00:00", "rdds": [{"id": 3155, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37632624, "diskUsed": 0}, {"id": 3164, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1320960, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:37.155775+00:00", "rdds": [{"id": 3155, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37632624, "diskUsed": 0}, {"id": 3164, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1320960, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:37.659857+00:00", "rdds": [{"id": 3155, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37632624, "diskUsed": 0}, {"id": 3164, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1320960, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:38.167067+00:00", "rdds": [{"id": 3155, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37632624, "diskUsed": 0}, {"id": 3164, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1320960, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:38.671354+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:39.174903+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:39.680469+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:40.185155+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:40.688821+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:41.193243+00:00", "rdds": [{"id": 3231, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37544680, "diskUsed": 0}, {"id": 3240, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1335248, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:41.704686+00:00", "rdds": [{"id": 3231, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37544680, "diskUsed": 0}, {"id": 3240, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1335248, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:42.208611+00:00", "rdds": [{"id": 3231, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37544680, "diskUsed": 0}, {"id": 3240, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1335248, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:42.714666+00:00", "rdds": [{"id": 3231, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37544680, "diskUsed": 0}, {"id": 3240, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1335248, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:43.219028+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:43.722879+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:44.226305+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:44.729706+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:45.233367+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:45.736533+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:46.246358+00:00", "rdds": [{"id": 3307, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37562376, "diskUsed": 0}, {"id": 3316, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1380608, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:46.749502+00:00", "rdds": [{"id": 3307, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37562376, "diskUsed": 0}, {"id": 3316, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1380608, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:47.252924+00:00", "rdds": [{"id": 3307, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37562376, "diskUsed": 0}, {"id": 3316, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1380608, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:47.760574+00:00", "rdds": [{"id": 3307, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37562376, "diskUsed": 0}, {"id": 3316, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1380608, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:48.263823+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:48.767255+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:49.271304+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:49.774443+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:50.277996+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:50.851025+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:51.361503+00:00", "rdds": [{"id": 3383, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37494952, "diskUsed": 0}, {"id": 3392, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1279424, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:51.866258+00:00", "rdds": [{"id": 3383, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37494952, "diskUsed": 0}, {"id": 3392, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1279424, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:52.369888+00:00", "rdds": [{"id": 3383, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37494952, "diskUsed": 0}, {"id": 3392, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1279424, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:52.876267+00:00", "rdds": [{"id": 3383, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37494952, "diskUsed": 0}, {"id": 3392, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1279424, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:53.404394+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:53.908337+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:54.412806+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:54.916638+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:55.420021+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:55.924045+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:56.446395+00:00", "rdds": [{"id": 3459, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37044536, "diskUsed": 0}, {"id": 3468, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1256464, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:56.954210+00:00", "rdds": [{"id": 3459, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37044536, "diskUsed": 0}, {"id": 3468, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1256464, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:57.468892+00:00", "rdds": [{"id": 3459, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37044536, "diskUsed": 0}, {"id": 3468, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1256464, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:57.973044+00:00", "rdds": [{"id": 3459, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37044536, "diskUsed": 0}, {"id": 3468, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1256464, "diskUsed": 0}]}
+{"at": "2026-12-07T12:57:58.476776+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:58.980299+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:59.483353+00:00", "rdds": []}
+{"at": "2026-12-07T12:57:59.986862+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:00.490882+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:00.995557+00:00", "rdds": [{"id": 3535, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37562368, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:01.504639+00:00", "rdds": [{"id": 3535, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37562368, "diskUsed": 0}, {"id": 3544, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1323792, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:02.011717+00:00", "rdds": [{"id": 3535, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37562368, "diskUsed": 0}, {"id": 3544, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1323792, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:02.515793+00:00", "rdds": [{"id": 3535, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37562368, "diskUsed": 0}, {"id": 3544, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1323792, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:03.020276+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:03.524264+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:04.027381+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:04.530905+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:05.034536+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:05.537159+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:06.124425+00:00", "rdds": [{"id": 3611, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37610872, "diskUsed": 0}, {"id": 3620, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1325416, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:06.627498+00:00", "rdds": [{"id": 3611, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37610872, "diskUsed": 0}, {"id": 3620, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1325416, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:07.131206+00:00", "rdds": [{"id": 3611, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37610872, "diskUsed": 0}, {"id": 3620, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1325416, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:07.665463+00:00", "rdds": [{"id": 3611, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37610872, "diskUsed": 0}, {"id": 3620, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1325416, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:08.169302+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:08.673080+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:09.176195+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:09.680243+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:10.183281+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:10.686894+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:11.193739+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:11.711875+00:00", "rdds": [{"id": 3687, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37497936, "diskUsed": 0}, {"id": 3696, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1311848, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:12.223050+00:00", "rdds": [{"id": 3687, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37497936, "diskUsed": 0}, {"id": 3696, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1311848, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:12.726670+00:00", "rdds": [{"id": 3687, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37497936, "diskUsed": 0}, {"id": 3696, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1311848, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:13.233437+00:00", "rdds": [{"id": 3687, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37497936, "diskUsed": 0}, {"id": 3696, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1311848, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:13.737786+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:14.240874+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:14.744196+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:15.247390+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:15.750888+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:16.284891+00:00", "rdds": [{"id": 3763, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37620104, "diskUsed": 0}, {"id": 3772, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1322656, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:16.791077+00:00", "rdds": [{"id": 3763, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37620104, "diskUsed": 0}, {"id": 3772, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1322656, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:17.294721+00:00", "rdds": [{"id": 3763, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37620104, "diskUsed": 0}, {"id": 3772, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1322656, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:17.798974+00:00", "rdds": [{"id": 3763, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37620104, "diskUsed": 0}, {"id": 3772, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1322656, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:18.302105+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:18.806603+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:19.309677+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:19.813014+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:20.316217+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:20.821323+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:21.433175+00:00", "rdds": [{"id": 3839, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37626176, "diskUsed": 0}, {"id": 3848, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1324616, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:21.949181+00:00", "rdds": [{"id": 3839, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37626176, "diskUsed": 0}, {"id": 3848, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1324616, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:22.453817+00:00", "rdds": [{"id": 3839, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37626176, "diskUsed": 0}, {"id": 3848, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1324616, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:22.958000+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:23.470454+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:23.973603+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:24.477425+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:24.980901+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:25.484162+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:25.987730+00:00", "rdds": [{"id": 3915, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37648648, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:26.491324+00:00", "rdds": [{"id": 3915, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37648648, "diskUsed": 0}, {"id": 3924, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1328912, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:26.996612+00:00", "rdds": [{"id": 3915, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37648648, "diskUsed": 0}, {"id": 3924, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1328912, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:27.506817+00:00", "rdds": [{"id": 3915, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37648648, "diskUsed": 0}, {"id": 3924, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1328912, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:28.012607+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:28.517215+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:29.020289+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:29.524396+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:30.027460+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:30.530837+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:31.035436+00:00", "rdds": [{"id": 3991, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37646736, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:31.539522+00:00", "rdds": [{"id": 3991, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37646736, "diskUsed": 0}, {"id": 4000, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1214312, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:32.042527+00:00", "rdds": [{"id": 3991, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37646736, "diskUsed": 0}, {"id": 4000, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1214312, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:32.546157+00:00", "rdds": [{"id": 3991, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37646736, "diskUsed": 0}, {"id": 4000, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1214312, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:33.049514+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:33.553116+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:34.055988+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:34.559180+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:35.062755+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:35.565937+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:36.079377+00:00", "rdds": [{"id": 4067, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37516656, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:36.778836+00:00", "rdds": [{"id": 4067, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37516656, "diskUsed": 0}, {"id": 4076, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1190568, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:37.282432+00:00", "rdds": [{"id": 4067, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37516656, "diskUsed": 0}, {"id": 4076, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1190568, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:37.786101+00:00", "rdds": [{"id": 4067, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37516656, "diskUsed": 0}, {"id": 4076, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1190568, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:38.289769+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:38.793319+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:39.296573+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:39.800425+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:40.303548+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:40.807814+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:41.316166+00:00", "rdds": [{"id": 4143, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37422840, "diskUsed": 0}, {"id": 4152, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1377504, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:41.820064+00:00", "rdds": [{"id": 4143, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37422840, "diskUsed": 0}, {"id": 4152, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1377504, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:42.329991+00:00", "rdds": [{"id": 4143, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37422840, "diskUsed": 0}, {"id": 4152, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1377504, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:42.869917+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:43.375747+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:43.878968+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:44.382408+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:44.885373+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:45.389277+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:45.893679+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:46.401256+00:00", "rdds": [{"id": 4219, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37612168, "diskUsed": 0}, {"id": 4228, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1297552, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:46.904952+00:00", "rdds": [{"id": 4219, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37612168, "diskUsed": 0}, {"id": 4228, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1297552, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:47.412513+00:00", "rdds": [{"id": 4219, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37612168, "diskUsed": 0}, {"id": 4228, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1297552, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:47.916604+00:00", "rdds": [{"id": 4219, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37612168, "diskUsed": 0}, {"id": 4228, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1297552, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:48.424928+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:48.927666+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:49.430792+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:49.933902+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:50.437548+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:50.943159+00:00", "rdds": [{"id": 4295, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37554648, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:51.510690+00:00", "rdds": [{"id": 4295, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37554648, "diskUsed": 0}, {"id": 4304, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1271008, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:52.083947+00:00", "rdds": [{"id": 4295, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37554648, "diskUsed": 0}, {"id": 4304, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1271008, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:52.588860+00:00", "rdds": [{"id": 4295, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37554648, "diskUsed": 0}, {"id": 4304, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1271008, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:53.094250+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:53.598112+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:54.101522+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:54.605354+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:55.108450+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:55.611701+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:56.115113+00:00", "rdds": [{"id": 4371, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37659352, "diskUsed": 0}, {"id": 4380, "numPartitions": 3, "numCachedPartitions": 2, "memoryUsed": 838672, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:56.645502+00:00", "rdds": [{"id": 4371, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37659352, "diskUsed": 0}, {"id": 4380, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1287560, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:57.149302+00:00", "rdds": [{"id": 4371, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37659352, "diskUsed": 0}, {"id": 4380, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1287560, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:57.662539+00:00", "rdds": [{"id": 4371, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37659352, "diskUsed": 0}, {"id": 4380, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1287560, "diskUsed": 0}]}
+{"at": "2026-12-07T12:58:58.166904+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:58.672793+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:59.175934+00:00", "rdds": []}
+{"at": "2026-12-07T12:58:59.679261+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:00.182106+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:00.685607+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:01.193504+00:00", "rdds": [{"id": 4447, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37531280, "diskUsed": 0}, {"id": 4456, "numPartitions": 3, "numCachedPartitions": 1, "memoryUsed": 421336, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:01.704003+00:00", "rdds": [{"id": 4447, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37531280, "diskUsed": 0}, {"id": 4456, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1292808, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:02.207750+00:00", "rdds": [{"id": 4447, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37531280, "diskUsed": 0}, {"id": 4456, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1292808, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:02.716861+00:00", "rdds": [{"id": 4447, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37531280, "diskUsed": 0}, {"id": 4456, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1292808, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:03.224190+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:03.727598+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:04.231466+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:04.734846+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:05.237713+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:05.740538+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:06.244238+00:00", "rdds": [{"id": 4523, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37553336, "diskUsed": 0}, {"id": 4532, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1291792, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:06.747199+00:00", "rdds": [{"id": 4523, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37553336, "diskUsed": 0}, {"id": 4532, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1291792, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:07.319659+00:00", "rdds": [{"id": 4523, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37553336, "diskUsed": 0}, {"id": 4532, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1291792, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:07.828260+00:00", "rdds": [{"id": 4523, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37553336, "diskUsed": 0}, {"id": 4532, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1291792, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:08.332193+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:08.835705+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:09.338770+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:09.841523+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:10.344547+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:10.847986+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:11.352139+00:00", "rdds": [{"id": 4599, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37453696, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:11.855666+00:00", "rdds": [{"id": 4599, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37453696, "diskUsed": 0}, {"id": 4608, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1243408, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:12.359930+00:00", "rdds": [{"id": 4599, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37453696, "diskUsed": 0}, {"id": 4608, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1243408, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:12.863889+00:00", "rdds": [{"id": 4599, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37453696, "diskUsed": 0}, {"id": 4608, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1243408, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:13.367546+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:13.870866+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:14.373892+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:14.876943+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:15.380070+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:15.882774+00:00", "rdds": [{"id": 4675, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37263024, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:16.386945+00:00", "rdds": [{"id": 4675, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37263024, "diskUsed": 0}, {"id": 4684, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1280144, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:16.891133+00:00", "rdds": [{"id": 4675, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37263024, "diskUsed": 0}, {"id": 4684, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1280144, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:17.402009+00:00", "rdds": [{"id": 4675, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37263024, "diskUsed": 0}, {"id": 4684, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1280144, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:17.914327+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:18.417456+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:18.920531+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:19.426246+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:19.929399+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:20.432376+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:20.936144+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:21.439612+00:00", "rdds": [{"id": 4751, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37465792, "diskUsed": 0}, {"id": 4760, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1325336, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:21.946617+00:00", "rdds": [{"id": 4751, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37465792, "diskUsed": 0}, {"id": 4760, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1325336, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:22.524575+00:00", "rdds": [{"id": 4751, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37465792, "diskUsed": 0}, {"id": 4760, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1325336, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:23.071399+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:23.584110+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:24.087161+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:24.590462+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:25.094030+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:25.597354+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:26.100187+00:00", "rdds": [{"id": 4827, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37569944, "diskUsed": 0}, {"id": 4836, "numPartitions": 3, "numCachedPartitions": 2, "memoryUsed": 800272, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:26.603430+00:00", "rdds": [{"id": 4827, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37569944, "diskUsed": 0}, {"id": 4836, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1317568, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:27.106258+00:00", "rdds": [{"id": 4827, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37569944, "diskUsed": 0}, {"id": 4836, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1317568, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:27.613054+00:00", "rdds": [{"id": 4827, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37569944, "diskUsed": 0}, {"id": 4836, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1317568, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:28.115945+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:28.618806+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:29.121514+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:29.624976+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:30.127989+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:30.631059+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:31.134270+00:00", "rdds": [{"id": 4903, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37607968, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:31.637598+00:00", "rdds": [{"id": 4903, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37607968, "diskUsed": 0}, {"id": 4912, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1304544, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:32.140965+00:00", "rdds": [{"id": 4903, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37607968, "diskUsed": 0}, {"id": 4912, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1304544, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:32.648901+00:00", "rdds": [{"id": 4903, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37607968, "diskUsed": 0}, {"id": 4912, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1304544, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:33.152331+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:33.655316+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:34.158646+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:34.661460+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:35.163866+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:35.666454+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:36.193952+00:00", "rdds": [{"id": 4979, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37551912, "diskUsed": 0}, {"id": 4988, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1278056, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:36.706412+00:00", "rdds": [{"id": 4979, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37551912, "diskUsed": 0}, {"id": 4988, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1278056, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:37.212209+00:00", "rdds": [{"id": 4979, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37551912, "diskUsed": 0}, {"id": 4988, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1278056, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:37.906077+00:00", "rdds": [{"id": 4979, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37551912, "diskUsed": 0}, {"id": 4988, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1278056, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:38.411840+00:00", "rdds": [{"id": 4979, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37551912, "diskUsed": 0}, {"id": 4988, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1278056, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:38.916939+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:39.423355+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:39.926408+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:40.428853+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:40.932183+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:41.435390+00:00", "rdds": [{"id": 5055, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37496784, "diskUsed": 0}, {"id": 5064, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1269208, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:41.944975+00:00", "rdds": [{"id": 5055, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37496784, "diskUsed": 0}, {"id": 5064, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1269208, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:42.460390+00:00", "rdds": [{"id": 5055, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37496784, "diskUsed": 0}, {"id": 5064, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1269208, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:42.963930+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:43.467104+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:43.970194+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:44.473123+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:44.976241+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:45.478955+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:45.984162+00:00", "rdds": [{"id": 5131, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37462856, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:46.488076+00:00", "rdds": [{"id": 5131, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37462856, "diskUsed": 0}, {"id": 5140, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1308312, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:46.993615+00:00", "rdds": [{"id": 5131, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37462856, "diskUsed": 0}, {"id": 5140, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1308312, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:47.542211+00:00", "rdds": [{"id": 5131, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37462856, "diskUsed": 0}, {"id": 5140, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1308312, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:48.045500+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:48.548697+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:49.051707+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:49.554799+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:50.057673+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:50.561178+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:51.067800+00:00", "rdds": [{"id": 5207, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37588568, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:51.571222+00:00", "rdds": [{"id": 5207, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37588568, "diskUsed": 0}, {"id": 5216, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1302272, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:52.074491+00:00", "rdds": [{"id": 5207, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37588568, "diskUsed": 0}, {"id": 5216, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1302272, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:52.578435+00:00", "rdds": [{"id": 5207, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37588568, "diskUsed": 0}, {"id": 5216, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1302272, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:53.224496+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:53.727474+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:54.229931+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:54.733024+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:55.236304+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:55.738902+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:56.242344+00:00", "rdds": [{"id": 5283, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37583136, "diskUsed": 0}, {"id": 5292, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1331776, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:56.750102+00:00", "rdds": [{"id": 5283, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37583136, "diskUsed": 0}, {"id": 5292, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1331776, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:57.253310+00:00", "rdds": [{"id": 5283, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37583136, "diskUsed": 0}, {"id": 5292, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1331776, "diskUsed": 0}]}
+{"at": "2026-12-07T12:59:57.756267+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:58.259079+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:58.762180+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:59.265489+00:00", "rdds": []}
+{"at": "2026-12-07T12:59:59.768488+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:00.271815+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:00.774428+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:01.279024+00:00", "rdds": [{"id": 5359, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37463112, "diskUsed": 0}, {"id": 5368, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1339632, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:01.788080+00:00", "rdds": [{"id": 5359, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37463112, "diskUsed": 0}, {"id": 5368, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1339632, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:02.291220+00:00", "rdds": [{"id": 5359, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37463112, "diskUsed": 0}, {"id": 5368, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1339632, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:02.794671+00:00", "rdds": [{"id": 5359, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37463112, "diskUsed": 0}, {"id": 5368, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1339632, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:03.302837+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:03.805781+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:04.308999+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:04.812099+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:05.315046+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:05.818140+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:06.325687+00:00", "rdds": [{"id": 5435, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37508096, "diskUsed": 0}, {"id": 5444, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1342976, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:06.830191+00:00", "rdds": [{"id": 5435, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37508096, "diskUsed": 0}, {"id": 5444, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1342976, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:07.336887+00:00", "rdds": [{"id": 5435, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37508096, "diskUsed": 0}, {"id": 5444, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1342976, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:07.840177+00:00", "rdds": [{"id": 5435, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37508096, "diskUsed": 0}, {"id": 5444, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1342976, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:08.430127+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:08.933179+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:09.436903+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:09.939724+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:10.442701+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:10.948148+00:00", "rdds": [{"id": 5511, "numPartitions": 3, "numCachedPartitions": 1, "memoryUsed": 12278520, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:11.464575+00:00", "rdds": [{"id": 5511, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37690264, "diskUsed": 0}, {"id": 5520, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1352088, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:11.971735+00:00", "rdds": [{"id": 5511, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37690264, "diskUsed": 0}, {"id": 5520, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1352088, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:12.475739+00:00", "rdds": [{"id": 5511, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37690264, "diskUsed": 0}, {"id": 5520, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1352088, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:12.980843+00:00", "rdds": [{"id": 5511, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37690264, "diskUsed": 0}, {"id": 5520, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1352088, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:13.484221+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:13.988701+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:14.491766+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:14.994661+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:15.497739+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:16.000590+00:00", "rdds": [{"id": 5587, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37518152, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:16.505028+00:00", "rdds": [{"id": 5587, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37518152, "diskUsed": 0}, {"id": 5596, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1279688, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:17.009750+00:00", "rdds": [{"id": 5587, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37518152, "diskUsed": 0}, {"id": 5596, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1279688, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:17.523153+00:00", "rdds": [{"id": 5587, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37518152, "diskUsed": 0}, {"id": 5596, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1279688, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:18.027619+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:18.530631+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:19.033296+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:19.536125+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:20.039050+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:20.541785+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:21.050917+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:21.555830+00:00", "rdds": [{"id": 5663, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37736808, "diskUsed": 0}, {"id": 5672, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1361480, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:22.059512+00:00", "rdds": [{"id": 5663, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37736808, "diskUsed": 0}, {"id": 5672, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1361480, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:22.562762+00:00", "rdds": [{"id": 5663, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37736808, "diskUsed": 0}, {"id": 5672, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1361480, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:23.070035+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:23.650725+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:24.153502+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:24.656416+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:25.159395+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:25.662247+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:26.165845+00:00", "rdds": [{"id": 5739, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37467504, "diskUsed": 0}, {"id": 5748, "numPartitions": 3, "numCachedPartitions": 2, "memoryUsed": 803104, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:26.669073+00:00", "rdds": [{"id": 5739, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37467504, "diskUsed": 0}, {"id": 5748, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1332664, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:27.172290+00:00", "rdds": [{"id": 5739, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37467504, "diskUsed": 0}, {"id": 5748, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1332664, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:27.682409+00:00", "rdds": [{"id": 5739, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37467504, "diskUsed": 0}, {"id": 5748, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1332664, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:28.188691+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:28.692911+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:29.195953+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:29.699107+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:30.201837+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:30.704895+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:31.208328+00:00", "rdds": [{"id": 5815, "numPartitions": 3, "numCachedPartitions": 1, "memoryUsed": 11557440, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:31.720821+00:00", "rdds": [{"id": 5815, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37588224, "diskUsed": 0}, {"id": 5824, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1358576, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:32.223933+00:00", "rdds": [{"id": 5815, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37588224, "diskUsed": 0}, {"id": 5824, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1358576, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:32.726672+00:00", "rdds": [{"id": 5815, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37588224, "diskUsed": 0}, {"id": 5824, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1358576, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:33.229903+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:33.732892+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:34.235770+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:34.738889+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:35.241486+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:35.744969+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:36.252148+00:00", "rdds": [{"id": 5891, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37546480, "diskUsed": 0}, {"id": 5900, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1314416, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:36.755768+00:00", "rdds": [{"id": 5891, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37546480, "diskUsed": 0}, {"id": 5900, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1314416, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:37.259483+00:00", "rdds": [{"id": 5891, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37546480, "diskUsed": 0}, {"id": 5900, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1314416, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:37.762570+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:38.266248+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:38.818007+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:39.320517+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:39.823347+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:40.326305+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:40.829528+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:41.333466+00:00", "rdds": [{"id": 5967, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37612256, "diskUsed": 0}, {"id": 5976, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1297344, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:41.846982+00:00", "rdds": [{"id": 5967, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37612256, "diskUsed": 0}, {"id": 5976, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1297344, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:42.350357+00:00", "rdds": [{"id": 5967, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37612256, "diskUsed": 0}, {"id": 5976, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1297344, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:42.857476+00:00", "rdds": [{"id": 5967, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37612256, "diskUsed": 0}, {"id": 5976, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1297344, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:43.360595+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:43.863647+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:44.366756+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:44.869753+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:45.372340+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:45.874853+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:46.385189+00:00", "rdds": [{"id": 6043, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37562520, "diskUsed": 0}, {"id": 6052, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1318712, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:46.902380+00:00", "rdds": [{"id": 6043, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37562520, "diskUsed": 0}, {"id": 6052, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1318712, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:47.409043+00:00", "rdds": [{"id": 6043, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37562520, "diskUsed": 0}, {"id": 6052, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1318712, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:47.912695+00:00", "rdds": [{"id": 6043, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37562520, "diskUsed": 0}, {"id": 6052, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1318712, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:48.416905+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:48.919967+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:49.423004+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:49.926444+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:50.429650+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:50.932745+00:00", "rdds": [{"id": 6119, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37670576, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:51.436638+00:00", "rdds": [{"id": 6119, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37670576, "diskUsed": 0}, {"id": 6128, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1348904, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:51.940461+00:00", "rdds": [{"id": 6119, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37670576, "diskUsed": 0}, {"id": 6128, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1348904, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:52.443847+00:00", "rdds": [{"id": 6119, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37670576, "diskUsed": 0}, {"id": 6128, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1348904, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:52.946825+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:53.449787+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:54.002579+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:54.505819+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:55.008881+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:55.511995+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:56.014834+00:00", "rdds": [{"id": 6195, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37493696, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:56.520264+00:00", "rdds": [{"id": 6195, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37493696, "diskUsed": 0}, {"id": 6204, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1277424, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:57.022744+00:00", "rdds": [{"id": 6195, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37493696, "diskUsed": 0}, {"id": 6204, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1277424, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:57.533542+00:00", "rdds": [{"id": 6195, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37493696, "diskUsed": 0}, {"id": 6204, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1277424, "diskUsed": 0}]}
+{"at": "2026-12-07T13:00:58.040018+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:58.542887+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:59.045889+00:00", "rdds": []}
+{"at": "2026-12-07T13:00:59.548264+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:00.051118+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:00.554159+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:01.058007+00:00", "rdds": [{"id": 6271, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37688824, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:01.561667+00:00", "rdds": [{"id": 6271, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37688824, "diskUsed": 0}, {"id": 6280, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1369688, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:02.064508+00:00", "rdds": [{"id": 6271, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37688824, "diskUsed": 0}, {"id": 6280, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1369688, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:02.567666+00:00", "rdds": [{"id": 6271, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37688824, "diskUsed": 0}, {"id": 6280, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1369688, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:03.071238+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:03.574079+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:04.077152+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:04.580015+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:05.082609+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:05.585788+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:06.088581+00:00", "rdds": [{"id": 6347, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37593768, "diskUsed": 0}, {"id": 6356, "numPartitions": 3, "numCachedPartitions": 1, "memoryUsed": 417336, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:06.591642+00:00", "rdds": [{"id": 6347, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37593768, "diskUsed": 0}, {"id": 6356, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1331992, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:07.094563+00:00", "rdds": [{"id": 6347, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37593768, "diskUsed": 0}, {"id": 6356, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1331992, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:07.602101+00:00", "rdds": [{"id": 6347, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37593768, "diskUsed": 0}, {"id": 6356, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1331992, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:08.105520+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:08.608167+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:09.182437+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:09.685849+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:10.189096+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:10.691559+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:11.194427+00:00", "rdds": [{"id": 6423, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37362952, "diskUsed": 0}, {"id": 6432, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1334296, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:11.697265+00:00", "rdds": [{"id": 6423, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37362952, "diskUsed": 0}, {"id": 6432, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1334296, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:12.200720+00:00", "rdds": [{"id": 6423, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37362952, "diskUsed": 0}, {"id": 6432, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1334296, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:12.704644+00:00", "rdds": [{"id": 6423, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37362952, "diskUsed": 0}, {"id": 6432, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1334296, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:13.212135+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:13.715205+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:14.218019+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:14.721166+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:15.223939+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:15.726658+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:16.229540+00:00", "rdds": [{"id": 6499, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37421960, "diskUsed": 0}, {"id": 6508, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1327088, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:16.746198+00:00", "rdds": [{"id": 6499, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37421960, "diskUsed": 0}, {"id": 6508, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1327088, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:17.249190+00:00", "rdds": [{"id": 6499, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37421960, "diskUsed": 0}, {"id": 6508, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1327088, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:17.758582+00:00", "rdds": [{"id": 6499, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37421960, "diskUsed": 0}, {"id": 6508, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1327088, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:18.262764+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:18.765565+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:19.268439+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:19.771222+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:20.274153+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:20.777146+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:21.280975+00:00", "rdds": [{"id": 6575, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37496464, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:21.785838+00:00", "rdds": [{"id": 6575, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37496464, "diskUsed": 0}, {"id": 6584, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1339664, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:22.289293+00:00", "rdds": [{"id": 6575, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37496464, "diskUsed": 0}, {"id": 6584, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1339664, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:22.793497+00:00", "rdds": [{"id": 6575, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37496464, "diskUsed": 0}, {"id": 6584, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1339664, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:23.296982+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:23.800190+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:24.361609+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:24.864777+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:25.368037+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:25.870898+00:00", "rdds": [{"id": 6651, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37515176, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:26.374351+00:00", "rdds": [{"id": 6651, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37515176, "diskUsed": 0}, {"id": 6660, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1249392, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:26.899147+00:00", "rdds": [{"id": 6651, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37515176, "diskUsed": 0}, {"id": 6660, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1249392, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:27.402175+00:00", "rdds": [{"id": 6651, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37515176, "diskUsed": 0}, {"id": 6660, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1249392, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:27.907839+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:28.410565+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:28.913173+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:29.415455+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:29.918545+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:30.420992+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:30.924069+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:31.428073+00:00", "rdds": [{"id": 6727, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37554880, "diskUsed": 0}, {"id": 6736, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1313680, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:31.931634+00:00", "rdds": [{"id": 6727, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37554880, "diskUsed": 0}, {"id": 6736, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1313680, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:32.434221+00:00", "rdds": [{"id": 6727, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37554880, "diskUsed": 0}, {"id": 6736, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1313680, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:32.937301+00:00", "rdds": [{"id": 6727, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37554880, "diskUsed": 0}, {"id": 6736, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1313680, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:33.441533+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:33.944536+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:34.447137+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:34.949803+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:35.452298+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:35.955523+00:00", "rdds": [{"id": 6803, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37805384, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:36.459213+00:00", "rdds": [{"id": 6803, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37805384, "diskUsed": 0}, {"id": 6812, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1276136, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:36.962806+00:00", "rdds": [{"id": 6803, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37805384, "diskUsed": 0}, {"id": 6812, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1276136, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:37.474407+00:00", "rdds": [{"id": 6803, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37805384, "diskUsed": 0}, {"id": 6812, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1276136, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:37.980289+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:38.483426+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:38.986865+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:39.568217+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:40.071206+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:40.574405+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:41.079842+00:00", "rdds": [{"id": 6879, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37502464, "diskUsed": 0}, {"id": 6888, "numPartitions": 3, "numCachedPartitions": 1, "memoryUsed": 416456, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:41.583258+00:00", "rdds": [{"id": 6879, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37502464, "diskUsed": 0}, {"id": 6888, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1377232, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:42.086357+00:00", "rdds": [{"id": 6879, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37502464, "diskUsed": 0}, {"id": 6888, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1377232, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:42.589355+00:00", "rdds": [{"id": 6879, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37502464, "diskUsed": 0}, {"id": 6888, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1377232, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:43.093225+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:43.595669+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:44.097979+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:44.600582+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:45.103631+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:45.606117+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:46.119001+00:00", "rdds": [{"id": 6955, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37659504, "diskUsed": 0}, {"id": 6964, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1339360, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:46.625593+00:00", "rdds": [{"id": 6955, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37659504, "diskUsed": 0}, {"id": 6964, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1339360, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:47.128946+00:00", "rdds": [{"id": 6955, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37659504, "diskUsed": 0}, {"id": 6964, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1339360, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:47.636911+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:48.141537+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:48.644829+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:49.147877+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:49.650675+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:50.153225+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:50.655695+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:51.159279+00:00", "rdds": [{"id": 7031, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37726080, "diskUsed": 0}, {"id": 7040, "numPartitions": 3, "numCachedPartitions": 1, "memoryUsed": 382408, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:51.661877+00:00", "rdds": [{"id": 7031, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37726080, "diskUsed": 0}, {"id": 7040, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1258576, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:52.165410+00:00", "rdds": [{"id": 7031, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37726080, "diskUsed": 0}, {"id": 7040, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1258576, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:52.679795+00:00", "rdds": [{"id": 7031, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37726080, "diskUsed": 0}, {"id": 7040, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1258576, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:53.182767+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:53.685652+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:54.188715+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:54.740118+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:55.243239+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:55.746678+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:56.252345+00:00", "rdds": [{"id": 7107, "numPartitions": 3, "numCachedPartitions": 2, "memoryUsed": 23848880, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:56.766556+00:00", "rdds": [{"id": 7107, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37544544, "diskUsed": 0}, {"id": 7116, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1246216, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:57.271953+00:00", "rdds": [{"id": 7107, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37544544, "diskUsed": 0}, {"id": 7116, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1246216, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:57.775515+00:00", "rdds": [{"id": 7107, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37544544, "diskUsed": 0}, {"id": 7116, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1246216, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:58.280988+00:00", "rdds": [{"id": 7107, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37544544, "diskUsed": 0}, {"id": 7116, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1246216, "diskUsed": 0}]}
+{"at": "2026-12-07T13:01:58.785199+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:59.288348+00:00", "rdds": []}
+{"at": "2026-12-07T13:01:59.791100+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:00.293813+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:00.796730+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:01.299670+00:00", "rdds": [{"id": 7183, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37643104, "diskUsed": 0}, {"id": 7192, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1304872, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:01.807537+00:00", "rdds": [{"id": 7183, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37643104, "diskUsed": 0}, {"id": 7192, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1304872, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:02.311952+00:00", "rdds": [{"id": 7183, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37643104, "diskUsed": 0}, {"id": 7192, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1304872, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:02.815610+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:03.318366+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:03.821508+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:04.324442+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:04.827640+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:05.330375+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:05.833488+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:06.337238+00:00", "rdds": [{"id": 7259, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37585200, "diskUsed": 0}, {"id": 7268, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1315544, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:06.845604+00:00", "rdds": [{"id": 7259, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37585200, "diskUsed": 0}, {"id": 7268, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1315544, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:07.348412+00:00", "rdds": [{"id": 7259, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37585200, "diskUsed": 0}, {"id": 7268, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1315544, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:07.851940+00:00", "rdds": [{"id": 7259, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37585200, "diskUsed": 0}, {"id": 7268, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1315544, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:08.355193+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:08.857685+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:09.360373+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:09.915486+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:10.418334+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:10.921534+00:00", "rdds": [{"id": 7335, "numPartitions": 3, "numCachedPartitions": 2, "memoryUsed": 23351256, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:11.424604+00:00", "rdds": [{"id": 7335, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37475856, "diskUsed": 0}, {"id": 7344, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1298712, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:11.927328+00:00", "rdds": [{"id": 7335, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37475856, "diskUsed": 0}, {"id": 7344, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1298712, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:12.432500+00:00", "rdds": [{"id": 7335, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37475856, "diskUsed": 0}, {"id": 7344, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1298712, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:12.940176+00:00", "rdds": [{"id": 7335, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37475856, "diskUsed": 0}, {"id": 7344, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1298712, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:13.448091+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:13.951173+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:14.453607+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:14.956746+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:15.459775+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:15.963273+00:00", "rdds": [{"id": 7411, "numPartitions": 3, "numCachedPartitions": 2, "memoryUsed": 23735464, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:16.483548+00:00", "rdds": [{"id": 7411, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37464456, "diskUsed": 0}, {"id": 7420, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1347808, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:16.986873+00:00", "rdds": [{"id": 7411, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37464456, "diskUsed": 0}, {"id": 7420, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1347808, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:17.490255+00:00", "rdds": [{"id": 7411, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37464456, "diskUsed": 0}, {"id": 7420, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1347808, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:17.993257+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:18.495912+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:18.999001+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:19.501955+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:20.004908+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:20.508084+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:21.011194+00:00", "rdds": [{"id": 7487, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37415672, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:21.515431+00:00", "rdds": [{"id": 7487, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37415672, "diskUsed": 0}, {"id": 7496, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1236736, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:22.026245+00:00", "rdds": [{"id": 7487, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37415672, "diskUsed": 0}, {"id": 7496, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1236736, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:22.532711+00:00", "rdds": [{"id": 7487, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37415672, "diskUsed": 0}, {"id": 7496, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1236736, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:23.035462+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:23.538504+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:24.041403+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:24.544254+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:25.098571+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:25.601281+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:26.104376+00:00", "rdds": [{"id": 7563, "numPartitions": 3, "numCachedPartitions": 2, "memoryUsed": 24035824, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:26.608121+00:00", "rdds": [{"id": 7563, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37557760, "diskUsed": 0}, {"id": 7572, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1341560, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:27.114107+00:00", "rdds": [{"id": 7563, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37557760, "diskUsed": 0}, {"id": 7572, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1341560, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:27.637820+00:00", "rdds": [{"id": 7563, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37557760, "diskUsed": 0}, {"id": 7572, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1341560, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:28.150005+00:00", "rdds": [{"id": 7563, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37557760, "diskUsed": 0}, {"id": 7572, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1341560, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:28.653184+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:29.156104+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:29.659054+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:30.164697+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:30.697969+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:31.200628+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:31.708507+00:00", "rdds": [{"id": 7639, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37366256, "diskUsed": 0}, {"id": 7648, "numPartitions": 3, "numCachedPartitions": 1, "memoryUsed": 365896, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:32.211618+00:00", "rdds": [{"id": 7639, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37366256, "diskUsed": 0}, {"id": 7648, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1286120, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:32.717500+00:00", "rdds": [{"id": 7639, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37366256, "diskUsed": 0}, {"id": 7648, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1286120, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:33.228445+00:00", "rdds": [{"id": 7639, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37366256, "diskUsed": 0}, {"id": 7648, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1286120, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:33.730915+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:34.233623+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:34.736429+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:35.239719+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:35.745509+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:36.249583+00:00", "rdds": [{"id": 7715, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37428984, "diskUsed": 0}, {"id": 7724, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1270376, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:36.753450+00:00", "rdds": [{"id": 7715, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37428984, "diskUsed": 0}, {"id": 7724, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1270376, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:37.256364+00:00", "rdds": [{"id": 7715, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37428984, "diskUsed": 0}, {"id": 7724, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1270376, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:37.771712+00:00", "rdds": [{"id": 7715, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37428984, "diskUsed": 0}, {"id": 7724, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1270376, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:38.276892+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:38.779899+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:39.282604+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:39.785275+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:40.343068+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:40.845910+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:41.349145+00:00", "rdds": [{"id": 7791, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37634232, "diskUsed": 0}, {"id": 7800, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1297696, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:41.854586+00:00", "rdds": [{"id": 7791, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37634232, "diskUsed": 0}, {"id": 7800, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1297696, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:42.357073+00:00", "rdds": [{"id": 7791, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37634232, "diskUsed": 0}, {"id": 7800, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1297696, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:42.859628+00:00", "rdds": [{"id": 7791, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37634232, "diskUsed": 0}, {"id": 7800, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1297696, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:43.363180+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:43.866026+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:44.368926+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:44.871841+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:45.374765+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:45.878108+00:00", "rdds": [{"id": 7867, "numPartitions": 3, "numCachedPartitions": 1, "memoryUsed": 12279520, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:46.383040+00:00", "rdds": [{"id": 7867, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37423048, "diskUsed": 0}, {"id": 7876, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1247704, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:46.886137+00:00", "rdds": [{"id": 7867, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37423048, "diskUsed": 0}, {"id": 7876, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1247704, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:47.393019+00:00", "rdds": [{"id": 7867, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37423048, "diskUsed": 0}, {"id": 7876, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1247704, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:47.897251+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:48.400742+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:48.904011+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:49.407306+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:49.910108+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:50.412823+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:50.915387+00:00", "rdds": [{"id": 7943, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37378936, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:51.425835+00:00", "rdds": [{"id": 7943, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37378936, "diskUsed": 0}, {"id": 7952, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1319832, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:51.928210+00:00", "rdds": [{"id": 7943, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37378936, "diskUsed": 0}, {"id": 7952, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1319832, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:52.431775+00:00", "rdds": [{"id": 7943, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37378936, "diskUsed": 0}, {"id": 7952, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1319832, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:52.935485+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:53.437991+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:53.940398+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:54.443069+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:54.945469+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:55.509536+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:56.012941+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:56.519034+00:00", "rdds": [{"id": 8019, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37678992, "diskUsed": 0}, {"id": 8028, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1319568, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:57.046182+00:00", "rdds": [{"id": 8019, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37678992, "diskUsed": 0}, {"id": 8028, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1319568, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:57.549439+00:00", "rdds": [{"id": 8019, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37678992, "diskUsed": 0}, {"id": 8028, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1319568, "diskUsed": 0}]}
+{"at": "2026-12-07T13:02:58.052379+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:58.555128+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:59.058204+00:00", "rdds": []}
+{"at": "2026-12-07T13:02:59.560851+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:00.063969+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:00.567423+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:01.071902+00:00", "rdds": [{"id": 8095, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37502400, "diskUsed": 0}, {"id": 8104, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1382848, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:01.575301+00:00", "rdds": [{"id": 8095, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37502400, "diskUsed": 0}, {"id": 8104, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1382848, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:02.078606+00:00", "rdds": [{"id": 8095, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37502400, "diskUsed": 0}, {"id": 8104, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1382848, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:02.582298+00:00", "rdds": [{"id": 8095, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37502400, "diskUsed": 0}, {"id": 8104, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1382848, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:03.085279+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:03.588727+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:04.091531+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:04.594452+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:05.097701+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:05.603129+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:06.108922+00:00", "rdds": [{"id": 8171, "numPartitions": 3, "numCachedPartitions": 2, "memoryUsed": 24887648, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:06.611657+00:00", "rdds": [{"id": 8171, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37567120, "diskUsed": 0}, {"id": 8180, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1326528, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:07.117661+00:00", "rdds": [{"id": 8171, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37567120, "diskUsed": 0}, {"id": 8180, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1326528, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:07.625534+00:00", "rdds": [{"id": 8171, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37567120, "diskUsed": 0}, {"id": 8180, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1326528, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:08.128559+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:08.631390+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:09.134436+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:09.637799+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:10.140465+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:10.703396+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:11.206461+00:00", "rdds": [{"id": 8247, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37671264, "diskUsed": 0}, {"id": 8256, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1308392, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:11.708958+00:00", "rdds": [{"id": 8247, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37671264, "diskUsed": 0}, {"id": 8256, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1308392, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:12.211961+00:00", "rdds": [{"id": 8247, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37671264, "diskUsed": 0}, {"id": 8256, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1308392, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:12.714837+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:13.217324+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:13.720273+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:14.223024+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:14.725770+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:15.228219+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:15.730710+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:16.234020+00:00", "rdds": [{"id": 8323, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37610016, "diskUsed": 0}, {"id": 8332, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1311256, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:16.746969+00:00", "rdds": [{"id": 8323, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37610016, "diskUsed": 0}, {"id": 8332, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1311256, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:17.250004+00:00", "rdds": [{"id": 8323, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37610016, "diskUsed": 0}, {"id": 8332, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1311256, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:17.757944+00:00", "rdds": [{"id": 8323, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37610016, "diskUsed": 0}, {"id": 8332, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1311256, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:18.260981+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:18.763508+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:19.266634+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:19.769389+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:20.272799+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:20.776400+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:21.290358+00:00", "rdds": [{"id": 8399, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37618672, "diskUsed": 0}, {"id": 8408, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1297264, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:21.794427+00:00", "rdds": [{"id": 8399, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37618672, "diskUsed": 0}, {"id": 8408, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1297264, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:22.298216+00:00", "rdds": [{"id": 8399, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37618672, "diskUsed": 0}, {"id": 8408, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1297264, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:22.803459+00:00", "rdds": [{"id": 8399, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37618672, "diskUsed": 0}, {"id": 8408, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1297264, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:23.309596+00:00", "rdds": [{"id": 8399, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37618672, "diskUsed": 0}, {"id": 8408, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1297264, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:23.813257+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:24.315777+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:24.818550+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:25.321401+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:25.889203+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:26.395661+00:00", "rdds": [{"id": 8475, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37626968, "diskUsed": 0}, {"id": 8484, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1323664, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:26.899342+00:00", "rdds": [{"id": 8475, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37626968, "diskUsed": 0}, {"id": 8484, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1323664, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:27.402849+00:00", "rdds": [{"id": 8475, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37626968, "diskUsed": 0}, {"id": 8484, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1323664, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:27.905909+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:28.408535+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:28.911099+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:29.413960+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:29.916518+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:30.419124+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:30.924839+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:31.428243+00:00", "rdds": [{"id": 8551, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37618656, "diskUsed": 0}, {"id": 8560, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1340480, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:31.952271+00:00", "rdds": [{"id": 8551, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37618656, "diskUsed": 0}, {"id": 8560, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1340480, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:32.459742+00:00", "rdds": [{"id": 8551, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37618656, "diskUsed": 0}, {"id": 8560, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1340480, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:32.962719+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:33.465310+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:33.968392+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:34.471407+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:34.974237+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:35.476794+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:35.979723+00:00", "rdds": [{"id": 8627, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37619992, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:36.482698+00:00", "rdds": [{"id": 8627, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37619992, "diskUsed": 0}, {"id": 8636, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1292904, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:36.985402+00:00", "rdds": [{"id": 8627, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37619992, "diskUsed": 0}, {"id": 8636, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1292904, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:37.489471+00:00", "rdds": [{"id": 8627, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37619992, "diskUsed": 0}, {"id": 8636, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1292904, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:37.996276+00:00", "rdds": [{"id": 8627, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37619992, "diskUsed": 0}, {"id": 8636, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1292904, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:38.499104+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:39.001733+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:39.504408+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:40.007381+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:40.510752+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:41.116374+00:00", "rdds": [{"id": 8703, "numPartitions": 3, "numCachedPartitions": 1, "memoryUsed": 11940680, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:41.626864+00:00", "rdds": [{"id": 8703, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37533280, "diskUsed": 0}, {"id": 8712, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1289832, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:42.146047+00:00", "rdds": [{"id": 8703, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37533280, "diskUsed": 0}, {"id": 8712, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1289832, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:42.649117+00:00", "rdds": [{"id": 8703, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37533280, "diskUsed": 0}, {"id": 8712, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1289832, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:43.151696+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:43.654445+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:44.157743+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:44.660501+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:45.163652+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:45.666160+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:46.169450+00:00", "rdds": [{"id": 8779, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37218264, "diskUsed": 0}, {"id": 8788, "numPartitions": 3, "numCachedPartitions": 2, "memoryUsed": 801448, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:46.672543+00:00", "rdds": [{"id": 8779, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37218264, "diskUsed": 0}, {"id": 8788, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1285400, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:47.177600+00:00", "rdds": [{"id": 8779, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37218264, "diskUsed": 0}, {"id": 8788, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1285400, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:47.685731+00:00", "rdds": [{"id": 8779, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37218264, "diskUsed": 0}, {"id": 8788, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1285400, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:48.189243+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:48.692173+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:49.195036+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:49.698607+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:50.201178+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:50.703655+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:51.208735+00:00", "rdds": [{"id": 8855, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37534912, "diskUsed": 0}, {"id": 8864, "numPartitions": 3, "numCachedPartitions": 1, "memoryUsed": 410088, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:51.716792+00:00", "rdds": [{"id": 8855, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37534912, "diskUsed": 0}, {"id": 8864, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1340336, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:52.219624+00:00", "rdds": [{"id": 8855, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37534912, "diskUsed": 0}, {"id": 8864, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1340336, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:52.723588+00:00", "rdds": [{"id": 8855, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37534912, "diskUsed": 0}, {"id": 8864, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1340336, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:53.226240+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:53.729046+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:54.232289+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:54.735173+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:55.237758+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:55.740198+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:56.322825+00:00", "rdds": [{"id": 8931, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37629760, "diskUsed": 0}, {"id": 8940, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1350640, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:56.838092+00:00", "rdds": [{"id": 8931, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37629760, "diskUsed": 0}, {"id": 8940, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1350640, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:57.344120+00:00", "rdds": [{"id": 8931, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37629760, "diskUsed": 0}, {"id": 8940, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1350640, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:57.850702+00:00", "rdds": [{"id": 8931, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 37629760, "diskUsed": 0}, {"id": 8940, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1350640, "diskUsed": 0}]}
+{"at": "2026-12-07T13:03:58.358912+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:58.862252+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:59.364966+00:00", "rdds": []}
+{"at": "2026-12-07T13:03:59.867878+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:00.370596+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:00.873496+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:01.376554+00:00", "rdds": [{"id": 9007, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 28718152, "diskUsed": 0}, {"id": 9016, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1033632, "diskUsed": 0}]}
+{"at": "2026-12-07T13:04:01.879630+00:00", "rdds": [{"id": 9007, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 28718152, "diskUsed": 0}, {"id": 9016, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1033632, "diskUsed": 0}]}
+{"at": "2026-12-07T13:04:02.382828+00:00", "rdds": [{"id": 9007, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 28718152, "diskUsed": 0}, {"id": 9016, "numPartitions": 3, "numCachedPartitions": 3, "memoryUsed": 1033632, "diskUsed": 0}]}
+{"at": "2026-12-07T13:04:02.886042+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:03.391104+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:03.894351+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:04.397620+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:04.900288+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:05.403085+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:05.905843+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:06.408765+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:06.911520+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:07.414528+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:07.917484+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:08.420508+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:08.923405+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:09.426806+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:09.929540+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:10.432434+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:10.935261+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:11.479278+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:11.982122+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:12.484920+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:12.988465+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:13.491443+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:13.994303+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:14.496815+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:14.999968+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:15.503604+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:16.006977+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:16.509681+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:17.013017+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:17.515740+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:18.018210+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:18.521278+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:19.025053+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:19.528433+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:20.031370+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:20.534466+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:21.037035+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:21.540091+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:22.043167+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:22.546184+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:23.049045+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:23.552114+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:24.055227+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:24.558286+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:25.061497+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:25.564414+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:26.067317+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:26.581203+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:27.083802+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:27.586365+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:28.089032+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:28.591757+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:29.094908+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:29.597897+00:00", "rdds": []}
+{"at": "2026-12-07T13:04:30.101286+00:00", "rdds": []}

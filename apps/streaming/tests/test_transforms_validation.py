@@ -1,10 +1,11 @@
 """streaming.transforms.classify 단위 테스트. PRD '파싱·평탄화 검증 기준'과 경계 입력을 검증한다."""
 
 import json
+import sys
 
 import pytest
 
-from conftest import dump, sample_bytes
+from conftest import dump, fast_cases, sample_bytes
 from streaming import transforms
 from streaming.transforms import LONG_PATHS, VALIDATORS, classify
 
@@ -17,6 +18,21 @@ def dlq(result, stage, code, path=None):
     assert result["outcome"] == "dlq", result
     assert (result["error_stage"], result["error_code"], result["error_path"]) == (stage, code, path), result
     assert result["error_message"]
+
+
+# 이 모듈의 모든 classify 입력. 마지막 테스트가 혼합 검증 1단 판정과 대조한다.
+CLASSIFY_INPUTS = []
+
+
+@pytest.fixture(autouse=True)
+def recorded_inputs(monkeypatch):
+    """이 모듈의 classify 호출 입력을 CLASSIFY_INPUTS에 모은다. 판정은 원래 classify가 한다."""
+    def _recording(value):
+        """입력을 기록하고 원래 classify 결과를 돌려준다."""
+        CLASSIFY_INPUTS.append(None if value is None else bytes(value))
+        return transforms.classify(value)
+
+    monkeypatch.setattr(sys.modules[__name__], "classify", _recording)
 
 
 @pytest.fixture(autouse=True)
@@ -678,3 +694,37 @@ class TestInlinedRefs:
             transforms._inline_refs({"$defs": {"a": {"type": "string"}},
                                      "properties": {"x": {"$ref": "#/$defs/a", "minLength": 1}}})
 
+
+
+def test_혼합_검증_1단_통과_입력은_classify도_같은_유효_판정(spark, order_doc):
+    """1단(Spark 내장 함수)이 통과시킨 모든 입력을 기존 classify도 같은 outcome과 계약으로 유효 판정한다.
+
+    입력: 이 모듈의 모든 classify 입력(파일 끝에 있어 앞선 테스트가 모두 기록된 뒤 실행된다), TestInlinedRefs 변형 문서,
+    생성기 이벤트 3,000건, 혼합 검증 사례. 생성기의 정상 주문과 health_check는 모두 1단을 통과해야 한다.
+    """
+    import random
+
+    from pyspark.sql import functions as F
+
+    from log_generator.generator import EventGenerator
+    from log_generator.pools import build_user_pool
+    from streaming.schemas import ORDER_EVENT_SCHEMA
+
+    gen = EventGenerator(random.Random(7), build_user_pool(1000))
+    events = [gen.next_event() for _ in range(3000)]
+    cases = [raw for group in fast_cases().values() for _, raw, _ in group]
+    variants = [dump(doc) for doc in TestInlinedRefs().variants(order_doc)]
+    values = CLASSIFY_INPUTS + variants + cases + [event.payload for event in events]
+
+    df = spark.createDataFrame(list(enumerate(values)), "id long, value binary")
+    parsed = df.select("id", "value", F.from_json(F.col("value").cast("string"), ORDER_EVENT_SCHEMA).alias("event"))
+    rows = parsed.select("id", transforms.spark_fast_valid(F.col("value"), F.col("event")).alias("fast"),
+                         transforms._fast_result(F.col("event")).alias("result")).collect()
+    passed = {row["id"]: row["result"].asDict() for row in rows if row["fast"]}
+    for index, result in passed.items():
+        assert transforms.classify(values[index]) == result, values[index]
+
+    offset = len(values) - len(events)
+    expected_fast = {offset + i for i, event in enumerate(events) if event.kind in ("normal_order", "health_check")}
+    assert expected_fast <= set(passed)
+    assert {e.kind for e in events} == {"normal_order", "health_check", "invalid_order"}

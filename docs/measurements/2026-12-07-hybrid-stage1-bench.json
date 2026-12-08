@@ -1,0 +1,114 @@
+{
+  "seed": 1207,
+  "rows": 60000,
+  "partitions": 3,
+  "rounds": 5,
+  "spark": "4.2.1",
+  "results": {
+    "scan_only": {
+      "median_ms": 144.0,
+      "min_ms": 118.4,
+      "true_rows": 60000
+    },
+    "from_json_hash": {
+      "median_ms": 504.9,
+      "min_ms": 448.0,
+      "true_rows": 60000
+    },
+    "from_json_to_json_roundtrip": {
+      "median_ms": 567.8,
+      "min_ms": 508.3,
+      "true_rows": 57989
+    },
+    "spark_fast_valid_full": {
+      "median_ms": 1954.2,
+      "min_ms": 1654.4,
+      "true_rows": 57000
+    },
+    "classify_udf_all_rows": {
+      "median_ms": 1274.7,
+      "min_ms": 1197.2,
+      "true_rows": 51000
+    },
+    "cached_event_scan_hash": {
+      "median_ms": 152.4,
+      "min_ms": 102.9,
+      "true_rows": 60000
+    },
+    "cached_event_name_only": {
+      "median_ms": 79.1,
+      "min_ms": 73.6,
+      "true_rows": 6000
+    },
+    "roundtrip_only": {
+      "median_ms": 184.6,
+      "min_ms": 163.5,
+      "true_rows": 57989
+    },
+    "utf8_and_backslash": {
+      "median_ms": 121.2,
+      "min_ms": 98.7,
+      "true_rows": 60000
+    },
+    "contract_conditions_all": {
+      "median_ms": 235.8,
+      "min_ms": 227.9,
+      "true_rows": 51000
+    },
+    "contract_regex_only": {
+      "median_ms": 209.1,
+      "min_ms": 185.1,
+      "true_rows": 51972
+    },
+    "product_pool_isin": {
+      "median_ms": 130.0,
+      "min_ms": 87.4,
+      "true_rows": 52961
+    },
+    "location_pool_isin": {
+      "median_ms": 84.0,
+      "min_ms": 76.6,
+      "true_rows": 52961
+    },
+    "fast_timestamp": {
+      "median_ms": 122.2,
+      "min_ms": 114.0,
+      "true_rows": 58961
+    },
+    "spark_fast_valid_on_parsed": {
+      "median_ms": 499.4,
+      "min_ms": 474.1,
+      "true_rows": 57000
+    },
+    "old_cache_outcome_only": {
+      "median_ms": 81.3,
+      "min_ms": 68.9,
+      "true_rows": 3000
+    },
+    "old_cache_event_time_window": {
+      "median_ms": 252.8,
+      "min_ms": 221.7,
+      "true_rows": 3000
+    },
+    "hybrid_cache_fast_result_window": {
+      "median_ms": 260.5,
+      "min_ms": 213.7,
+      "true_rows": 0
+    },
+    "udf_null_for_fast_rows": {
+      "median_ms": 551.8,
+      "min_ms": 519.2,
+      "true_rows": 60000
+    },
+    "udf_only_slow_rows_filtered": {
+      "median_ms": 1287.5,
+      "min_ms": 1185.5,
+      "true_rows": 3000
+    },
+    "precomputed_result_window": {
+      "median_ms": 289.2,
+      "min_ms": 224.8,
+      "true_rows": 0
+    }
+  }
+}

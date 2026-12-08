@@ -2,6 +2,7 @@
 
 import functools
 import json
+import operator
 import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -266,6 +267,119 @@ KAFKA_COLUMNS = ("kafka_topic", "kafka_partition", "kafka_offset", "kafka_append
 # Arrow 직렬화로 Python 워커 입출력 비용을 줄인다(PRD 03 'Spark 튜닝' S1). 분류 결과는 pickle UDF와 같다(대조 테스트).
 classify_udf = F.udf(classify, CLASSIFICATION_SCHEMA, useArrow=True)
 
+# 혼합 검증 1단(PRD 03 '분류 단계 혼합 검증 설계'). 1단 통과 행은 Python UDF를 거치지 않는다.
+TIMESTAMP_FORMAT = "yyyy-MM-dd'T'HH:mm:ss.SSSX"
+# 왕복 비교와 null 검사가 구조(타입, 필수, 추가 필드)를 맡으므로 조건식으로 바꾸지 않는 키워드.
+_STRUCTURE_KEYWORDS = frozenset({"$schema", "$id", "title", "description", "type", "required",
+                                 "additionalProperties"})
+# 풀에 같은 ID가 둘 이상이면 Python 판정(dict, 마지막 값)과 Spark 판정(isin, 아무 값)이 달라진다.
+if len(_PRODUCTS) != len(PRODUCTS):
+    raise RuntimeError("product pool has duplicate product_id")
+
+
+def _java_pattern(pattern: str) -> str:
+    """ECMA-262 `$`(문자열 끝)를 Java 정규식 `\\z`로 바꾼다. Java `$`도 끝 개행 앞에서 일치한다."""
+    # shortcut: _ecma_pattern과 같은 한계(문자 클래스 안의 `$`). 계약 pattern에는 없다.
+    return re.sub(r"(?<!\\)\$", r"\\z", pattern)
+
+
+def _fast_timestamp(text: Column) -> Column:
+    """date-time 1단 조건. 20xx년이고 엄격 파싱 후 같은 형식으로 다시 쓴 문자열이 원문과 같아야 한다."""
+    # Spark는 연도 0000을 파싱하지만 Python 형식 검사는 거부하므로 연도를 좁혀 애매한 시각은 2단에 보낸다.
+    parsed = F.try_to_timestamp(text, F.lit(TIMESTAMP_FORMAT))
+    return text.startswith("20") & (F.date_format(parsed, TIMESTAMP_FORMAT) == text)
+
+
+def _contract_conditions(schema: dict, column: Column) -> list[Column]:
+    """계약 하위 스키마의 값 제약을 Spark 조건식 목록으로 바꾼다. 지원하지 않는 키워드는 기동 시 실패시킨다."""
+    conditions = []
+    for keyword, value in schema.items():
+        if keyword in _STRUCTURE_KEYWORDS:
+            continue
+        if keyword == "properties":
+            for name, sub in value.items():
+                conditions += _contract_conditions(sub, column[name])
+        elif keyword == "items":
+            # 첫 원소만 검사하므로 배열 길이가 1로 고정된 계약만 지원한다. get은 범위 밖에서 null이다(ANSI 예외 없음).
+            if schema.get("minItems") != 1 or schema.get("maxItems") != 1:
+                raise RuntimeError(f"unsupported items for Spark pre-validation: {schema!r}")
+            conditions += _contract_conditions(value, F.get(column, 0))
+        elif keyword in ("minItems", "maxItems"):
+            conditions.append(F.size(column) == value)
+        elif keyword == "pattern":
+            conditions.append(column.rlike(_java_pattern(value)))
+        elif keyword == "const":
+            conditions.append(column == F.lit(value))
+        elif keyword == "enum":
+            conditions.append(column.isin(value))
+        elif keyword == "minimum":
+            conditions.append(column >= value)
+        elif keyword == "minLength":
+            conditions.append(F.char_length(column) >= value)
+        elif keyword == "format" and value == "date-time":
+            conditions.append(_fast_timestamp(column))
+        else:
+            raise RuntimeError(f"unsupported keyword for Spark pre-validation: {keyword}={value!r}")
+    return conditions
+
+
+def _leaf(event: Column, parts) -> Column:
+    """평탄화 경로의 값을 꺼낸다. 배열 위치는 get으로 꺼내 범위 밖이면 null이다."""
+    for part in parts:
+        event = F.get(event, part) if isinstance(part, int) else event[part]
+    return event
+
+
+def _pool_struct(values: dict) -> Column:
+    """이름 붙은 필드 구조체. 풀 비교의 양쪽 타입을 맞춘다."""
+    return F.struct(*(value.alias(name) for name, value in values.items()))
+
+
+def spark_fast_valid(raw_value: Column, event: Column) -> Column:
+    """혼합 검증 1단 판정. 참이면 기존 classify도 같은 결과로 유효여야 한다(대조 테스트). null은 거짓으로 바꾼다.
+
+    raw_value는 Kafka 원문 bytes, event는 같은 원문의 from_json(ORDER_EVENT_SCHEMA) 결과다.
+    """
+    text = raw_value.cast("string")
+    # 역슬래시가 없으면 이스케이프가 없어 원문 문자열이 곧 값이다. 재직렬화가 원문과 같으면 공백, 키 순서, 중복 키,
+    # 추가 필드, 숫자 표기, 타입 변환, 비표준 상수, Spark 파서의 관대한 문법이 모두 없다.
+    canonical = F.is_valid_utf8(text) & ~text.contains("\\") & (F.to_json(event).cast("binary") == raw_value)
+
+    props, item = event["properties"], _leaf(event, ("properties", "items", 0))
+    network = event["context"]["network"]
+    decimal = lambda column: column.cast("decimal(38,0)")  # noqa: E731  long 두 값의 곱도 넘치지 않는다.
+    subtotal = decimal(item["price"]) * decimal(item["quantity"])
+    product_fields = ("product_id", "product_name", "category", "price")
+    location_fields = ("country", "region", "city")
+    order = [
+        *(_leaf(event, parts).isNotNull() for parts in ORDER_COLUMNS.values()),
+        *_contract_conditions(VALIDATORS[("order_completed", "1.0.0")].schema, event),
+        _pool_struct({name: item[name] for name in product_fields}).isin(*(
+            _pool_struct({"product_id": F.lit(p.product_id), "product_name": F.lit(p.product_name),
+                          "category": F.lit(p.category), "price": F.lit(p.price).cast("long")})
+            for p in PRODUCTS)),
+        _pool_struct({name: network[name] for name in location_fields}).isin(*(
+            _pool_struct({name: F.lit(getattr(loc, name)) for name in location_fields}) for loc in LOCATIONS)),
+        decimal(props["discount_amount"]) <= subtotal,
+        decimal(props["total_amount"]) == subtotal - decimal(props["discount_amount"]),
+    ]
+    health_contract = VALIDATORS[("health_check", "1.0.0")].schema
+    health = [
+        *(event[name].isNotNull() for name in health_contract["required"]),
+        event["context"].isNull(), event["properties"].isNull(),
+        *_contract_conditions(health_contract, event),
+    ]
+    valid = canonical & (functools.reduce(operator.and_, order) | functools.reduce(operator.and_, health))
+    return F.coalesce(valid, F.lit(False))
+
+
+def _fast_result(event: Column) -> Column:
+    """1단 통과 행의 분류 결과. classify의 정상 주문, 제외 결과와 같은 값이다."""
+    outcome = F.when(event["event_name"] == "health_check", F.lit(EXCLUDED)).otherwise(F.lit(ORDER))
+    values = {"outcome": outcome, "event_name": event["event_name"], "schema_version": event["schema_version"]}
+    return F.struct(*(values.get(name, F.lit(None).cast("string")).alias(name)
+                      for name in CLASSIFICATION_SCHEMA.fieldNames()))
+
 # 이벤트 시각 허용 범위(PRD 03 '이벤트 시각 범위 규칙'). 하한은 silver.order_events TTL과 같아야 한다.
 EVENT_TIME_MAX_AGE = timedelta(hours=24)
 EVENT_TIME_MAX_AHEAD = timedelta(minutes=5)
@@ -290,13 +404,16 @@ def _event_time_window(result: Column, raw_value: Column, callback_started_at: d
     return F.when(out_of_range, rejected).otherwise(result)
 
 
-def classify_batch(source: DataFrame, callback_started_at: datetime) -> DataFrame:
-    """Kafka 소스 DataFrame에 원문·추적 컬럼과 분류 결과(result 구조체)를 붙인다.
+def classify_batch(source: DataFrame, callback_started_at: datetime, cached: list | None = None) -> DataFrame:
+    """Kafka 소스 DataFrame에 원문, 추적 컬럼, 분류 결과(result 구조체), 1단 파싱 결과(event)를 붙인다.
 
+    혼합 검증(PRD 03 '분류 단계 혼합 검증 설계'): 모든 행을 from_json으로 한 번 파싱해 1단 판정을 하고, 1단 미통과
+    행만 classify_udf로 판정한다. event는 1단 통과 행에만 있고 미통과 행은 null이다.
     timestampType이 LogAppendTime이 아니면 이벤트 불량이 아닌 설정 오류이므로 raise_error로 작업을 실패시킨다.
     callback_started_at(UTC aware)은 이벤트 시각 범위 규칙의 기준 시각이다. classify()는 시계를 쓰지 않는다.
+    cached에 리스트를 넘기면 파싱 결과와 UDF 결과를 persist하고 해당 DataFrame을 넣는다. 해제는 호출자가 한다.
     """
-    classified = source.select(
+    parsed = source.select(
         F.col("value").alias("raw_value"),
         F.col("topic").alias("kafka_topic"),
         F.col("partition").alias("kafka_partition"),
@@ -306,22 +423,40 @@ def classify_batch(source: DataFrame, callback_started_at: datetime) -> DataFram
             "Kafka timestampType %s is not LogAppendTime at %s:%s:%s",
             F.col("timestampType"), F.col("topic"), F.col("partition"), F.col("offset"))))
         .alias("kafka_append_timestamp"),
-        classify_udf(F.col("value")).alias("result"),
+        F.from_json(F.col("value").cast("string"), ORDER_EVENT_SCHEMA).alias("event"),
     )
+    parsed = parsed.withColumn("fast", spark_fast_valid(F.col("raw_value"), F.col("event")))
+    if cached is not None:
+        # 두 갈래가 Kafka 원본을 각각 읽지 않도록 파싱 결과를 캐시한다.
+        parsed = parsed.persist()
+        cached.append(parsed)
+    columns = ("raw_value", *KAFKA_COLUMNS)
+    fast = parsed.filter(F.col("fast")).select(*columns, _fast_result(F.col("event")).alias("result"), "event")
+    slow = parsed.filter(~F.col("fast")).select(*columns, classify_udf(F.col("raw_value")).alias("result"),
+                                                F.lit(None).cast(ORDER_EVENT_SCHEMA).alias("event"))
+    if cached is not None:
+        # 집계, 정상 출력, DLQ 쓰기마다 UDF가 다시 실행되지 않도록 1단 미통과 행의 분류 결과를 캐시한다.
+        slow = slow.persist()
+        cached.append(slow)
+    classified = fast.unionByName(slow)
     return classified.withColumn("result", _event_time_window(F.col("result"), F.col("raw_value"), callback_started_at))
 
 
 def select_orders(classified: DataFrame) -> DataFrame:
-    """정상 주문을 필터링·구조화·평탄화해 이벤트 31개·Kafka 추적 4개 출력 컬럼을 선택한다."""
+    """정상 주문을 필터링, 구조화, 평탄화해 이벤트 31개와 Kafka 추적 4개 출력 컬럼을 선택한다.
+
+    1단 통과 행은 분류 때 파싱한 event를 쓰고, 1단 미통과 정상 주문만 원문을 from_json(FAILFAST)으로 다시 파싱한다.
+    """
     orders = classified.filter(F.col("result.outcome") == ORDER).withColumn(
-        "event", F.from_json(F.col("raw_value").cast("string"), ORDER_EVENT_SCHEMA, {"mode": "FAILFAST"}))
+        "event", F.when(F.col("event").isNotNull(), F.col("event")).otherwise(
+            F.from_json(F.col("raw_value").cast("string"), ORDER_EVENT_SCHEMA, {"mode": "FAILFAST"})))
     columns = []
     for name, parts in ORDER_COLUMNS.items():
         value = F.col("event")
         for part in parts:
             value = value[part]
         if name == "event_timestamp":
-            value = F.to_timestamp(value, "yyyy-MM-dd'T'HH:mm:ss.SSSX")
+            value = F.to_timestamp(value, TIMESTAMP_FORMAT)
         columns.append(value.alias(name))
     return orders.select(*columns, *KAFKA_COLUMNS)
 

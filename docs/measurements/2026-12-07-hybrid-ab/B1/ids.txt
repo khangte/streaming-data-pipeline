@@ -1,0 +1,4 @@
+spark_run_id bcd57bcb-7618-446f-9bf8-b1bab715642e
+run_start 2026-12-07T13:55:04.106
+gen_start 2026-12-07T13:55:04.368
+gen_end 2026-12-07T14:07:35.041

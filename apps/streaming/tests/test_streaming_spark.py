@@ -7,12 +7,11 @@ import json
 import types
 
 import pytest
-from pyspark.sql import SparkSession
 from pyspark.sql import functions as F
 from pyspark.sql.types import (BinaryType, BooleanType, IntegerType, LongType, StringType, StructField,
                                StructType, TimestampType)
 
-from conftest import dump, sample_bytes
+from conftest import dump, fast_cases, sample_bytes
 from streaming import batch, schemas, transforms
 from streaming import monitoring
 from streaming.schemas import ORDER_COLUMNS
@@ -39,17 +38,6 @@ def at(delta: dt.timedelta) -> str:
     return (NOW + delta).strftime("%Y-%m-%dT%H:%M:%S.%f")[:-3] + "Z"
 
 
-@pytest.fixture(scope="module")
-def spark():
-    """UTC 시간대·셔플 3 의 local 세션. 운영과 같은 설정으로 만든다."""
-    s = (SparkSession.builder.master("local[2]").appName("streaming-tests")
-         .config("spark.sql.session.timeZone", "UTC").config("spark.sql.shuffle.partitions", "3")
-         .config("spark.ui.enabled", "false").config("spark.driver.memory", "1g").getOrCreate())
-    s.sparkContext.setLogLevel("ERROR")
-    yield s
-    s.stop()
-
-
 def frame(spark, values, ts_type=1, partition=0, start=0):
     """값 목록을 Kafka 소스와 같은 컬럼의 DataFrame 으로 만든다."""
     rows = [(None if v is None else bytes(v), TOPIC, partition, start + i, TS, ts_type)
@@ -70,10 +58,10 @@ class TestClassifyAndSelect:
     """classify_batch·select_orders."""
 
     def test_classify_batch_컬럼(self, spark):
-        """원문·추적 컬럼과 result 구조체."""
+        """원문, 추적 컬럼, result 구조체, 혼합 검증 1단 파싱 결과(event)."""
         df = classify_batch(frame(spark, [sample_bytes("valid_order_completed.json")]))
         assert df.columns == ["raw_value", "kafka_topic", "kafka_partition", "kafka_offset",
-                              "kafka_append_timestamp", "result"]
+                              "kafka_append_timestamp", "result", "event"]
         types = {f.name: f.dataType for f in df.schema.fields}
         assert isinstance(types["raw_value"], BinaryType)
         assert isinstance(types["kafka_partition"], IntegerType)
@@ -687,3 +675,141 @@ class TestArrowUdf:
         from pyspark.util import PythonEvalType
 
         assert transforms.classify_udf.evalType == PythonEvalType.SQL_ARROW_BATCHED_UDF
+
+
+def fast_flags(spark, values):
+    """원문 목록의 혼합 검증 1단 판정을 순서대로 돌려준다."""
+    df = spark.createDataFrame([(i, None if v is None else bytes(v)) for i, v in enumerate(values)],
+                               "id long, value binary")
+    event = F.from_json(F.col("value").cast("string"), schemas.ORDER_EVENT_SCHEMA)
+    rows = (df.select("id", "value", event.alias("event"))
+            .select("id", transforms.spark_fast_valid(F.col("value"), F.col("event")).alias("fast"))
+            .orderBy("id").collect())
+    return [row["fast"] for row in rows]
+
+
+CASES = fast_cases()
+
+
+class TestSparkFastValidation:
+    """혼합 검증 1단 조건별 사례(PRD 03 '분류 단계 혼합 검증 설계' 대응표)."""
+
+    @pytest.mark.parametrize("name, raw, code", CASES["reject"], ids=[c[0] for c in CASES["reject"]])
+    def test_기존_거부_조건은_1단_미통과(self, spark, name, raw, code):
+        """기존 classify가 거부하는 입력은 1단을 통과하지 않고, 혼합 경로 결과도 기존 오류 코드다."""
+        expected = transforms.classify(raw)
+        assert expected["outcome"] == transforms.DLQ and (code is None or expected["error_code"] == code), expected
+        assert fast_flags(spark, [raw]) == [False]
+        result = classify_batch(frame(spark, [raw])).first()["result"].asDict()
+        assert result == expected
+
+    @pytest.mark.parametrize("name, raw, outcome", CASES["slow_valid"], ids=[c[0] for c in CASES["slow_valid"]])
+    def test_애매한_유효_입력은_Python_경로(self, spark, name, raw, outcome):
+        """기존에 유효지만 1단이 확실하지 않다고 보는 입력은 Python 경로에서 같은 결과를 받는다."""
+        assert transforms.classify(raw)["outcome"] == outcome
+        assert fast_flags(spark, [raw]) == [False]
+
+    @pytest.mark.parametrize("name, raw, outcome", CASES["fast"], ids=[c[0] for c in CASES["fast"]])
+    def test_확실한_유효_입력은_1단_통과(self, spark, name, raw, outcome):
+        """1단 통과 입력의 결과는 기존 classify와 같다."""
+        assert fast_flags(spark, [raw]) == [True]
+        expected = transforms.classify(raw)
+        assert expected["outcome"] == outcome
+        source = frame(spark, [raw])
+        when = dt.datetime.strptime(json.loads(raw)["event_timestamp"], "%Y-%m-%dT%H:%M:%S.%fZ").replace(
+            tzinfo=dt.timezone.utc)
+        assert classify_batch(source, when).first()["result"].asDict() == expected
+
+    def test_지원하지_않는_계약_키워드는_기동_실패(self):
+        """계약에 Spark 조건식으로 바꾸지 못하는 키워드가 생기면 조용히 통과시키지 않는다."""
+        with pytest.raises(RuntimeError):
+            transforms._contract_conditions({"maxLength": 3}, F.col("x"))
+        with pytest.raises(RuntimeError):
+            transforms._contract_conditions({"items": {"type": "string"}, "maxItems": 2}, F.col("x"))
+
+
+def legacy_classify_batch(source, callback_started_at):
+    """혼합 검증 전 경로: 모든 행을 classify_udf로 판정한다."""
+    classified = source.select(
+        F.col("value").alias("raw_value"), F.col("topic").alias("kafka_topic"),
+        F.col("partition").alias("kafka_partition"), F.col("offset").alias("kafka_offset"),
+        F.col("timestamp").alias("kafka_append_timestamp"), transforms.classify_udf(F.col("value")).alias("result"))
+    return classified.withColumn("result", transforms._event_time_window(
+        F.col("result"), F.col("raw_value"), callback_started_at))
+
+
+def legacy_select_orders(classified):
+    """혼합 검증 전 경로: 정상 주문을 원문에서 from_json(FAILFAST)으로 다시 파싱한다."""
+    orders = classified.filter(F.col("result.outcome") == transforms.ORDER).withColumn(
+        "event", F.from_json(F.col("raw_value").cast("string"), schemas.ORDER_EVENT_SCHEMA, {"mode": "FAILFAST"}))
+    columns = []
+    for name, parts in ORDER_COLUMNS.items():
+        value = F.col("event")
+        for part in parts:
+            value = value[part]
+        if name == "event_timestamp":
+            value = F.to_timestamp(value, "yyyy-MM-dd'T'HH:mm:ss.SSSX")
+        columns.append(value.alias(name))
+    return orders.select(*columns, *transforms.KAFKA_COLUMNS)
+
+
+def test_혼합_경로와_기존_경로의_출력이_같다(spark):
+    """생성기 이벤트, 경계 입력, 사례 전체에서 정상 출력 행, DLQ 레코드, 분류별 건수가 기존 경로와 같다."""
+    import random
+
+    from log_generator import pools
+    from log_generator.generator import EventGenerator
+
+    gen = EventGenerator(random.Random(3), pools.build_user_pool(500))
+    values = ([gen.next_event().payload for _ in range(3000)] + mixed_values()
+              + [raw for group in CASES.values() for _, raw, _ in group])
+    source = frame(spark, values)
+    now = dt.datetime.now(dt.timezone.utc)
+    cached = []
+    mixed = transforms.classify_batch(source, now, cached)
+    legacy = legacy_classify_batch(source, now).persist()
+    try:
+        assert len(cached) == 2 and all(frame_.is_cached for frame_ in cached)
+        counts = monitoring.summarize_batch(mixed, now)[0]
+        assert counts == monitoring.summarize_batch(legacy, now)[0]
+        assert set(counts) == {transforms.ORDER, transforms.EXCLUDED, transforms.DLQ}
+        assert sum(counts.values()) == len(values)
+        assert (transforms.select_orders(mixed).orderBy("kafka_offset").collect()
+                == legacy_select_orders(legacy).orderBy("kafka_offset").collect())
+
+        def dlq(classified):
+            """DLQ 레코드를 key 순으로 모으고 처리 시각(detected_at)만 뺀다."""
+            records = transforms.build_dlq_records(classified).collect()
+            return sorted((r["key"], {k: v for k, v in json.loads(r["value"]).items() if k != "detected_at"})
+                          for r in records)
+        assert dlq(mixed) == dlq(legacy)
+        # 1단 통과 행이 실제로 Python 경로를 건너뛰었는지 확인한다(생성기 정상과 health_check는 95% 안팎).
+        assert cached[1].count() < len(values) * 0.2
+    finally:
+        legacy.unpersist()
+        for frame_ in cached:
+            frame_.unpersist()
+
+
+def test_혼합_경로는_원본을_배치당_한_번만_계산한다(spark):
+    """집계, 정상 출력, DLQ 쓰기 세 action에서 Kafka 원본에 해당하는 입력 계산이 행마다 한 번이다."""
+    values = mixed_values() * 20
+    calls = spark.sparkContext.accumulator(0)
+
+    def counted(row):
+        """원본 행 계산 횟수를 센다."""
+        calls.add(1)
+        return row
+
+    rows = [(None if v is None else bytes(v), TOPIC, 0, i, TS, 1) for i, v in enumerate(values)]
+    source = spark.createDataFrame(spark.sparkContext.parallelize(rows, 3).map(counted), INPUT_SCHEMA)
+    cached = []
+    classified = transforms.classify_batch(source, NOW, cached)
+    try:
+        monitoring.summarize_batch(classified, NOW)
+        transforms.select_orders(classified).collect()
+        transforms.build_dlq_records(classified).collect()
+        assert calls.value == len(values)
+    finally:
+        for frame_ in cached:
+            frame_.unpersist()

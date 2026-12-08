@@ -1,0 +1,5 @@
+spark_run_id feb7b4b2-fa67-4b21-9755-32b4d518299c
+run_start 2026-12-07T12:53:58.211
+gen_start 2026-12-07T12:53:58.527
+gen_end 2026-12-07T13:03:59.151
+generator_run_ids 7576d7ccf2df43859ee6ae0b7e9ef622,f2c25745cd934444bb5db01a6d18502b

@@ -1,0 +1,132 @@
+{
+ "jstack_samples": 923,
+ "write_thread_samples": 222,
+ "category_ratio": {
+  "spark_from_json_parse": 0.329,
+  "network_read_response": 0.189,
+  "spark_plan_and_row_convert_other": 0.167,
+  "driver_set_values_addBatch": 0.158,
+  "driver_executeBatch_other": 0.117,
+  "driver_compress": 0.023,
+  "network_write_request": 0.014,
+  "spark_cache_read": 0.005
+ },
+ "category_samples": {
+  "spark_plan_and_row_convert_other": 37,
+  "spark_from_json_parse": 73,
+  "driver_compress": 5,
+  "driver_set_values_addBatch": 35,
+  "network_read_response": 42,
+  "driver_executeBatch_other": 26,
+  "spark_cache_read": 1,
+  "network_write_request": 3
+ },
+ "direct_callee_of_savePartition": [
+  [
+   "at scala.collection.Iterator$$anon$9.hasNext",
+   107
+  ],
+  [
+   "at com.clickhouse.jdbc.PreparedStatementImpl.executeBatch",
+   71
+  ],
+  [
+   "at org.apache.spark.sql.execution.datasources.jdbc.JdbcUtils$$$Lambda$6372/0x000072e2d08055c0.apply",
+   11
+  ],
+  [
+   "at com.clickhouse.jdbc.PreparedStatementImpl.addBatch",
+   11
+  ],
+  [
+   "at org.apache.spark.sql.execution.datasources.jdbc.JdbcUtils$$$Lambda$6373/0x000072e2d0805808.apply",
+   7
+  ],
+  [
+   "at scala.collection.Iterator$$anon$9.next",
+   7
+  ],
+  [
+   "at org.apache.spark.sql.execution.datasources.jdbc.JdbcUtils$$$Lambda$6375/0x000072e2d0805c98.apply",
+   4
+  ],
+  [
+   "at org.apache.spark.sql.execution.datasources.jdbc.JdbcUtils$$$Lambda$6376/0x000072e2d0805ee0.apply",
+   1
+  ],
+  [
+   "at org.apache.spark.sql.jdbc.JdbcDialect$$Lambda$5915/0x000072e2d0702290.apply",
+   1
+  ],
+  [
+   "at org.apache.spark.sql.execution.datasources.jdbc.JdbcUtils$$$Lambda$6374/0x000072e2d0805a50.apply",
+   1
+  ],
+  [
+   "(savePartition 자체)",
+   1
+  ]
+ ],
+ "top_frames": [
+  [
+   "at sun.nio.ch.SocketDispatcher.read0(java.base@17.0.20.1/Native Method)",
+   42
+  ],
+  [
+   "at com.clickhouse.jdbc.StatementImpl.escapedSQLToNative(StatementImpl.java:150)",
+   17
+  ],
+  [
+   "at java.lang.String.replace(java.base@17.0.20.1/String.java:2975)",
+   10
+  ],
+  [
+   "at java.lang.StringBuilder.replace(java.base@17.0.20.1/StringBuilder.java:307)",
+   8
+  ],
+  [
+   "at org.apache.spark.sql.catalyst.json.JacksonParser.parseJsonToken(JacksonParser.scala:492)",
+   7
+  ],
+  [
+   "at scala.collection.ArrayOps$.map$extension(ArrayOps.scala:936)",
+   7
+  ],
+  [
+   "at org.apache.spark.unsafe.Platform.copyMemory(Platform.java:274)",
+   7
+  ],
+  [
+   "at java.io.InputStreamReader.<init>(java.base@17.0.20.1/InputStreamReader.java:115)",
+   6
+  ],
+  [
+   "at java.util.Arrays.copyOf(java.base@17.0.20.1/Arrays.java:3537)",
+   6
+  ],
+  [
+   "at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.processNext(Unknown Source)",
+   5
+  ],
+  [
+   "at org.apache.spark.unsafe.Platform.copyMemory(Platform.java:264)",
+   5
+  ],
+  [
+   "at com.clickhouse.jdbc.PreparedStatementImpl.encodeObject(PreparedStatementImpl.java:756)",
+   5
+  ],
+  [
+   "at com.fasterxml.jackson.core.sym.CharsToNameCanonicalizer$Bucket.has(CharsToNameCanonicalizer.java:902)",
+   5
+  ],
+  [
+   "at scala.collection.ArrayOps$.map$extension(ArrayOps.scala:932)",
+   5
+  ],
+  [
+   "at com.fasterxml.jackson.core.sym.CharsToNameCanonicalizer.findSymbol(CharsToNameCanonicalizer.java:527)",
+   5
+  ]
+ ]
+}
