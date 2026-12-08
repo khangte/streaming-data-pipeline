@@ -1,0 +1,182 @@
+E                                                                        [100%]
+==================================== ERRORS ====================================
+_________________ ERROR at setup of test_혼합_경로와_기존_경로의_출력이_같다 __________________
+
+    @pytest.fixture(scope="session")
+    def spark():
+        """UTC 시간대, 셔플 3의 local 세션. 운영과 같은 설정으로 만든다. Spark 테스트 모듈이 함께 쓴다."""
+        from pyspark.sql import SparkSession
+    
+        s = (SparkSession.builder.master("local[2]").appName("streaming-tests")
+             .config("spark.sql.session.timeZone", "UTC").config("spark.sql.shuffle.partitions", "3")
+>            .config("spark.ui.enabled", "false").config("spark.driver.memory", "1g").getOrCreate())
+
+tests/conftest.py:50: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/opt/spark/python/pyspark/sql/session.py:559: in getOrCreate
+    sc = SparkContext.getOrCreate(sparkConf)
+/opt/spark/python/pyspark/core/context.py:542: in getOrCreate
+    SparkContext(conf=conf or SparkConf())
+/opt/spark/python/pyspark/core/context.py:205: in __init__
+    SparkContext._ensure_initialized(self, gateway=gateway, conf=conf)
+/opt/spark/python/pyspark/core/context.py:463: in _ensure_initialized
+    SparkContext._gateway = gateway or launch_gateway(conf)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+conf = <pyspark.conf.SparkConf object at 0x7f0ab7a0a350>
+popen_kwargs = {'stdin': -1, 'env': {'SPARK_TGZ_ASC_URL': 'https://www.apache.org/dyn/closer.lua/spark/spark-4.2.1/spark-4.2.1-bin-ha...JAVA_HOME': '/opt/java/openjdk', ...}, 'preexec_fn': <function launch_gateway.<locals>.preexec_func at 0x7f0ab7953c70>}
+
+    def launch_gateway(conf=None, popen_kwargs=None):
+        """
+        launch jvm gateway
+    
+        Parameters
+        ----------
+        conf : :py:class:`pyspark.SparkConf`
+            spark configuration passed to spark-submit
+        popen_kwargs : dict
+            Dictionary of kwargs to pass to Popen when spawning
+            the py4j JVM. This is a developer feature intended for use in
+            customizing how pyspark interacts with the py4j JVM (e.g., capturing
+            stdout/stderr).
+    
+        Returns
+        -------
+        ClientServer or JavaGateway
+        """
+        if "PYSPARK_GATEWAY_PORT" in os.environ:
+            gateway_port = int(os.environ["PYSPARK_GATEWAY_PORT"])
+            gateway_secret = os.environ["PYSPARK_GATEWAY_SECRET"]
+            # Process already exists
+            proc = None
+        else:
+            SPARK_HOME = _find_spark_home()
+            # Launch the Py4j gateway using Spark's run command so that we pick up the
+            # proper classpath and settings from spark-env.sh
+            on_windows = platform.system() == "Windows"
+            script = "./bin/spark-submit.cmd" if on_windows else "./bin/spark-submit"
+            command = [os.path.join(SPARK_HOME, script)]
+            if conf:
+                for k, v in conf.getAll():
+                    command += ["--conf", "%s=%s" % (k, v)]
+            submit_args = os.environ.get("PYSPARK_SUBMIT_ARGS", "pyspark-shell")
+            if os.environ.get("SPARK_TESTING"):
+                submit_args = " ".join(["--conf spark.ui.enabled=false", submit_args])
+            command = command + shlex.split(submit_args)
+    
+            # Create a temporary directory where the gateway server should write the connection
+            # information.
+            conn_info_dir = tempfile.mkdtemp()
+            try:
+                fd, conn_info_file = tempfile.mkstemp(dir=conn_info_dir)
+                os.close(fd)
+                os.unlink(conn_info_file)
+    
+                env = dict(os.environ)
+                env["SPARK_CONNECT_MODE"] = "0"
+                env["_PYSPARK_DRIVER_CONN_INFO_PATH"] = conn_info_file
+    
+                # Launch the Java gateway.
+                popen_kwargs = {} if popen_kwargs is None else popen_kwargs
+                # We open a pipe to stdin so that the Java gateway can die when the pipe is broken
+                popen_kwargs["stdin"] = PIPE
+                # We always set the necessary environment variables.
+                popen_kwargs["env"] = env
+                if not on_windows:
+                    # Don't send ctrl-c / SIGINT to the Java gateway:
+                    def preexec_func():
+                        signal.signal(signal.SIGINT, signal.SIG_IGN)
+    
+                    popen_kwargs["preexec_fn"] = preexec_func
+                    proc = Popen(command, **popen_kwargs)
+                else:
+                    # preexec_fn not supported on Windows
+                    proc = Popen(command, **popen_kwargs)
+    
+                # Wait for the file to appear, or for the process to exit, whichever happens first.
+                while not proc.poll() and not os.path.isfile(conn_info_file):
+                    time.sleep(0.1)
+    
+                if not os.path.isfile(conn_info_file):
+>                   raise PySparkRuntimeError(
+                        errorClass="JAVA_GATEWAY_EXITED",
+                        messageParameters={},
+                    )
+E                   pyspark.errors.exceptions.base.PySparkRuntimeError: [JAVA_GATEWAY_EXITED] Java gateway process exited before sending its port number.
+
+/opt/spark/python/pyspark/java_gateway.py:111: PySparkRuntimeError
+---------------------------- Captured stderr setup -----------------------------
+WARNING: Using incubator modules: jdk.incubator.vector
+2026-12-08T05:44:10.121525632Z main ERROR Could not determine local host name
+java.net.UnknownHostException: af1d6863fe42: af1d6863fe42: Temporary failure in name resolution
+	at java.base/java.net.InetAddress.getLocalHost(InetAddress.java:1671)
+	at org.apache.logging.log4j.core.util.NetUtils.getHostname(NetUtils.java:71)
+	at org.apache.logging.log4j.core.util.NetUtils.getLocalHostname(NetUtils.java:56)
+	at org.apache.logging.log4j.core.LoggerContext.lambda$setConfiguration$2(LoggerContext.java:691)
+	at java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(ConcurrentHashMap.java:1708)
+	at org.apache.logging.log4j.core.LoggerContext.setConfiguration(LoggerContext.java:691)
+	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:786)
+	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:808)
+	at org.apache.logging.log4j.core.LoggerContext.start(LoggerContext.java:311)
+	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:160)
+	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:48)
+	at org.apache.logging.log4j.LogManager.getContext(LogManager.java:139)
+	at org.apache.logging.log4j.spi.AbstractLoggerAdapter.getContext(AbstractLoggerAdapter.java:138)
+	at org.apache.logging.slf4j.Log4jLoggerFactory.getContext(Log4jLoggerFactory.java:58)
+	at org.apache.logging.log4j.spi.AbstractLoggerAdapter.getLogger(AbstractLoggerAdapter.java:46)
+	at org.apache.logging.slf4j.Log4jLoggerFactory.getLogger(Log4jLoggerFactory.java:32)
+	at org.slf4j.LoggerFactory.getLogger(LoggerFactory.java:447)
+	at org.slf4j.LoggerFactory.getLogger(LoggerFactory.java:472)
+	at org.apache.spark.internal.SparkLoggerFactory.getLogger(SparkLoggerFactory.java:45)
+	at org.apache.spark.network.util.JavaUtils.<clinit>(JavaUtils.java:54)
+	at org.apache.spark.util.SparkSystemUtils.$init$(SparkSystemUtils.scala:25)
+	at org.apache.spark.util.Utils$.<clinit>(Utils.scala:98)
+	at org.apache.spark.deploy.SparkSubmitArguments.mergeDefaultSparkProperties(SparkSubmitArguments.scala:169)
+	at org.apache.spark.deploy.SparkSubmitArguments.<init>(SparkSubmitArguments.scala:97)
+	at org.apache.spark.deploy.SparkSubmit$$anon$2$$anon$3.<init>(SparkSubmit.scala:1140)
+	at org.apache.spark.deploy.SparkSubmit$$anon$2.parseArguments(SparkSubmit.scala:1140)
+	at org.apache.spark.deploy.SparkSubmit.doSubmit(SparkSubmit.scala:71)
+	at org.apache.spark.deploy.SparkSubmit$$anon$2.doSubmit(SparkSubmit.scala:1171)
+	at org.apache.spark.deploy.SparkSubmit$.main(SparkSubmit.scala:1180)
+	at org.apache.spark.deploy.SparkSubmit.main(SparkSubmit.scala)
+Caused by: java.net.UnknownHostException: af1d6863fe42: Temporary failure in name resolution
+	at java.base/java.net.Inet6AddressImpl.lookupAllHostAddr(Native Method)
+	at java.base/java.net.InetAddress$PlatformNameService.lookupAllHostAddr(InetAddress.java:934)
+	at java.base/java.net.InetAddress.getAddressesFromNameService(InetAddress.java:1543)
+	at java.base/java.net.InetAddress$NameServiceAddresses.get(InetAddress.java:852)
+	at java.base/java.net.InetAddress.getAllByName0(InetAddress.java:1533)
+	at java.base/java.net.InetAddress.getLocalHost(InetAddress.java:1666)
+	... 29 more
+
+Exception in thread "main" java.lang.ExceptionInInitializerError
+	at org.apache.spark.deploy.SparkSubmitArguments.$anonfun$loadEnvironmentArguments$5(SparkSubmitArguments.scala:197)
+	at scala.Option.orElse(Option.scala:477)
+	at org.apache.spark.deploy.SparkSubmitArguments.loadEnvironmentArguments(SparkSubmitArguments.scala:197)
+	at org.apache.spark.deploy.SparkSubmitArguments.<init>(SparkSubmitArguments.scala:101)
+	at org.apache.spark.deploy.SparkSubmit$$anon$2$$anon$3.<init>(SparkSubmit.scala:1140)
+	at org.apache.spark.deploy.SparkSubmit$$anon$2.parseArguments(SparkSubmit.scala:1140)
+	at org.apache.spark.deploy.SparkSubmit.doSubmit(SparkSubmit.scala:71)
+	at org.apache.spark.deploy.SparkSubmit$$anon$2.doSubmit(SparkSubmit.scala:1171)
+	at org.apache.spark.deploy.SparkSubmit$.main(SparkSubmit.scala:1180)
+	at org.apache.spark.deploy.SparkSubmit.main(SparkSubmit.scala)
+Caused by: java.net.UnknownHostException: af1d6863fe42: af1d6863fe42: Temporary failure in name resolution
+	at java.base/java.net.InetAddress.getLocalHost(InetAddress.java:1671)
+	at org.apache.spark.util.Utils$.findLocalInetAddress(Utils.scala:893)
+	at org.apache.spark.util.Utils$.localIpAddress$lzycompute(Utils.scala:886)
+	at org.apache.spark.util.Utils$.localIpAddress(Utils.scala:886)
+	at org.apache.spark.util.Utils$.$anonfun$localCanonicalHostName$1(Utils.scala:943)
+	at scala.Option.getOrElse(Option.scala:201)
+	at org.apache.spark.util.Utils$.localCanonicalHostName(Utils.scala:943)
+	at org.apache.spark.internal.config.package$.<clinit>(package.scala:1197)
+	... 10 more
+Caused by: java.net.UnknownHostException: af1d6863fe42: Temporary failure in name resolution
+	at java.base/java.net.Inet6AddressImpl.lookupAllHostAddr(Native Method)
+	at java.base/java.net.InetAddress$PlatformNameService.lookupAllHostAddr(InetAddress.java:934)
+	at java.base/java.net.InetAddress.getAddressesFromNameService(InetAddress.java:1543)
+	at java.base/java.net.InetAddress$NameServiceAddresses.get(InetAddress.java:852)
+	at java.base/java.net.InetAddress.getAllByName0(InetAddress.java:1533)
+	at java.base/java.net.InetAddress.getLocalHost(InetAddress.java:1666)
+	... 17 more
+=========================== short test summary info ============================
+ERROR tests/test_streaming_spark.py::test_혼합_경로와_기존_경로의_출력이_같다
+1 error in 2.87s

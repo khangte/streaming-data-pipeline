@@ -1,0 +1,34 @@
+{
+  "runs": [
+    {
+      "name": "parity-red-initial",
+      "exit": 4,
+      "result": "환경 오류: 컨테이너 PYTHONPATH에 PySpark 누락",
+      "log": "2026-12-08-diagram3-tests/diagram3-red.txt"
+    },
+    {
+      "name": "parity-red-retry",
+      "exit": 1,
+      "result": "환경 오류: 격리 네트워크에서 Spark 호스트 이름 확인 실패",
+      "log": "2026-12-08-diagram3-tests/diagram3-red2.txt"
+    },
+    {
+      "name": "parity-red",
+      "exit": 1,
+      "result": "예상 실패: 기존 구현은 캐시가 2개",
+      "log": "2026-12-08-diagram3-tests/diagram3-red3.txt"
+    },
+    {
+      "name": "parity-and-source-cache",
+      "exit": 0,
+      "result": "2 passed in 22.44s",
+      "log": "2026-12-08-diagram3-tests/diagram3-green.txt"
+    },
+    {
+      "name": "streaming-full",
+      "exit": 0,
+      "result": "449 passed in 282.66s",
+      "log": "2026-12-08-diagram3-full.txt"
+    }
+  ]
+}

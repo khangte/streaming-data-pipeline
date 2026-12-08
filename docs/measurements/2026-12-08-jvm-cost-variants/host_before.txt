@@ -1,0 +1,7 @@
+2026. 12. 08. (화) 18:00:50 KST
+ 18:00:50 up 16:29,  2 users,  load average: 3.00, 2.02, 1.61
+log-etlm-2-clickhouse-1 clickhouse/clickhouse-server:26.8.38.9
+log-etlm-2-kafka-1 apache/kafka:4.4.0
+               total        used        free      shared  buff/cache   available
+Mem:           11963        3369        3100          46        5752        8594
+Swap:           4096         161        3934

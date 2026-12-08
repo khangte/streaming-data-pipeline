@@ -6,12 +6,13 @@
 """
 
 import json
+import os
 import sys
 import time
 import urllib.request
 from pathlib import Path
 
-BASE = "http://127.0.0.1:4040/api/v1/applications"
+BASE = f"http://127.0.0.1:{os.environ.get('SPARK_UI_PORT', '4040')}/api/v1/applications"
 
 
 def get(path: str):
