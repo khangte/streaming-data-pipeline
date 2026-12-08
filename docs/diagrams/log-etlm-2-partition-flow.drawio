@@ -1,0 +1,1399 @@
+<mxfile host="65bd71144e">
+    <diagram id="p0" name="1. 기존 (모든 행 UDF)">
+        <mxGraphModel dx="1007" dy="587" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="dataframe-19" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#eaf2ff;strokeColor=#8aabd4;fontColor=#1e3a5f;fontSize=12;fontStyle=1;verticalAlign=top;spacingTop=6;connectable=0;" value="정상 주문 DataFrame (파티션 3개)" vertex="1">
+                    <mxGeometry height="364" width="224" x="798" y="174" as="geometry"/>
+                </mxCell>
+                <mxCell id="dataframe-17" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#eaf2ff;strokeColor=#8aabd4;fontColor=#1e3a5f;fontSize=12;fontStyle=1;verticalAlign=top;spacingTop=6;connectable=0;" value="분류 결과 DataFrame (파티션 3개)" vertex="1">
+                    <mxGeometry height="364" width="244" x="518" y="174" as="geometry"/>
+                </mxCell>
+                <mxCell id="dataframe-9" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#eaf2ff;strokeColor=#8aabd4;fontColor=#1e3a5f;fontSize=12;fontStyle=1;verticalAlign=top;spacingTop=6;connectable=0;" value="입력 DataFrame (파티션 3개)" vertex="1">
+                    <mxGeometry height="364" width="204" x="238" y="174" as="geometry"/>
+                </mxCell>
+                <mxCell id="c1" parent="1" style="text;html=1;fontSize=20;fontStyle=1;align=left;verticalAlign=middle;" value="1. 기존: 모든 행을 Python UDF 하나로 판정 (파티션 3개 유지)" vertex="1">
+                    <mxGeometry height="40" width="1500" x="40" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="c2" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="Kafka 원본 토픽" vertex="1">
+                    <mxGeometry height="30" width="220" x="30" y="118" as="geometry"/>
+                </mxCell>
+                <mxCell id="c3" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="Spark 읽기" vertex="1">
+                    <mxGeometry height="30" width="220" x="240" y="118" as="geometry"/>
+                </mxCell>
+                <mxCell id="c4" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="분류 (행 단위)&lt;br&gt;withColumn으로 분류 컬럼 추가" vertex="1">
+                    <mxGeometry height="30" width="220" x="520" y="118" as="geometry"/>
+                </mxCell>
+                <mxCell id="c5" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="정상 주문 재파싱" vertex="1">
+                    <mxGeometry height="30" width="220" x="800" y="118" as="geometry"/>
+                </mxCell>
+                <mxCell id="c6" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="JDBC 쓰기 태스크&lt;br&gt;numPartitions=3 (파티션 3개 유지)" vertex="1">
+                    <mxGeometry height="30" width="220" x="1080" y="118" as="geometry"/>
+                </mxCell>
+                <mxCell id="c7" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="ClickHouse" vertex="1">
+                    <mxGeometry height="30" width="220" x="1340" y="118" as="geometry"/>
+                </mxCell>
+                <mxCell id="c8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="&lt;b&gt;Kafka P0&lt;/b&gt;&lt;br&gt;약 2만 건" vertex="1">
+                    <mxGeometry height="80" width="160" x="40" y="206" as="geometry"/>
+                </mxCell>
+                <mxCell id="c9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;Spark 파티션 0&lt;/b&gt;&lt;br&gt;읽기 + 캐시" vertex="1">
+                    <mxGeometry height="80" width="180" x="250" y="206" as="geometry"/>
+                </mxCell>
+                <mxCell id="c10" edge="1" parent="1" source="c8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c9" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="&lt;b&gt;Kafka P1&lt;/b&gt;&lt;br&gt;약 2만 건" vertex="1">
+                    <mxGeometry height="80" width="160" x="40" y="326" as="geometry"/>
+                </mxCell>
+                <mxCell id="c12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;Spark 파티션 1&lt;/b&gt;&lt;br&gt;읽기 + 캐시" vertex="1">
+                    <mxGeometry height="80" width="180" x="250" y="326" as="geometry"/>
+                </mxCell>
+                <mxCell id="c13" edge="1" parent="1" source="c11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c12" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="&lt;b&gt;Kafka P2&lt;/b&gt;&lt;br&gt;약 2만 건" vertex="1">
+                    <mxGeometry height="80" width="160" x="40" y="446" as="geometry"/>
+                </mxCell>
+                <mxCell id="c15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;Spark 파티션 2&lt;/b&gt;&lt;br&gt;읽기 + 캐시" vertex="1">
+                    <mxGeometry height="80" width="180" x="250" y="446" as="geometry"/>
+                </mxCell>
+                <mxCell id="c16" edge="1" parent="1" source="c14" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c15" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;b&gt;classify_udf&lt;/b&gt;&lt;br&gt;모든 행 Python 왕복&lt;br&gt;(안에서 1단 Rust, 2단 엄격)" vertex="1">
+                    <mxGeometry height="80" width="220" x="530" y="206" as="geometry"/>
+                </mxCell>
+                <mxCell id="c18" edge="1" parent="1" source="c9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="c17">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="480" y="246.00000000000023" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="from_json&lt;br&gt;다시 파싱" vertex="1">
+                    <mxGeometry height="80" width="200" x="810" y="206" as="geometry"/>
+                </mxCell>
+                <mxCell id="c20" edge="1" parent="1" source="c17" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c19" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;쓰기 태스크 0&lt;/b&gt;&lt;br&gt;약 6~7천 행" vertex="1">
+                    <mxGeometry height="80" width="200" x="1090" y="206" as="geometry"/>
+                </mxCell>
+                <mxCell id="c22" edge="1" parent="1" source="c19" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c21">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="INSERT 1회" vertex="1">
+                    <mxGeometry height="60" width="160" x="1370" y="216" as="geometry"/>
+                </mxCell>
+                <mxCell id="c24" edge="1" parent="1" source="c21" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c23" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;b&gt;classify_udf&lt;/b&gt;&lt;br&gt;모든 행 Python 왕복&lt;br&gt;(안에서 1단 Rust, 2단 엄격)" vertex="1">
+                    <mxGeometry height="80" width="220" x="530" y="326" as="geometry"/>
+                </mxCell>
+                <mxCell id="c26" edge="1" parent="1" source="c12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="c25">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="480" y="366.0000000000002" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="from_json&lt;br&gt;다시 파싱" vertex="1">
+                    <mxGeometry height="80" width="200" x="810" y="326" as="geometry"/>
+                </mxCell>
+                <mxCell id="c28" edge="1" parent="1" source="c25" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c27" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c29" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;쓰기 태스크 1&lt;/b&gt;&lt;br&gt;약 6~7천 행" vertex="1">
+                    <mxGeometry height="80" width="200" x="1090" y="326" as="geometry"/>
+                </mxCell>
+                <mxCell id="c30" edge="1" parent="1" source="c27" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c29">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c31" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="INSERT 1회" vertex="1">
+                    <mxGeometry height="60" width="160" x="1370" y="336" as="geometry"/>
+                </mxCell>
+                <mxCell id="c32" edge="1" parent="1" source="c29" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c31" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c33" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;b&gt;classify_udf&lt;/b&gt;&lt;br&gt;모든 행 Python 왕복&lt;br&gt;(안에서 1단 Rust, 2단 엄격)" vertex="1">
+                    <mxGeometry height="80" width="220" x="530" y="446" as="geometry"/>
+                </mxCell>
+                <mxCell id="c34" edge="1" parent="1" source="c15" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="c33">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                        <mxPoint x="480" y="486" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="from_json&lt;br&gt;다시 파싱" vertex="1">
+                    <mxGeometry height="80" width="200" x="810" y="446" as="geometry"/>
+                </mxCell>
+                <mxCell id="c36" edge="1" parent="1" source="c33" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c35" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c37" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;쓰기 태스크 2&lt;/b&gt;&lt;br&gt;약 6~7천 행" vertex="1">
+                    <mxGeometry height="80" width="200" x="1090" y="446" as="geometry"/>
+                </mxCell>
+                <mxCell id="c38" edge="1" parent="1" source="c35" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c37">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c39" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="INSERT 1회" vertex="1">
+                    <mxGeometry height="60" width="160" x="1370" y="456" as="geometry"/>
+                </mxCell>
+                <mxCell id="c40" edge="1" parent="1" source="c37" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c39" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c41" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#bbbbbb;dashed=1;align=left;verticalAlign=top;spacing=6;fontStyle=1;fontColor=#666666;" value="&lt;b&gt;DLQ 쓰기, 집계&lt;/b&gt;: 파티션 3개 = 코어 3개 → 1차례에 끝남" vertex="1">
+                    <mxGeometry height="50" width="700" x="40" y="566" as="geometry"/>
+                </mxCell>
+                <mxCell id="c42" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;align=left;verticalAlign=top;spacing=8;" value="&lt;b&gt;특징&lt;/b&gt;&lt;br&gt;- 분기(1단/2단)는 Python 함수 안의 if. Spark 입장에서는 컬럼 하나 추가일 뿐이라 파티션 3개 유지.&lt;br&gt;- 비용: 모든 행이 Python에 다녀옴 + 정상 주문을 from_json으로 한 번 더 파싱.&lt;br&gt;- 12k 스파이크 교차 측정(A1, A2): 트리거 평균 4,159 / 4,338ms, p95 4,574 / 5,137ms" vertex="1">
+                    <mxGeometry height="110" width="760" x="780" y="546" as="geometry"/>
+                </mxCell>
+                <mxCell id="c43" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="Kafka" vertex="1">
+                    <mxGeometry height="34" width="170" x="40" y="696" as="geometry"/>
+                </mxCell>
+                <mxCell id="c44" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Spark 파티션" vertex="1">
+                    <mxGeometry height="34" width="170" x="225" y="696" as="geometry"/>
+                </mxCell>
+                <mxCell id="c45" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="JVM 처리 (빠름)" vertex="1">
+                    <mxGeometry height="34" width="170" x="410" y="696" as="geometry"/>
+                </mxCell>
+                <mxCell id="c46" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Python UDF (느림)" vertex="1">
+                    <mxGeometry height="34" width="170" x="595" y="696" as="geometry"/>
+                </mxCell>
+                <mxCell id="c47" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="ClickHouse INSERT" vertex="1">
+                    <mxGeometry height="34" width="170" x="780" y="696" as="geometry"/>
+                </mxCell>
+                <mxCell id="c48" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="DLQ" vertex="1">
+                    <mxGeometry height="34" width="170" x="965" y="696" as="geometry"/>
+                </mxCell>
+                <mxCell id="c49" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;" value="문제 지점" vertex="1">
+                    <mxGeometry height="34" width="170" x="1150" y="696" as="geometry"/>
+                </mxCell>
+                <mxCell id="c50" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;dashed=1;fontColor=#999999;" value="빈 파티션" vertex="1">
+                    <mxGeometry height="34" width="170" x="1335" y="696" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="p1" name="2. 혼합 검증 (union, 현재 구현)">
+        <mxGraphModel dx="1178" dy="686" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1200" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="dataframe-19" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#fff4e7;strokeColor=#d8ac78;fontColor=#1e3a5f;fontSize=12;fontStyle=1;verticalAlign=top;spacingTop=6;connectable=0;" value="미통과 DataFrame (파티션 3개)" vertex="1">
+                    <mxGeometry height="233" width="224" x="560" y="435.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="dataframe-17" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#edf7ed;strokeColor=#91bb8a;fontColor=#1e3a5f;fontSize=12;fontStyle=1;verticalAlign=top;spacingTop=6;connectable=0;" value="통과 DataFrame (파티션 3개)" vertex="1">
+                    <mxGeometry height="248" width="224" x="560" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="dataframe-9" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#eaf2ff;strokeColor=#8aabd4;fontColor=#1e3a5f;fontSize=12;fontStyle=1;verticalAlign=top;spacingTop=6;connectable=0;" value="입력 DataFrame (파티션 3개)" vertex="1">
+                    <mxGeometry height="414" width="204" x="238" y="193" as="geometry"/>
+                </mxCell>
+                <mxCell id="dataframe-29" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#eaf2ff;strokeColor=#8aabd4;fontColor=#1e3a5f;fontSize=12;fontStyle=1;verticalAlign=top;spacingTop=6;connectable=0;" value="union 결과 DataFrame (파티션 6개)" vertex="1">
+                    <mxGeometry height="501" width="204" x="840" y="167.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="c1" parent="1" style="text;html=1;fontSize=20;fontStyle=1;align=left;verticalAlign=middle;" value="2. 혼합 검증 (현재 구현): 두 갈래로 나눴다가 union → 파티션 6개 → JDBC가 3개로 합치며 쏠림" vertex="1">
+                    <mxGeometry height="40" width="1500" x="40" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="c2" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="Kafka 원본 토픽" vertex="1">
+                    <mxGeometry height="30" width="220" x="30" y="118" as="geometry"/>
+                </mxCell>
+                <mxCell id="c3" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="Spark 읽기 + 1단" vertex="1">
+                    <mxGeometry height="30" width="220" x="240" y="118" as="geometry"/>
+                </mxCell>
+                <mxCell id="c4" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="filter로 통과 및 미통과 분리" vertex="1">
+                    <mxGeometry height="30" width="220" x="562" y="118" as="geometry"/>
+                </mxCell>
+                <mxCell id="c5" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="union (이어 붙이기)" vertex="1">
+                    <mxGeometry height="30" width="220" x="842" y="118" as="geometry"/>
+                </mxCell>
+                <mxCell id="c6" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="JDBC coalesce(3)" vertex="1">
+                    <mxGeometry height="30" width="220" x="1122" y="118" as="geometry"/>
+                </mxCell>
+                <mxCell id="c7" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="ClickHouse" vertex="1">
+                    <mxGeometry height="30" width="220" x="1382" y="118" as="geometry"/>
+                </mxCell>
+                <mxCell id="c8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="&lt;b&gt;Kafka P0&lt;/b&gt;&lt;br&gt;약 2만 건" vertex="1">
+                    <mxGeometry height="80" width="160" x="40" y="225" as="geometry"/>
+                </mxCell>
+                <mxCell id="c9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;b&gt;Spark 파티션 0&lt;/b&gt;&lt;br&gt;from_json + 1단 판정&lt;br&gt;(JVM)" vertex="1">
+                    <mxGeometry height="80" width="180" x="250" y="225" as="geometry"/>
+                </mxCell>
+                <mxCell id="c10" edge="1" parent="1" source="c8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c9" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="&lt;b&gt;Kafka P1&lt;/b&gt;&lt;br&gt;약 2만 건" vertex="1">
+                    <mxGeometry height="80" width="160" x="40" y="370" as="geometry"/>
+                </mxCell>
+                <mxCell id="c12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;b&gt;Spark 파티션 1&lt;/b&gt;&lt;br&gt;from_json + 1단 판정&lt;br&gt;(JVM)" vertex="1">
+                    <mxGeometry height="80" width="180" x="250" y="370" as="geometry"/>
+                </mxCell>
+                <mxCell id="c13" edge="1" parent="1" source="c11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c12" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="&lt;b&gt;Kafka P2&lt;/b&gt;&lt;br&gt;약 2만 건" vertex="1">
+                    <mxGeometry height="80" width="160" x="40" y="515" as="geometry"/>
+                </mxCell>
+                <mxCell id="c15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;b&gt;Spark 파티션 2&lt;/b&gt;&lt;br&gt;from_json + 1단 판정&lt;br&gt;(JVM)" vertex="1">
+                    <mxGeometry height="80" width="180" x="250" y="515" as="geometry"/>
+                </mxCell>
+                <mxCell id="c16" edge="1" parent="1" source="c14" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c15" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="통과 0 (약 95%)" vertex="1">
+                    <mxGeometry height="60" width="200" x="572" y="192" as="geometry"/>
+                </mxCell>
+                <mxCell id="c18" edge="1" parent="1" source="c9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="c17">
+                    <mxGeometry relative="1" x="-0.4054" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="470" y="265"/>
+                            <mxPoint x="470" y="222"/>
+                        </Array>
+                        <mxPoint x="490" y="265" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="미통과 0 → &lt;b&gt;UDF&lt;/b&gt; (약 5%)" vertex="1">
+                    <mxGeometry height="45" width="200" x="572" y="467.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="c20" edge="1" parent="1" source="c9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="c19" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="470" y="265"/>
+                            <mxPoint x="470" y="490"/>
+                        </Array>
+                        <mxPoint x="490" y="265" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="통과 1 (약 95%)" vertex="1">
+                    <mxGeometry height="60" width="200" x="572" y="264" as="geometry"/>
+                </mxCell>
+                <mxCell id="c22" edge="1" parent="1" source="c12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="c21">
+                    <mxGeometry relative="1" x="-0.3023" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="500" y="410"/>
+                            <mxPoint x="500" y="294"/>
+                        </Array>
+                        <mxPoint x="490" y="410" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="미통과 1 → &lt;b&gt;UDF&lt;/b&gt; (약 5%)" vertex="1">
+                    <mxGeometry height="45" width="200" x="572" y="539.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="c24" edge="1" parent="1" source="c12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="c23" value="">
+                    <mxGeometry relative="1" x="0.1782" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="500" y="410"/>
+                            <mxPoint x="500" y="562"/>
+                        </Array>
+                        <mxPoint x="490" y="410" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="통과 2 (약 95%)" vertex="1">
+                    <mxGeometry height="60" width="200" x="572" y="336" as="geometry"/>
+                </mxCell>
+                <mxCell id="c26" edge="1" parent="1" source="c15" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="c25">
+                    <mxGeometry relative="1" x="-0.4314" y="10" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="530" y="555"/>
+                            <mxPoint x="530" y="366"/>
+                        </Array>
+                        <mxPoint x="385" y="555" as="sourcePoint"/>
+                        <mxPoint x="595" y="396" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="미통과 2 → &lt;b&gt;UDF&lt;/b&gt; (약 5%)" vertex="1">
+                    <mxGeometry height="45" width="200" x="572" y="611.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="c28" edge="1" parent="1" source="c15" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="c27" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="530" y="555"/>
+                            <mxPoint x="530" y="634"/>
+                        </Array>
+                        <mxPoint x="490" y="555" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c29" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="[0] 통과 0" vertex="1">
+                    <mxGeometry height="45" width="180" x="852" y="199.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="c30" edge="1" parent="1" source="c17" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c29" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c31" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="[1] 통과 1" vertex="1">
+                    <mxGeometry height="45" width="180" x="852" y="271.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="c32" edge="1" parent="1" source="c21" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c31" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c33" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="[2] 통과 2" vertex="1">
+                    <mxGeometry height="45" width="180" x="852" y="343.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="c34" edge="1" parent="1" source="c25" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c33" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="[3] 미통과 0" vertex="1">
+                    <mxGeometry height="45" width="180" x="852" y="467.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="c36" edge="1" parent="1" source="c19" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c35" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c37" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="[4] 미통과 1" vertex="1">
+                    <mxGeometry height="45" width="180" x="852" y="539.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="c38" edge="1" parent="1" source="c23" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c37" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c39" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="[5] 미통과 2" vertex="1">
+                    <mxGeometry height="45" width="180" x="852" y="611.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="c40" edge="1" parent="1" source="c27" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c39" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c41" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;" value="&lt;b&gt;태스크 1&lt;/b&gt;&lt;br&gt;[0]+[1] 통과 2개&lt;br&gt;약 64MB, 1,790ms" vertex="1">
+                    <mxGeometry height="120" width="210" x="1132" y="198" as="geometry"/>
+                </mxCell>
+                <mxCell id="c42" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;태스크 2&lt;/b&gt;&lt;br&gt;[2]+[3]&lt;br&gt;약 33MB, 1,050ms" vertex="1">
+                    <mxGeometry height="80" width="210" x="1132" y="388" as="geometry"/>
+                </mxCell>
+                <mxCell id="c43" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;태스크 3&lt;/b&gt;&lt;br&gt;[4]+[5] 미통과만&lt;br&gt;약 2MB, 70ms" vertex="1">
+                    <mxGeometry height="50" width="210" x="1132" y="573" as="geometry"/>
+                </mxCell>
+                <mxCell id="c44" edge="1" parent="1" source="c29" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#b85450;strokeWidth=2;" target="c41" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c45" edge="1" parent="1" source="c31" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#b85450;strokeWidth=2;" target="c41" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c46" edge="1" parent="1" source="c33" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c42" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c47" edge="1" parent="1" source="c35" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c42" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c48" edge="1" parent="1" source="c37" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c43" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c49" edge="1" parent="1" source="c39" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c43" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c50" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="INSERT 1회" vertex="1">
+                    <mxGeometry height="60" width="160" x="1412" y="228" as="geometry"/>
+                </mxCell>
+                <mxCell id="c51" edge="1" parent="1" source="c41" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c50" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c52" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="INSERT 1회" vertex="1">
+                    <mxGeometry height="60" width="160" x="1412" y="398" as="geometry"/>
+                </mxCell>
+                <mxCell id="c53" edge="1" parent="1" source="c42" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c52" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c54" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="INSERT 1회" vertex="1">
+                    <mxGeometry height="60" width="160" x="1412" y="568" as="geometry"/>
+                </mxCell>
+                <mxCell id="c55" edge="1" parent="1" source="c43" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c54" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c56" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#bbbbbb;dashed=1;align=left;verticalAlign=top;spacing=6;fontStyle=1;fontColor=#666666;" value="&lt;b&gt;DLQ 쓰기, 집계&lt;/b&gt;: 파티션 6개, 코어 3개 → &lt;font color=&#39;#b85450&#39;&gt;&lt;b&gt;2차례&lt;/b&gt;&lt;/font&gt;로 나눠 실행 (+265 / +319ms)" vertex="1">
+                    <mxGeometry height="50" width="700" x="40" y="954" as="geometry"/>
+                </mxCell>
+                <mxCell id="c57" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;align=left;verticalAlign=top;spacing=8;" value="&lt;b&gt;문제 3가지&lt;/b&gt; (교차 측정 B1, B2: 트리거 평균 5,592 / 5,439ms, p95 6,184 / 5,931ms)&lt;br&gt;1. union은 파티션을 합치지 않고 이어 붙임 → 3 + 3 = 6개.&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;JDBC numPartitions=3 → coalesce(3)가 셔플 없이 이웃끼리 묶음 → 통과 2개가 한 태스크에 몰림 (+547ms)&lt;br&gt;2. 미통과 UDF 태스크는 1단 태스크가 코어를 비워야 시작 → 1단 뒤에 직렬로 붙음 (약 +500ms)&lt;br&gt;3. DLQ, 집계가 6개 파티션을 2차례로 실행&lt;br&gt;※ 1단 자체는 기존 UDF보다 650~760ms 빨랐음. 느려진 건 구조 때문." vertex="1">
+                    <mxGeometry height="150" width="760" x="780" y="944" as="geometry"/>
+                </mxCell>
+                <mxCell id="c58" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="Kafka" vertex="1">
+                    <mxGeometry height="34" width="170" x="40" y="1124" as="geometry"/>
+                </mxCell>
+                <mxCell id="c59" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Spark 파티션" vertex="1">
+                    <mxGeometry height="34" width="170" x="225" y="1124" as="geometry"/>
+                </mxCell>
+                <mxCell id="c60" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="JVM 처리 (빠름)" vertex="1">
+                    <mxGeometry height="34" width="170" x="410" y="1124" as="geometry"/>
+                </mxCell>
+                <mxCell id="c61" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Python UDF (느림)" vertex="1">
+                    <mxGeometry height="34" width="170" x="595" y="1124" as="geometry"/>
+                </mxCell>
+                <mxCell id="c62" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="ClickHouse INSERT" vertex="1">
+                    <mxGeometry height="34" width="170" x="780" y="1124" as="geometry"/>
+                </mxCell>
+                <mxCell id="c63" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="DLQ" vertex="1">
+                    <mxGeometry height="34" width="170" x="965" y="1124" as="geometry"/>
+                </mxCell>
+                <mxCell id="c64" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;" value="문제 지점" vertex="1">
+                    <mxGeometry height="34" width="170" x="1150" y="1124" as="geometry"/>
+                </mxCell>
+                <mxCell id="c65" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;dashed=1;fontColor=#999999;" value="빈 파티션" vertex="1">
+                    <mxGeometry height="34" width="170" x="1335" y="1124" as="geometry"/>
+                </mxCell>
+                <mxCell id="dlq-stage" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fontColor=#4d3660;fillColor=#f7f1fa;strokeColor=#9673a6;" value="" vertex="1">
+                    <mxGeometry height="198" width="680" x="602" y="710" as="geometry"/>
+                </mxCell>
+                <mxCell id="dlq-stage-title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontColor=#4d3660;fontSize=15;" value="&lt;b&gt;문제 3. 집계 / DLQ 쓰기의 입력 처리 단계&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="28" width="640" x="622" y="720" as="geometry"/>
+                </mxCell>
+                <mxCell id="dlq-stage-subtitle" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontColor=#4d3660;fontSize=13;" value="union 파티션 6개 → 태스크 6개 (JDBC coalesce 적용 전)" vertex="1">
+                    <mxGeometry height="24" width="640" x="622" y="750" as="geometry"/>
+                </mxCell>
+                <mxCell id="dlq-task-0" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fontColor=#4d3660;fillColor=#ffffff;strokeColor=#bca7c8;" value="&lt;b&gt;태스크 0&lt;/b&gt;&lt;br&gt;파티션 [0]" vertex="1">
+                    <mxGeometry height="48" width="100" x="632" y="786" as="geometry"/>
+                </mxCell>
+                <mxCell id="dlq-task-1" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fontColor=#4d3660;fillColor=#ffffff;strokeColor=#bca7c8;" value="&lt;b&gt;태스크 1&lt;/b&gt;&lt;br&gt;파티션 [1]" vertex="1">
+                    <mxGeometry height="48" width="100" x="736" y="786" as="geometry"/>
+                </mxCell>
+                <mxCell id="dlq-task-2" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fontColor=#4d3660;fillColor=#ffffff;strokeColor=#bca7c8;" value="&lt;b&gt;태스크 2&lt;/b&gt;&lt;br&gt;파티션 [2]" vertex="1">
+                    <mxGeometry height="48" width="100" x="840" y="786" as="geometry"/>
+                </mxCell>
+                <mxCell id="dlq-task-3" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fontColor=#4d3660;fillColor=#ffffff;strokeColor=#bca7c8;" value="&lt;b&gt;태스크 3&lt;/b&gt;&lt;br&gt;파티션 [3]" vertex="1">
+                    <mxGeometry height="48" width="100" x="944" y="786" as="geometry"/>
+                </mxCell>
+                <mxCell id="dlq-task-4" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fontColor=#4d3660;fillColor=#ffffff;strokeColor=#bca7c8;" value="&lt;b&gt;태스크 4&lt;/b&gt;&lt;br&gt;파티션 [4]" vertex="1">
+                    <mxGeometry height="48" width="100" x="1048" y="786" as="geometry"/>
+                </mxCell>
+                <mxCell id="dlq-task-5" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fontColor=#4d3660;fillColor=#ffffff;strokeColor=#bca7c8;" value="&lt;b&gt;태스크 5&lt;/b&gt;&lt;br&gt;파티션 [5]" vertex="1">
+                    <mxGeometry height="48" width="100" x="1152" y="786" as="geometry"/>
+                </mxCell>
+                <mxCell id="dlq-stage-slots" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontColor=#4d3660;fontSize=13;" value="동시에 최대 3개 실행 → 빈 슬롯이 생기면 대기 중인 태스크 시작&lt;br&gt;DLQ 쓰기는 불량 행이 있는 배치에서 실행" vertex="1">
+                    <mxGeometry height="46" width="640" x="622" y="845" as="geometry"/>
+                </mxCell>
+                <mxCell id="dlq-stage-link" edge="1" parent="1" source="dataframe-29" style="endArrow=block;endFill=1;strokeColor=#9673a6;strokeWidth=2;rounded=0;exitX=1;exitY=0.963;entryX=0.705882;entryY=0;" target="dlq-stage">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1082" y="650"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="p2" name="3. union 제거 (권장안)">
+        <mxGraphModel dx="1178" dy="686" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="dataframe-13" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#eaf2ff;strokeColor=#8aabd4;fontColor=#1e3a5f;fontSize=12;fontStyle=1;verticalAlign=top;spacingTop=6;connectable=0;" value="정상 주문 DataFrame (파티션 3개)" vertex="1">
+                    <mxGeometry height="364" width="224" x="798" y="174" as="geometry"/>
+                </mxCell>
+                <mxCell id="dataframe-11" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#eaf2ff;strokeColor=#8aabd4;fontColor=#1e3a5f;fontSize=12;fontStyle=1;verticalAlign=top;spacingTop=6;connectable=0;" value="분류 결과 DataFrame (파티션 3개)" vertex="1">
+                    <mxGeometry height="364" width="244" x="518" y="174" as="geometry"/>
+                </mxCell>
+                <mxCell id="dataframe-9" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#eaf2ff;strokeColor=#8aabd4;fontColor=#1e3a5f;fontSize=12;fontStyle=1;verticalAlign=top;spacingTop=6;connectable=0;" value="입력 DataFrame (파티션 3개)" vertex="1">
+                    <mxGeometry height="364" width="204" x="238" y="174" as="geometry"/>
+                </mxCell>
+                <mxCell id="c1" parent="1" style="text;html=1;fontSize=20;fontStyle=1;align=left;verticalAlign=middle;" value="3. union 제거 (권장안, 미구현): DataFrame 하나, 통과 행은 UDF에 null 전달 → 파티션 3개 유지" vertex="1">
+                    <mxGeometry height="40" width="1500" x="40" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="c2" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="Kafka 원본 토픽" vertex="1">
+                    <mxGeometry height="30" width="220" x="30" y="118" as="geometry"/>
+                </mxCell>
+                <mxCell id="c3" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="Spark 읽기 + 1단" vertex="1">
+                    <mxGeometry height="30" width="220" x="240" y="118" as="geometry"/>
+                </mxCell>
+                <mxCell id="c4" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="UDF (모든 행 호출)&lt;br&gt;withColumn으로 분류 컬럼 추가" vertex="1">
+                    <mxGeometry height="30" width="220" x="520" y="118" as="geometry"/>
+                </mxCell>
+                <mxCell id="c5" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="정상 주문 선택" vertex="1">
+                    <mxGeometry height="30" width="220" x="800" y="118" as="geometry"/>
+                </mxCell>
+                <mxCell id="c6" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="JDBC 쓰기 태스크&lt;br&gt;파티션 3개 유지 (coalesce 없음)" vertex="1">
+                    <mxGeometry height="30" width="220" x="1080" y="118" as="geometry"/>
+                </mxCell>
+                <mxCell id="c7" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="ClickHouse" vertex="1">
+                    <mxGeometry height="30" width="220" x="1340" y="118" as="geometry"/>
+                </mxCell>
+                <mxCell id="c8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="&lt;b&gt;Kafka P0&lt;/b&gt;&lt;br&gt;약 2만 건" vertex="1">
+                    <mxGeometry height="80" width="160" x="40" y="206" as="geometry"/>
+                </mxCell>
+                <mxCell id="c9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;b&gt;Spark 파티션 0&lt;/b&gt;&lt;br&gt;from_json + 1단 판정&lt;br&gt;(JVM)" vertex="1">
+                    <mxGeometry height="80" width="180" x="250" y="206" as="geometry"/>
+                </mxCell>
+                <mxCell id="c10" edge="1" parent="1" source="c8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c9" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;b&gt;classify_udf(입력)&lt;/b&gt;&lt;br&gt;통과 행: null → 즉시 반환&lt;br&gt;미통과 행: 실제 판정" vertex="1">
+                    <mxGeometry height="80" width="220" x="530" y="206" as="geometry"/>
+                </mxCell>
+                <mxCell id="c12" edge="1" parent="1" source="c9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="c11">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                        <mxPoint x="480" y="246.00000000000023" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="통과 행은 1단 파싱 결과 사용&lt;br&gt;(재파싱 없음)" vertex="1">
+                    <mxGeometry height="80" width="200" x="810" y="206" as="geometry"/>
+                </mxCell>
+                <mxCell id="c14" edge="1" parent="1" source="c11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c13" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;쓰기 태스크 0&lt;/b&gt;&lt;br&gt;균등" vertex="1">
+                    <mxGeometry height="80" width="200" x="1090" y="206" as="geometry"/>
+                </mxCell>
+                <mxCell id="c16" edge="1" parent="1" source="c13" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c15">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="INSERT 1회" vertex="1">
+                    <mxGeometry height="60" width="160" x="1370" y="216" as="geometry"/>
+                </mxCell>
+                <mxCell id="c18" edge="1" parent="1" source="c15" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c17" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="&lt;b&gt;Kafka P1&lt;/b&gt;&lt;br&gt;약 2만 건" vertex="1">
+                    <mxGeometry height="80" width="160" x="40" y="326" as="geometry"/>
+                </mxCell>
+                <mxCell id="c20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;b&gt;Spark 파티션 1&lt;/b&gt;&lt;br&gt;from_json + 1단 판정&lt;br&gt;(JVM)" vertex="1">
+                    <mxGeometry height="80" width="180" x="250" y="326" as="geometry"/>
+                </mxCell>
+                <mxCell id="c21" edge="1" parent="1" source="c19" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c20" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;b&gt;classify_udf(입력)&lt;/b&gt;&lt;br&gt;통과 행: null → 즉시 반환&lt;br&gt;미통과 행: 실제 판정" vertex="1">
+                    <mxGeometry height="80" width="220" x="530" y="326" as="geometry"/>
+                </mxCell>
+                <mxCell id="c23" edge="1" parent="1" source="c20" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="c22">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                        <mxPoint x="480" y="366.0000000000002" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="통과 행은 1단 파싱 결과 사용&lt;br&gt;(재파싱 없음)" vertex="1">
+                    <mxGeometry height="80" width="200" x="810" y="326" as="geometry"/>
+                </mxCell>
+                <mxCell id="c25" edge="1" parent="1" source="c22" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c24" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;쓰기 태스크 1&lt;/b&gt;&lt;br&gt;균등" vertex="1">
+                    <mxGeometry height="80" width="200" x="1090" y="326" as="geometry"/>
+                </mxCell>
+                <mxCell id="c27" edge="1" parent="1" source="c24" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c26">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="INSERT 1회" vertex="1">
+                    <mxGeometry height="60" width="160" x="1370" y="336" as="geometry"/>
+                </mxCell>
+                <mxCell id="c29" edge="1" parent="1" source="c26" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c28" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c30" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="&lt;b&gt;Kafka P2&lt;/b&gt;&lt;br&gt;약 2만 건" vertex="1">
+                    <mxGeometry height="80" width="160" x="40" y="446" as="geometry"/>
+                </mxCell>
+                <mxCell id="c31" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;b&gt;Spark 파티션 2&lt;/b&gt;&lt;br&gt;from_json + 1단 판정&lt;br&gt;(JVM)" vertex="1">
+                    <mxGeometry height="80" width="180" x="250" y="446" as="geometry"/>
+                </mxCell>
+                <mxCell id="c32" edge="1" parent="1" source="c30" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c31" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c33" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;b&gt;classify_udf(입력)&lt;/b&gt;&lt;br&gt;통과 행: null → 즉시 반환&lt;br&gt;미통과 행: 실제 판정" vertex="1">
+                    <mxGeometry height="80" width="220" x="530" y="446" as="geometry"/>
+                </mxCell>
+                <mxCell id="c34" edge="1" parent="1" source="c31" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="c33">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                        <mxPoint x="480" y="486" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="통과 행은 1단 파싱 결과 사용&lt;br&gt;(재파싱 없음)" vertex="1">
+                    <mxGeometry height="80" width="200" x="810" y="446" as="geometry"/>
+                </mxCell>
+                <mxCell id="c36" edge="1" parent="1" source="c33" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c35" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c37" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;쓰기 태스크 2&lt;/b&gt;&lt;br&gt;균등" vertex="1">
+                    <mxGeometry height="80" width="200" x="1090" y="446" as="geometry"/>
+                </mxCell>
+                <mxCell id="c38" edge="1" parent="1" source="c35" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c37">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c39" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="INSERT 1회" vertex="1">
+                    <mxGeometry height="60" width="160" x="1370" y="456" as="geometry"/>
+                </mxCell>
+                <mxCell id="c40" edge="1" parent="1" source="c37" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c39" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c41" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#bbbbbb;dashed=1;align=left;verticalAlign=top;spacing=6;fontStyle=1;fontColor=#666666;" value="&lt;b&gt;DLQ 쓰기, 집계&lt;/b&gt;: 파티션 3개 → 1차례" vertex="1">
+                    <mxGeometry height="50" width="700" x="40" y="566" as="geometry"/>
+                </mxCell>
+                <mxCell id="c42" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;align=left;verticalAlign=top;spacing=8;" value="&lt;b&gt;효과 (추정, 미측정)&lt;/b&gt;&lt;br&gt;- 파티션 3개 유지 → 쏠림, 2차례 실행 사라짐.&lt;br&gt;- UDF 호출(Python 왕복)은 모든 행에 남음. 통과 행은 null이라 보내는 데이터와 판정 비용이 작음.&lt;br&gt;- 오프라인 벤치: 분류 551.8ms 대 모든 행 UDF 1,274.7ms.&lt;br&gt;- 트리거는 기존보다 약 200~700ms 줄 것으로 추정. 원인 미상 부분이 남으면 기존과 비슷할 수 있음.&lt;br&gt;- 주의: 통과 행의 null 입력과 진짜 null 원문(NULL_VALUE 판정)을 구분해야 함." vertex="1">
+                    <mxGeometry height="140" width="760" x="780" y="546" as="geometry"/>
+                </mxCell>
+                <mxCell id="c43" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="Kafka" vertex="1">
+                    <mxGeometry height="34" width="170" x="40" y="716" as="geometry"/>
+                </mxCell>
+                <mxCell id="c44" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Spark 파티션" vertex="1">
+                    <mxGeometry height="34" width="170" x="225" y="716" as="geometry"/>
+                </mxCell>
+                <mxCell id="c45" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="JVM 처리 (빠름)" vertex="1">
+                    <mxGeometry height="34" width="170" x="410" y="716" as="geometry"/>
+                </mxCell>
+                <mxCell id="c46" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Python UDF (느림)" vertex="1">
+                    <mxGeometry height="34" width="170" x="595" y="716" as="geometry"/>
+                </mxCell>
+                <mxCell id="c47" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="ClickHouse INSERT" vertex="1">
+                    <mxGeometry height="34" width="170" x="780" y="716" as="geometry"/>
+                </mxCell>
+                <mxCell id="c48" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="DLQ" vertex="1">
+                    <mxGeometry height="34" width="170" x="965" y="716" as="geometry"/>
+                </mxCell>
+                <mxCell id="c49" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;" value="문제 지점" vertex="1">
+                    <mxGeometry height="34" width="170" x="1150" y="716" as="geometry"/>
+                </mxCell>
+                <mxCell id="c50" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;dashed=1;fontColor=#999999;" value="빈 파티션" vertex="1">
+                    <mxGeometry height="34" width="170" x="1335" y="716" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="p3" name="4. union 유지 + JDBC 6개">
+        <mxGraphModel dx="1103" dy="643" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1200" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="dataframe-19" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#fff4e7;strokeColor=#d8ac78;fontColor=#1e3a5f;fontSize=12;fontStyle=1;verticalAlign=top;spacingTop=6;connectable=0;" value="미통과 DataFrame (파티션 3개)" vertex="1">
+                    <mxGeometry height="233" width="224" x="558" y="435.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="dataframe-17" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#edf7ed;strokeColor=#91bb8a;fontColor=#1e3a5f;fontSize=12;fontStyle=1;verticalAlign=top;spacingTop=6;connectable=0;" value="통과 DataFrame (파티션 3개)" vertex="1">
+                    <mxGeometry height="248" width="224" x="558" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="dataframe-9" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#eaf2ff;strokeColor=#8aabd4;fontColor=#1e3a5f;fontSize=12;fontStyle=1;verticalAlign=top;spacingTop=6;connectable=0;" value="입력 DataFrame (파티션 3개)" vertex="1">
+                    <mxGeometry height="414" width="204" x="238" y="193" as="geometry"/>
+                </mxCell>
+                <mxCell id="dataframe-29" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#eaf2ff;strokeColor=#8aabd4;fontColor=#1e3a5f;fontSize=12;fontStyle=1;verticalAlign=top;spacingTop=6;connectable=0;" value="union 결과 DataFrame (파티션 6개)" vertex="1">
+                    <mxGeometry height="501" width="204" x="838" y="167.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="c1" parent="1" style="text;html=1;fontSize=20;fontStyle=1;align=left;verticalAlign=middle;" value="4. union 유지 + JDBC numPartitions=6: 합치지 않으니 쏠림은 풀리지만 나머지 문제는 남음" vertex="1">
+                    <mxGeometry height="40" width="1500" x="40" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="c2" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="Kafka 원본 토픽" vertex="1">
+                    <mxGeometry height="30" width="220" x="30" y="118" as="geometry"/>
+                </mxCell>
+                <mxCell id="c3" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="Spark 읽기 + 1단" vertex="1">
+                    <mxGeometry height="30" width="220" x="240" y="118" as="geometry"/>
+                </mxCell>
+                <mxCell id="c4" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="두 갈래로 나눔" vertex="1">
+                    <mxGeometry height="30" width="220" x="560" y="118" as="geometry"/>
+                </mxCell>
+                <mxCell id="c5" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="union (6개)" vertex="1">
+                    <mxGeometry height="30" width="220" x="840" y="118" as="geometry"/>
+                </mxCell>
+                <mxCell id="c6" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="JDBC 쓰기 6개 태스크" vertex="1">
+                    <mxGeometry height="30" width="220" x="1120" y="118" as="geometry"/>
+                </mxCell>
+                <mxCell id="c7" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="ClickHouse" vertex="1">
+                    <mxGeometry height="30" width="220" x="1380" y="118" as="geometry"/>
+                </mxCell>
+                <mxCell id="c8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="&lt;b&gt;Kafka P0&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="80" width="160" x="40" y="225" as="geometry"/>
+                </mxCell>
+                <mxCell id="c9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;b&gt;Spark 파티션 0&lt;/b&gt;&lt;br&gt;1단 판정 (JVM)" vertex="1">
+                    <mxGeometry height="80" width="180" x="250" y="225" as="geometry"/>
+                </mxCell>
+                <mxCell id="c10" edge="1" parent="1" source="c8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c9" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="&lt;b&gt;Kafka P1&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="80" width="160" x="40" y="370" as="geometry"/>
+                </mxCell>
+                <mxCell id="c12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;b&gt;Spark 파티션 1&lt;/b&gt;&lt;br&gt;1단 판정 (JVM)" vertex="1">
+                    <mxGeometry height="80" width="180" x="250" y="370" as="geometry"/>
+                </mxCell>
+                <mxCell id="c13" edge="1" parent="1" source="c11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c12" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="&lt;b&gt;Kafka P2&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="80" width="160" x="40" y="515" as="geometry"/>
+                </mxCell>
+                <mxCell id="c15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;b&gt;Spark 파티션 2&lt;/b&gt;&lt;br&gt;1단 판정 (JVM)" vertex="1">
+                    <mxGeometry height="80" width="180" x="250" y="515" as="geometry"/>
+                </mxCell>
+                <mxCell id="c16" edge="1" parent="1" source="c14" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c15" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="통과 0" vertex="1">
+                    <mxGeometry height="60" width="200" x="570" y="192" as="geometry"/>
+                </mxCell>
+                <mxCell id="c18" edge="1" parent="1" source="c9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="c17" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="470" y="265"/>
+                            <mxPoint x="470" y="222"/>
+                        </Array>
+                        <mxPoint x="500" y="265" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;" value="미통과 0 → UDF" vertex="1">
+                    <mxGeometry height="45" width="200" x="570" y="467.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="c20" edge="1" parent="1" source="c9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="c19" value="">
+                    <mxGeometry relative="1" x="0.1645" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="470" y="265"/>
+                            <mxPoint x="470" y="490"/>
+                        </Array>
+                        <mxPoint x="500" y="265" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="통과 1" vertex="1">
+                    <mxGeometry height="60" width="200" x="570" y="264" as="geometry"/>
+                </mxCell>
+                <mxCell id="c22" edge="1" parent="1" source="c12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="c21" value="">
+                    <mxGeometry relative="1" x="0.2288" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="500" y="410"/>
+                            <mxPoint x="500" y="294"/>
+                        </Array>
+                        <mxPoint x="500" y="410" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;" value="미통과 1 → UDF" vertex="1">
+                    <mxGeometry height="45" width="200" x="570" y="539.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="c24" edge="1" parent="1" source="c12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="c23" value="">
+                    <mxGeometry relative="1" x="0.2017" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="500" y="410"/>
+                            <mxPoint x="500" y="562"/>
+                        </Array>
+                        <mxPoint x="500" y="410" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="통과 2" vertex="1">
+                    <mxGeometry height="60" width="200" x="570" y="336" as="geometry"/>
+                </mxCell>
+                <mxCell id="c26" edge="1" parent="1" source="c15" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="c25" value="">
+                    <mxGeometry relative="1" x="0.2766" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="530" y="555"/>
+                            <mxPoint x="530" y="366"/>
+                        </Array>
+                        <mxPoint x="520" y="555" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;" value="미통과 2 → UDF" vertex="1">
+                    <mxGeometry height="45" width="200" x="570" y="611.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="c28" edge="1" parent="1" source="c15" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="c27" value="">
+                    <mxGeometry relative="1" x="0.3568" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="530" y="555"/>
+                            <mxPoint x="530" y="634"/>
+                        </Array>
+                        <mxPoint x="500" y="555" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c29" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="[0] 통과 0" vertex="1">
+                    <mxGeometry height="45" width="180" x="850" y="199.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="c30" edge="1" parent="1" source="c17" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c29" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c31" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="[1] 통과 1" vertex="1">
+                    <mxGeometry height="45" width="180" x="850" y="271.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="c32" edge="1" parent="1" source="c21" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c31" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c33" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="[2] 통과 2" vertex="1">
+                    <mxGeometry height="45" width="180" x="850" y="343.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="c34" edge="1" parent="1" source="c25" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c33" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="[3] 미통과 0" vertex="1">
+                    <mxGeometry height="45" width="180" x="850" y="467.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="c36" edge="1" parent="1" source="c19" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c35" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c37" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="[4] 미통과 1" vertex="1">
+                    <mxGeometry height="45" width="180" x="850" y="539.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="c38" edge="1" parent="1" source="c23" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c37" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c39" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="[5] 미통과 2" vertex="1">
+                    <mxGeometry height="45" width="180" x="850" y="611.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="c40" edge="1" parent="1" source="c27" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c39" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c41" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;1차례&lt;/b&gt; 태스크 0&lt;br&gt;통과 0 (균등)" vertex="1">
+                    <mxGeometry height="45" width="210" x="1130" y="199.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="c42" edge="1" parent="1" source="c29" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c41" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c43" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="INSERT 1회" vertex="1">
+                    <mxGeometry height="45" width="160" x="1410" y="199.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="c44" edge="1" parent="1" source="c41" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c43" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c45" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;1차례&lt;/b&gt; 태스크 1&lt;br&gt;통과 1 (균등)" vertex="1">
+                    <mxGeometry height="45" width="210" x="1130" y="271.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="c46" edge="1" parent="1" source="c31" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c45" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c47" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="INSERT 1회" vertex="1">
+                    <mxGeometry height="45" width="160" x="1410" y="271.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="c48" edge="1" parent="1" source="c45" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c47" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c49" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;1차례&lt;/b&gt; 태스크 2&lt;br&gt;통과 2 (균등)" vertex="1">
+                    <mxGeometry height="45" width="210" x="1130" y="343.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="c50" edge="1" parent="1" source="c33" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c49" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c51" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="INSERT 1회" vertex="1">
+                    <mxGeometry height="45" width="160" x="1410" y="343.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="c52" edge="1" parent="1" source="c49" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c51" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c53" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;dashed=1;fontColor=#999999;" value="&lt;b&gt;2차례&lt;/b&gt; 태스크 3&lt;br&gt;정상 주문 거의 없음" vertex="1">
+                    <mxGeometry height="45" width="210" x="1130" y="467.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="c54" edge="1" parent="1" source="c35" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c53" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c55" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;dashed=1;fontColor=#999999;" value="빈 파티션 → INSERT 없음&lt;br&gt;(운영: 작은 INSERT 가능)" vertex="1">
+                    <mxGeometry height="45" width="200" x="1410" y="467.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="c56" edge="1" parent="1" source="c53" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c55" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c57" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;dashed=1;fontColor=#999999;" value="&lt;b&gt;2차례&lt;/b&gt; 태스크 4&lt;br&gt;정상 주문 거의 없음" vertex="1">
+                    <mxGeometry height="45" width="210" x="1130" y="539.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="c58" edge="1" parent="1" source="c37" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c57" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c59" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;dashed=1;fontColor=#999999;" value="빈 파티션 → INSERT 없음&lt;br&gt;(운영: 작은 INSERT 가능)" vertex="1">
+                    <mxGeometry height="45" width="200" x="1410" y="539.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="c60" edge="1" parent="1" source="c57" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c59" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c61" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;dashed=1;fontColor=#999999;" value="&lt;b&gt;2차례&lt;/b&gt; 태스크 5&lt;br&gt;정상 주문 거의 없음" vertex="1">
+                    <mxGeometry height="45" width="210" x="1130" y="611.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="c62" edge="1" parent="1" source="c39" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c61" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c63" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;dashed=1;fontColor=#999999;" value="빈 파티션 → INSERT 없음&lt;br&gt;(운영: 작은 INSERT 가능)" vertex="1">
+                    <mxGeometry height="45" width="200" x="1410" y="611.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="c64" edge="1" parent="1" source="c61" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c63" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c65" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#bbbbbb;dashed=1;align=left;verticalAlign=top;spacing=6;fontStyle=1;fontColor=#666666;" value="&lt;b&gt;DLQ 쓰기, 집계&lt;/b&gt;: 여전히 6개 → &lt;font color=&#39;#b85450&#39;&gt;&lt;b&gt;2차례&lt;/b&gt;&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="50" width="700" x="40" y="776" as="geometry"/>
+                </mxCell>
+                <mxCell id="c66" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;align=left;verticalAlign=top;spacing=8;" value="&lt;b&gt;결과 (추정)&lt;/b&gt;&lt;br&gt;- 문제 1 (JDBC 쏠림 +547ms)은 대부분 해결.&lt;br&gt;- 문제 2 (UDF 직렬 대기 약 +500ms), 문제 3 (DLQ, 집계 2차례)은 그대로 → 기존보다 느릴 가능성 큼.&lt;br&gt;- 운영 위험: 미통과 정상 주문이 생기면 INSERT 최대 6회/배치 (초당 1.2회, 권장 약 1회 초과), 작은 part 증가,&lt;br&gt;&amp;nbsp;&amp;nbsp;동시 연결 상한 3 설계와 어긋남." vertex="1">
+                    <mxGeometry height="130" width="760" x="780" y="766" as="geometry"/>
+                </mxCell>
+                <mxCell id="c67" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="Kafka" vertex="1">
+                    <mxGeometry height="34" width="170" x="40" y="936" as="geometry"/>
+                </mxCell>
+                <mxCell id="c68" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Spark 파티션" vertex="1">
+                    <mxGeometry height="34" width="170" x="225" y="936" as="geometry"/>
+                </mxCell>
+                <mxCell id="c69" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="JVM 처리 (빠름)" vertex="1">
+                    <mxGeometry height="34" width="170" x="410" y="936" as="geometry"/>
+                </mxCell>
+                <mxCell id="c70" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Python UDF (느림)" vertex="1">
+                    <mxGeometry height="34" width="170" x="595" y="936" as="geometry"/>
+                </mxCell>
+                <mxCell id="c71" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="ClickHouse INSERT" vertex="1">
+                    <mxGeometry height="34" width="170" x="780" y="936" as="geometry"/>
+                </mxCell>
+                <mxCell id="c72" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="DLQ" vertex="1">
+                    <mxGeometry height="34" width="170" x="965" y="936" as="geometry"/>
+                </mxCell>
+                <mxCell id="c73" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;" value="문제 지점" vertex="1">
+                    <mxGeometry height="34" width="170" x="1150" y="936" as="geometry"/>
+                </mxCell>
+                <mxCell id="c74" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;dashed=1;fontColor=#999999;" value="빈 파티션" vertex="1">
+                    <mxGeometry height="34" width="170" x="1335" y="936" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="p4" name="5. union 유지 + repartition(3)">
+        <mxGraphModel dx="1007" dy="587" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1200" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="dataframe-19" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#fff4e7;strokeColor=#d8ac78;fontColor=#1e3a5f;fontSize=12;fontStyle=1;verticalAlign=top;spacingTop=6;connectable=0;" value="미통과 DataFrame (파티션 3개)" vertex="1">
+                    <mxGeometry height="233" width="224" x="560" y="435.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="dataframe-17" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#edf7ed;strokeColor=#91bb8a;fontColor=#1e3a5f;fontSize=12;fontStyle=1;verticalAlign=top;spacingTop=6;connectable=0;" value="통과 DataFrame (파티션 3개)" vertex="1">
+                    <mxGeometry height="248" width="224" x="560" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="dataframe-9" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#eaf2ff;strokeColor=#8aabd4;fontColor=#1e3a5f;fontSize=12;fontStyle=1;verticalAlign=top;spacingTop=6;connectable=0;" value="입력 DataFrame (파티션 3개)" vertex="1">
+                    <mxGeometry height="414" width="204" x="238" y="193" as="geometry"/>
+                </mxCell>
+                <mxCell id="c1" parent="1" style="text;html=1;fontSize=20;fontStyle=1;align=left;verticalAlign=middle;" value="5. (참고) union 후 repartition(3): 셔플로 행을 고르게 섞음 → 쏠림 해결, 대신 셔플 비용 추가" vertex="1">
+                    <mxGeometry height="40" width="1500" x="40" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="c2" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="Kafka 원본 토픽" vertex="1">
+                    <mxGeometry height="30" width="220" x="30" y="118" as="geometry"/>
+                </mxCell>
+                <mxCell id="c3" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="Spark 읽기 + 1단" vertex="1">
+                    <mxGeometry height="30" width="220" x="240" y="118" as="geometry"/>
+                </mxCell>
+                <mxCell id="c4" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="두 갈래로 나눔" vertex="1">
+                    <mxGeometry height="30" width="220" x="562" y="118" as="geometry"/>
+                </mxCell>
+                <mxCell id="c5" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="union → 셔플" vertex="1">
+                    <mxGeometry height="30" width="220" x="842" y="118" as="geometry"/>
+                </mxCell>
+                <mxCell id="c6" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="JDBC 쓰기 태스크" vertex="1">
+                    <mxGeometry height="30" width="220" x="1122" y="118" as="geometry"/>
+                </mxCell>
+                <mxCell id="c7" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="ClickHouse" vertex="1">
+                    <mxGeometry height="30" width="220" x="1382" y="118" as="geometry"/>
+                </mxCell>
+                <mxCell id="c8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="&lt;b&gt;Kafka P0&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="80" width="160" x="40" y="225" as="geometry"/>
+                </mxCell>
+                <mxCell id="c9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;b&gt;Spark 파티션 0&lt;/b&gt;&lt;br&gt;1단 판정 (JVM)" vertex="1">
+                    <mxGeometry height="80" width="180" x="250" y="225" as="geometry"/>
+                </mxCell>
+                <mxCell id="c10" edge="1" parent="1" source="c8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c9" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="&lt;b&gt;Kafka P1&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="80" width="160" x="40" y="370" as="geometry"/>
+                </mxCell>
+                <mxCell id="c12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;b&gt;Spark 파티션 1&lt;/b&gt;&lt;br&gt;1단 판정 (JVM)" vertex="1">
+                    <mxGeometry height="80" width="180" x="250" y="370" as="geometry"/>
+                </mxCell>
+                <mxCell id="c13" edge="1" parent="1" source="c11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c12" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="&lt;b&gt;Kafka P2&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="80" width="160" x="40" y="515" as="geometry"/>
+                </mxCell>
+                <mxCell id="c15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;b&gt;Spark 파티션 2&lt;/b&gt;&lt;br&gt;1단 판정 (JVM)" vertex="1">
+                    <mxGeometry height="80" width="180" x="250" y="515" as="geometry"/>
+                </mxCell>
+                <mxCell id="c16" edge="1" parent="1" source="c14" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c15" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="통과 0" vertex="1">
+                    <mxGeometry height="60" width="200" x="572" y="192" as="geometry"/>
+                </mxCell>
+                <mxCell id="c18" edge="1" parent="1" source="c9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c17" value="">
+                    <mxGeometry relative="1" x="0.0054" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="470" y="265"/>
+                            <mxPoint x="470" y="222"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="미통과 0 → UDF" vertex="1">
+                    <mxGeometry height="45" width="200" x="572" y="467.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="c20" edge="1" parent="1" source="c9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c19" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="470" y="265"/>
+                            <mxPoint x="470" y="490"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="통과 1" vertex="1">
+                    <mxGeometry height="60" width="200" x="572" y="264" as="geometry"/>
+                </mxCell>
+                <mxCell id="c22" edge="1" parent="1" source="c12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c21" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="500" y="410"/>
+                            <mxPoint x="500" y="294"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="미통과 1 → UDF" vertex="1">
+                    <mxGeometry height="45" width="200" x="572" y="539.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="c24" edge="1" parent="1" source="c12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c23" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="500" y="410"/>
+                            <mxPoint x="500" y="562"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="통과 2" vertex="1">
+                    <mxGeometry height="60" width="200" x="572" y="336" as="geometry"/>
+                </mxCell>
+                <mxCell id="c26" edge="1" parent="1" source="c15" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c25" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="530" y="555"/>
+                            <mxPoint x="530" y="366"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="미통과 2 → UDF" vertex="1">
+                    <mxGeometry height="45" width="200" x="572" y="611.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="c28" edge="1" parent="1" source="c15" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c27" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="530" y="555"/>
+                            <mxPoint x="530" y="634"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c29" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;" value="&lt;b&gt;repartition(3)&lt;/b&gt;&lt;br&gt;union 6개 → 셔플&lt;br&gt;(모든 행을 네트워크/디스크로 재분배)" vertex="1">
+                    <mxGeometry height="150" width="190" x="852" y="326" as="geometry"/>
+                </mxCell>
+                <mxCell id="c30" edge="1" parent="1" source="c17" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c29" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c31" edge="1" parent="1" source="c21" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c29" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c32" edge="1" parent="1" source="c25" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c29" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c33" edge="1" parent="1" source="c19" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c29" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c34" edge="1" parent="1" source="c23" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c29" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c35" edge="1" parent="1" source="c27" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c29" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c36" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;쓰기 태스크 0&lt;/b&gt;&lt;br&gt;균등" vertex="1">
+                    <mxGeometry height="80" width="200" x="1132" y="206" as="geometry"/>
+                </mxCell>
+                <mxCell id="c37" edge="1" parent="1" source="c29" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c36" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c38" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="INSERT 1회" vertex="1">
+                    <mxGeometry height="60" width="160" x="1412" y="216" as="geometry"/>
+                </mxCell>
+                <mxCell id="c39" edge="1" parent="1" source="c36" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c38" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c40" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;쓰기 태스크 1&lt;/b&gt;&lt;br&gt;균등" vertex="1">
+                    <mxGeometry height="80" width="200" x="1132" y="326" as="geometry"/>
+                </mxCell>
+                <mxCell id="c41" edge="1" parent="1" source="c29" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c40" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c42" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="INSERT 1회" vertex="1">
+                    <mxGeometry height="60" width="160" x="1412" y="336" as="geometry"/>
+                </mxCell>
+                <mxCell id="c43" edge="1" parent="1" source="c40" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c42" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c44" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;쓰기 태스크 2&lt;/b&gt;&lt;br&gt;균등" vertex="1">
+                    <mxGeometry height="80" width="200" x="1132" y="446" as="geometry"/>
+                </mxCell>
+                <mxCell id="c45" edge="1" parent="1" source="c29" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c44" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c46" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="INSERT 1회" vertex="1">
+                    <mxGeometry height="60" width="160" x="1412" y="456" as="geometry"/>
+                </mxCell>
+                <mxCell id="c47" edge="1" parent="1" source="c44" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c46" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c48" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#bbbbbb;dashed=1;align=left;verticalAlign=top;spacing=6;fontStyle=1;fontColor=#666666;" value="&lt;b&gt;DLQ 쓰기, 집계&lt;/b&gt;: repartition 위치에 따라 3개 또는 6개" vertex="1">
+                    <mxGeometry height="50" width="700" x="40" y="776" as="geometry"/>
+                </mxCell>
+                <mxCell id="c49" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;align=left;verticalAlign=top;spacing=8;" value="&lt;b&gt;결과 (추정, 미측정)&lt;/b&gt;&lt;br&gt;- JDBC 쏠림은 해결, INSERT 3회 유지.&lt;br&gt;- 대신 배치마다 약 6만 행(약 60MB) 셔플 비용이 새로 생김.&lt;br&gt;- 문제 2 (UDF 직렬 대기)는 그대로.&lt;br&gt;→ 증상 완화책일 뿐, 원인(union)을 없애는 3번이 더 나음." vertex="1">
+                    <mxGeometry height="120" width="760" x="780" y="766" as="geometry"/>
+                </mxCell>
+                <mxCell id="c50" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="Kafka" vertex="1">
+                    <mxGeometry height="34" width="170" x="40" y="926" as="geometry"/>
+                </mxCell>
+                <mxCell id="c51" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Spark 파티션" vertex="1">
+                    <mxGeometry height="34" width="170" x="225" y="926" as="geometry"/>
+                </mxCell>
+                <mxCell id="c52" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="JVM 처리 (빠름)" vertex="1">
+                    <mxGeometry height="34" width="170" x="410" y="926" as="geometry"/>
+                </mxCell>
+                <mxCell id="c53" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Python UDF (느림)" vertex="1">
+                    <mxGeometry height="34" width="170" x="595" y="926" as="geometry"/>
+                </mxCell>
+                <mxCell id="c54" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="ClickHouse INSERT" vertex="1">
+                    <mxGeometry height="34" width="170" x="780" y="926" as="geometry"/>
+                </mxCell>
+                <mxCell id="c55" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="DLQ" vertex="1">
+                    <mxGeometry height="34" width="170" x="965" y="926" as="geometry"/>
+                </mxCell>
+                <mxCell id="c56" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;" value="문제 지점" vertex="1">
+                    <mxGeometry height="34" width="170" x="1150" y="926" as="geometry"/>
+                </mxCell>
+                <mxCell id="c57" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;dashed=1;fontColor=#999999;" value="빈 파티션" vertex="1">
+                    <mxGeometry height="34" width="170" x="1335" y="926" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="p5" name="6. 갈래별 따로 쓰기 (union 없음)">
+        <mxGraphModel dx="1007" dy="587" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="dlqlane" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f3eef7;strokeColor=#9673a6;dashed=1;" value="" vertex="1">
+                    <mxGeometry height="560" width="160" x="1600" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="dlqhdr" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#9673a6;" value="Kafka DLQ&lt;br&gt;(별도 시스템)" vertex="1">
+                    <mxGeometry height="40" width="160" x="1600" y="75" as="geometry"/>
+                </mxCell>
+                <mxCell id="c1" parent="1" style="text;html=1;fontSize=20;fontStyle=1;align=left;verticalAlign=middle;" value="6. 갈래별 따로 쓰기 (미구현): union 없이 갈래마다 따로 적재 → 통과 행은 Python에 전혀 안 감" vertex="1">
+                    <mxGeometry height="40" width="1500" x="40" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="c2" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="Kafka 원본 토픽" vertex="1">
+                    <mxGeometry height="30" width="220" x="30" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="c3" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="Spark 읽기 + 1단" vertex="1">
+                    <mxGeometry height="30" width="220" x="230" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="c4" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="filter로 통과 및 미통과 분리" vertex="1">
+                    <mxGeometry height="30" width="220" x="550" y="75" as="geometry"/>
+                </mxCell>
+                <mxCell id="c5" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="갈래별 처리" vertex="1">
+                    <mxGeometry height="30" width="220" x="830" y="75" as="geometry"/>
+                </mxCell>
+                <mxCell id="c6" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="갈래별 쓰기 job&lt;br&gt;JDBC A는 파티션 3개 유지" vertex="1">
+                    <mxGeometry height="30" width="220" x="1110" y="75" as="geometry"/>
+                </mxCell>
+                <mxCell id="c7" parent="1" style="text;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fontColor=#333333;" value="ClickHouse" vertex="1">
+                    <mxGeometry height="30" width="220" x="1370" y="75" as="geometry"/>
+                </mxCell>
+                <mxCell id="c8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="&lt;b&gt;Kafka P0&lt;/b&gt;&lt;br&gt;약 2만 건" vertex="1">
+                    <mxGeometry height="80" width="160" x="40" y="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="c9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;b&gt;Spark 파티션 0&lt;/b&gt;&lt;br&gt;from_json + 1단 판정&lt;br&gt;(JVM, 캐시)" vertex="1">
+                    <mxGeometry height="80" width="180" x="250" y="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="c10" edge="1" parent="1" source="c8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c9" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="&lt;b&gt;Kafka P1&lt;/b&gt;&lt;br&gt;약 2만 건" vertex="1">
+                    <mxGeometry height="80" width="160" x="40" y="250" as="geometry"/>
+                </mxCell>
+                <mxCell id="c12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;b&gt;Spark 파티션 1&lt;/b&gt;&lt;br&gt;from_json + 1단 판정&lt;br&gt;(JVM, 캐시)" vertex="1">
+                    <mxGeometry height="80" width="180" x="250" y="250" as="geometry"/>
+                </mxCell>
+                <mxCell id="c13" edge="1" parent="1" source="c11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c12" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="&lt;b&gt;Kafka P2&lt;/b&gt;&lt;br&gt;약 2만 건" vertex="1">
+                    <mxGeometry height="80" width="160" x="40" y="370" as="geometry"/>
+                </mxCell>
+                <mxCell id="c15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;b&gt;Spark 파티션 2&lt;/b&gt;&lt;br&gt;from_json + 1단 판정&lt;br&gt;(JVM, 캐시)" vertex="1">
+                    <mxGeometry height="80" width="180" x="250" y="370" as="geometry"/>
+                </mxCell>
+                <mxCell id="c16" edge="1" parent="1" source="c14" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c15" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="통과 0 (약 95%)&lt;br&gt;파싱 결과 그대로" vertex="1">
+                    <mxGeometry height="60" width="200" x="560" y="115" as="geometry"/>
+                </mxCell>
+                <mxCell id="c18" edge="1" parent="1" source="c9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c17">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="470" y="170"/>
+                            <mxPoint x="470" y="145"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;JDBC job A&lt;/b&gt; 태스크 0" vertex="1">
+                    <mxGeometry height="60" width="210" x="1120" y="115" as="geometry"/>
+                </mxCell>
+                <mxCell id="c20" edge="1" parent="1" source="c17" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c19" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="INSERT 1회" vertex="1">
+                    <mxGeometry height="60" width="160" x="1400" y="115" as="geometry"/>
+                </mxCell>
+                <mxCell id="c22" edge="1" parent="1" source="c19" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c21" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="통과 1 (약 95%)&lt;br&gt;파싱 결과 그대로" vertex="1">
+                    <mxGeometry height="60" width="200" x="560" y="195" as="geometry"/>
+                </mxCell>
+                <mxCell id="c24" edge="1" parent="1" source="c12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c23">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="500" y="290"/>
+                            <mxPoint x="500" y="225"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;JDBC job A&lt;/b&gt; 태스크 1" vertex="1">
+                    <mxGeometry height="60" width="210" x="1120" y="195" as="geometry"/>
+                </mxCell>
+                <mxCell id="c26" edge="1" parent="1" source="c23" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c25" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="INSERT 1회" vertex="1">
+                    <mxGeometry height="60" width="160" x="1400" y="195" as="geometry"/>
+                </mxCell>
+                <mxCell id="c28" edge="1" parent="1" source="c25" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c27" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c29" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="통과 2 (약 95%)&lt;br&gt;파싱 결과 그대로" vertex="1">
+                    <mxGeometry height="60" width="200" x="560" y="275" as="geometry"/>
+                </mxCell>
+                <mxCell id="c30" edge="1" parent="1" source="c15" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c29">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="530" y="410"/>
+                            <mxPoint x="530" y="305"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c31" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;JDBC job A&lt;/b&gt; 태스크 2" vertex="1">
+                    <mxGeometry height="60" width="210" x="1120" y="275" as="geometry"/>
+                </mxCell>
+                <mxCell id="c32" edge="1" parent="1" source="c29" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c31" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c33" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="INSERT 1회" vertex="1">
+                    <mxGeometry height="60" width="160" x="1400" y="275" as="geometry"/>
+                </mxCell>
+                <mxCell id="c34" edge="1" parent="1" source="c31" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c33" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="미통과 0 (약 5%)" vertex="1">
+                    <mxGeometry height="50" width="200" x="560" y="415" as="geometry"/>
+                </mxCell>
+                <mxCell id="c36" edge="1" parent="1" source="c9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c35">
+                    <mxGeometry relative="1" x="-0.65" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="470" y="170"/>
+                            <mxPoint x="470" y="440"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c37" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;b&gt;classify_udf&lt;/b&gt;&lt;br&gt;미통과 행만 (2차 캐시)" vertex="1">
+                    <mxGeometry height="50" width="200" x="840" y="415" as="geometry"/>
+                </mxCell>
+                <mxCell id="c38" edge="1" parent="1" source="c35" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c37" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c39" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="&lt;b&gt;DLQ job&lt;/b&gt; 태스크 0" vertex="1">
+                    <mxGeometry height="50" width="210" x="1120" y="415" as="geometry"/>
+                </mxCell>
+                <mxCell id="c40" edge="1" parent="1" source="c37" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c39" value="불량">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c41" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="&lt;b&gt;Kafka DLQ 토픽&lt;/b&gt;&lt;br&gt;파티션 1개&lt;br&gt;(ClickHouse 아님)" vertex="1">
+                    <mxGeometry height="190" width="130" x="1615" y="415" as="geometry"/>
+                </mxCell>
+                <mxCell id="c42" edge="1" parent="1" source="c39" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c41" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c43" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="미통과 1 (약 5%)" vertex="1">
+                    <mxGeometry height="50" width="200" x="560" y="485" as="geometry"/>
+                </mxCell>
+                <mxCell id="c44" edge="1" parent="1" source="c12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c43">
+                    <mxGeometry relative="1" x="-0.3714" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="500" y="290"/>
+                            <mxPoint x="500" y="510"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c45" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;b&gt;classify_udf&lt;/b&gt;&lt;br&gt;미통과 행만 (2차 캐시)" vertex="1">
+                    <mxGeometry height="50" width="200" x="840" y="485" as="geometry"/>
+                </mxCell>
+                <mxCell id="c46" edge="1" parent="1" source="c43" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c45" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c47" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="&lt;b&gt;DLQ job&lt;/b&gt; 태스크 1" vertex="1">
+                    <mxGeometry height="50" width="210" x="1120" y="485" as="geometry"/>
+                </mxCell>
+                <mxCell id="c48" edge="1" parent="1" source="c45" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c47" value="불량">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c50" edge="1" parent="1" source="c47" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c41" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c51" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="미통과 2 (약 5%)" vertex="1">
+                    <mxGeometry height="50" width="200" x="560" y="555" as="geometry"/>
+                </mxCell>
+                <mxCell id="c52" edge="1" parent="1" source="c15" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c51">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="530" y="410"/>
+                            <mxPoint x="530" y="580"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c53" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;b&gt;classify_udf&lt;/b&gt;&lt;br&gt;미통과 행만 (2차 캐시)" vertex="1">
+                    <mxGeometry height="50" width="200" x="840" y="555" as="geometry"/>
+                </mxCell>
+                <mxCell id="c54" edge="1" parent="1" source="c51" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c53" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c55" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="&lt;b&gt;DLQ job&lt;/b&gt; 태스크 2" vertex="1">
+                    <mxGeometry height="50" width="210" x="1120" y="555" as="geometry"/>
+                </mxCell>
+                <mxCell id="c56" edge="1" parent="1" source="c53" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c55" value="불량">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c58" edge="1" parent="1" source="c55" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c41" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c59" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;dashed=1;fontColor=#999999;" value="&lt;b&gt;JDBC job B&lt;/b&gt;&lt;br&gt;미통과 중 정상 주문만&lt;br&gt;(보통 0행 → INSERT 없음)" vertex="1">
+                    <mxGeometry height="70" width="210" x="1120" y="645" as="geometry"/>
+                </mxCell>
+                <mxCell id="c60" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="미통과 갈래의&lt;br&gt;정상 판정 행" vertex="1">
+                    <mxGeometry height="70" width="200" x="840" y="645" as="geometry"/>
+                </mxCell>
+                <mxCell id="c61" edge="1" parent="1" source="c60" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c59" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c62" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;dashed=1;fontColor=#999999;" value="INSERT 0회&lt;br&gt;(운영: 작은 INSERT 가능)" vertex="1">
+                    <mxGeometry height="60" width="160" x="1400" y="650" as="geometry"/>
+                </mxCell>
+                <mxCell id="c63" edge="1" parent="1" source="c59" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#555555;" target="c62" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c64" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#bbbbbb;dashed=1;align=left;verticalAlign=top;spacing=6;fontStyle=1;fontColor=#666666;" value="&lt;b&gt;job 순서 (각 job 파티션 3개 → 모두 1차례)&lt;/b&gt;&lt;br&gt;① 1단 판정 + 1차 캐시 → ② 미통과 UDF + 2차 캐시 → ③ 집계 (갈래별 계산 후 합산)&lt;br&gt;→ ④ JDBC job A (통과) → ⑤ JDBC job B (미통과 정상, 대개 빈 쓰기) → ⑥ DLQ" vertex="1">
+                    <mxGeometry height="70" width="1000" x="40" y="760" as="geometry"/>
+                </mxCell>
+                <mxCell id="c65" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;align=left;verticalAlign=top;spacing=8;" value="&lt;b&gt;효과와 비용 (추정, 미측정)&lt;/b&gt;&lt;br&gt;- 통과 행은 UDF 호출 자체가 없음 → Python 왕복 고정 비용도 약 95% 행에서 사라짐 (3번 union 제거안과의 차이).&lt;br&gt;- 모든 job이 파티션 3개 → JDBC 쏠림, 2차례 실행 없음.&lt;br&gt;- 남는 비용: 불량 행 2단 판정 (행당 약 470µs, 태스크당 약 500ms)은 어느 구조에서도 동일.&lt;br&gt;- 대가: action(job) 증가, foreachBatch 안의 쓰기 순서와 실패 처리, 계측 구간 정의가 복잡해짐.&lt;br&gt;- 운영 위험: 미통과 정상 주문이 생기면 배치당 INSERT가 3회보다 늘 수 있음." vertex="1">
+                    <mxGeometry height="130" width="1500" x="40" y="850" as="geometry"/>
+                </mxCell>
+                <mxCell id="c66" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="Kafka" vertex="1">
+                    <mxGeometry height="34" width="170" x="40" y="1000" as="geometry"/>
+                </mxCell>
+                <mxCell id="c67" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Spark 파티션" vertex="1">
+                    <mxGeometry height="34" width="170" x="225" y="1000" as="geometry"/>
+                </mxCell>
+                <mxCell id="c68" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="JVM 처리 (빠름)" vertex="1">
+                    <mxGeometry height="34" width="170" x="410" y="1000" as="geometry"/>
+                </mxCell>
+                <mxCell id="c69" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Python UDF (느림)" vertex="1">
+                    <mxGeometry height="34" width="170" x="595" y="1000" as="geometry"/>
+                </mxCell>
+                <mxCell id="c70" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="ClickHouse INSERT" vertex="1">
+                    <mxGeometry height="34" width="170" x="780" y="1000" as="geometry"/>
+                </mxCell>
+                <mxCell id="c71" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="DLQ" vertex="1">
+                    <mxGeometry height="34" width="170" x="965" y="1000" as="geometry"/>
+                </mxCell>
+                <mxCell id="c72" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;" value="문제 지점" vertex="1">
+                    <mxGeometry height="34" width="170" x="1150" y="1000" as="geometry"/>
+                </mxCell>
+                <mxCell id="c73" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;dashed=1;fontColor=#999999;" value="빈 파티션" vertex="1">
+                    <mxGeometry height="34" width="170" x="1335" y="1000" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

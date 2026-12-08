@@ -227,4 +227,5 @@ AGENTS.md
 CLAUDE.md
 
 *.drawio
+!docs/diagrams/log-etlm-2-partition-flow.drawio
 docs/portfolio
