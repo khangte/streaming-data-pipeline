@@ -1,0 +1,4065 @@
+{
+ "seed": 1207,
+ "spark": "4.2.1",
+ "sizes": [
+  37500,
+  60000
+ ],
+ "warmup": 3,
+ "rounds": 5,
+ "per_round": 3,
+ "parity": {
+  "37500": {
+   "counts": {
+    "dlq": 1862,
+    "excluded": 3773,
+    "order": 31865
+   },
+   "orders": 31865,
+   "dlq": 1862,
+   "vec": {
+    "orders": true,
+    "dlq": true,
+    "counts": true,
+    "latency": true
+   },
+   "d6": {
+    "orders": true,
+    "dlq": true,
+    "counts": true,
+    "latency": true
+   }
+  },
+  "60000": {
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "orders": 50926,
+   "dlq": 3054,
+   "vec": {
+    "orders": true,
+    "dlq": true,
+    "counts": true,
+    "latency": true
+   },
+   "d6": {
+    "orders": true,
+    "dlq": true,
+    "counts": true,
+    "latency": true
+   }
+  }
+ },
+ "edge_rows": {
+  "37500": {
+   "missing_field": "SCHEMA_REQUIRED",
+   "event_time_too_old": "SEMANTIC_TIMESTAMP_OUT_OF_RANGE",
+   "extra_field": "SCHEMA_ADDITIONALPROPERTIES",
+   "event_time_future": "SEMANTIC_TIMESTAMP_OUT_OF_RANGE",
+   "duplicate_key": "INVALID_JSON",
+   "invalid_utf8": "INVALID_UTF8",
+   "valid_order_pretty_json": "ORDER",
+   "wrong_type": "SCHEMA_TYPE",
+   "nan": "INVALID_JSON",
+   "decimal_literal_integer": "SCHEMA_TYPE",
+   "empty_value": "EMPTY_VALUE",
+   "null_value": "NULL_VALUE"
+  },
+  "60000": {
+   "missing_field": "SCHEMA_REQUIRED",
+   "nan": "INVALID_JSON",
+   "empty_value": "EMPTY_VALUE",
+   "valid_order_pretty_json": "ORDER",
+   "decimal_literal_integer": "SCHEMA_TYPE",
+   "invalid_utf8": "INVALID_UTF8",
+   "extra_field": "SCHEMA_ADDITIONALPROPERTIES",
+   "duplicate_key": "INVALID_JSON",
+   "event_time_too_old": "SEMANTIC_TIMESTAMP_OUT_OF_RANGE",
+   "null_value": "NULL_VALUE",
+   "wrong_type": "SCHEMA_TYPE",
+   "event_time_future": "SEMANTIC_TIMESTAMP_OUT_OF_RANGE"
+  }
+ },
+ "parity_ok": true,
+ "iterations": [
+  {
+   "size": 37500,
+   "variant": "d3",
+   "phase": "warmup",
+   "round": 0,
+   "group": "37500-warmup-d3-0-0",
+   "classification_ms": 4293.194384001254,
+   "orders_a_ms": 277.4403559960774,
+   "dlq_ms": 122.5085090045468,
+   "total_ms": 4694.328492994828,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 5380,
+   "executor_cpu_ms": 2763.44943,
+   "python_metrics": {
+    "time to run Python workers": 3600.0,
+    "data returned from Python workers": 1241907.2,
+    "time to execute Python code": 3000.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 31100.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "d3",
+   "phase": "warmup",
+   "round": 0,
+   "group": "37500-warmup-d3-0-1",
+   "classification_ms": 1686.1595480004326,
+   "orders_a_ms": 240.2787510000053,
+   "dlq_ms": 122.81058300141012,
+   "total_ms": 2050.715475001198,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3669,
+   "executor_cpu_ms": 2590.173415,
+   "python_metrics": {
+    "time to run Python workers": 2300.0,
+    "data returned from Python workers": 1241907.2,
+    "time to execute Python code": 2300.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 36600.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "d3",
+   "phase": "warmup",
+   "round": 0,
+   "group": "37500-warmup-d3-0-2",
+   "classification_ms": 2050.1365680029267,
+   "orders_a_ms": 310.06506500125397,
+   "dlq_ms": 197.5569810019806,
+   "total_ms": 2563.3238650043495,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 4217,
+   "executor_cpu_ms": 3052.590814,
+   "python_metrics": {
+    "time to run Python workers": 2400.0,
+    "data returned from Python workers": 1241907.2,
+    "time to execute Python code": 2300.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 10800.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "vec",
+   "phase": "warmup",
+   "round": 0,
+   "group": "37500-warmup-vec-0-3",
+   "classification_ms": 2215.96119300375,
+   "orders_a_ms": 253.0635200018878,
+   "dlq_ms": 103.13740900164703,
+   "total_ms": 2573.1837720013573,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 5325,
+   "executor_cpu_ms": 2480.510468,
+   "python_metrics": {
+    "time to run Python workers": 2200.0,
+    "data returned from Python workers": 1256038.4,
+    "time to execute Python code": 2100.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 11400.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "vec",
+   "phase": "warmup",
+   "round": 0,
+   "group": "37500-warmup-vec-0-4",
+   "classification_ms": 1503.9261109996005,
+   "orders_a_ms": 246.5863640027237,
+   "dlq_ms": 110.50095500104362,
+   "total_ms": 1862.3475709973718,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3372,
+   "executor_cpu_ms": 2396.785036,
+   "python_metrics": {
+    "time to run Python workers": 1800.0,
+    "data returned from Python workers": 1256038.4,
+    "time to execute Python code": 1800.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 12200.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "vec",
+   "phase": "warmup",
+   "round": 0,
+   "group": "37500-warmup-vec-0-5",
+   "classification_ms": 1552.649236000434,
+   "orders_a_ms": 229.88316800183384,
+   "dlq_ms": 116.75337700580712,
+   "total_ms": 1900.6556480017025,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3537,
+   "executor_cpu_ms": 2504.695317,
+   "python_metrics": {
+    "time to run Python workers": 2100.0,
+    "data returned from Python workers": 1256038.4,
+    "time to execute Python code": 2000.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 10900.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "d6",
+   "phase": "warmup",
+   "round": 0,
+   "group": "37500-warmup-d6-0-6",
+   "classification_ms": 2220.864041999448,
+   "orders_a_ms": 237.1027920016786,
+   "dlq_ms": 115.67844000092009,
+   "total_ms": 2575.9306520048995,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 8,
+   "executor_run_ms": 4509,
+   "executor_cpu_ms": 3136.288049,
+   "python_metrics": {
+    "time to run Python workers": 813.0,
+    "data returned from Python workers": 224256.0,
+    "time to execute Python code": 772.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 13700.0,
+    "data sent to Python workers": 1593446.4
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "d6",
+   "phase": "warmup",
+   "round": 0,
+   "group": "37500-warmup-d6-0-7",
+   "classification_ms": 2168.9368829975137,
+   "orders_a_ms": 278.6364510029671,
+   "dlq_ms": 99.65092000493314,
+   "total_ms": 2549.186707001354,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 8,
+   "executor_run_ms": 4552,
+   "executor_cpu_ms": 3189.93574,
+   "python_metrics": {
+    "time to run Python workers": 702.0,
+    "data returned from Python workers": 224256.0,
+    "time to execute Python code": 661.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 15600.0,
+    "data sent to Python workers": 1593446.4
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "d6",
+   "phase": "warmup",
+   "round": 0,
+   "group": "37500-warmup-d6-0-8",
+   "classification_ms": 2116.8128290009918,
+   "orders_a_ms": 265.4924009984825,
+   "dlq_ms": 94.03712699713651,
+   "total_ms": 2478.3585440018214,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 8,
+   "executor_run_ms": 4434,
+   "executor_cpu_ms": 3124.077197,
+   "python_metrics": {
+    "time to run Python workers": 698.0,
+    "data returned from Python workers": 224256.0,
+    "time to execute Python code": 659.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 14200.0,
+    "data sent to Python workers": 1593446.4
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "control",
+   "phase": "warmup",
+   "round": 0,
+   "group": "37500-warmup-control-0-9",
+   "classification_ms": 2701.5117179980734,
+   "orders_a_ms": 250.35964400012745,
+   "dlq_ms": 103.55983200133778,
+   "total_ms": 3056.6089659987483,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 6497,
+   "executor_cpu_ms": 3571.477965,
+   "python_metrics": {}
+  },
+  {
+   "size": 37500,
+   "variant": "control",
+   "phase": "warmup",
+   "round": 0,
+   "group": "37500-warmup-control-0-10",
+   "classification_ms": 1603.238607000094,
+   "orders_a_ms": 251.24663899623556,
+   "dlq_ms": 94.52268799941521,
+   "total_ms": 1950.2142639976228,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3576,
+   "executor_cpu_ms": 2860.79929,
+   "python_metrics": {}
+  },
+  {
+   "size": 37500,
+   "variant": "control",
+   "phase": "warmup",
+   "round": 0,
+   "group": "37500-warmup-control-0-11",
+   "classification_ms": 1659.8757730025682,
+   "orders_a_ms": 237.0821500007878,
+   "dlq_ms": 130.09690299804788,
+   "total_ms": 2028.2073420021334,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3856,
+   "executor_cpu_ms": 3116.207767,
+   "python_metrics": {}
+  },
+  {
+   "size": 37500,
+   "variant": "d3",
+   "phase": "measure",
+   "round": 0,
+   "group": "37500-measure-d3-0-12",
+   "classification_ms": 1786.9503600013559,
+   "orders_a_ms": 239.52556499716593,
+   "dlq_ms": 105.02824599825544,
+   "total_ms": 2132.6145810016897,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 4120,
+   "executor_cpu_ms": 2958.60743,
+   "python_metrics": {
+    "time to run Python workers": 2700.0,
+    "data returned from Python workers": 1241907.2,
+    "time to execute Python code": 2600.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 31300.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "d3",
+   "phase": "measure",
+   "round": 0,
+   "group": "37500-measure-d3-0-13",
+   "classification_ms": 1640.0053660036065,
+   "orders_a_ms": 230.55364600440953,
+   "dlq_ms": 101.50179199990816,
+   "total_ms": 1973.2124490037677,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3833,
+   "executor_cpu_ms": 2741.31179,
+   "python_metrics": {
+    "time to run Python workers": 2300.0,
+    "data returned from Python workers": 1241907.2,
+    "time to execute Python code": 2300.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 30100.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "d3",
+   "phase": "measure",
+   "round": 0,
+   "group": "37500-measure-d3-0-14",
+   "classification_ms": 1452.3995990020921,
+   "orders_a_ms": 222.5977249981952,
+   "dlq_ms": 93.9972860069247,
+   "total_ms": 1770.23765299964,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3169,
+   "executor_cpu_ms": 2342.034901,
+   "python_metrics": {
+    "time to run Python workers": 1800.0,
+    "data returned from Python workers": 1241907.2,
+    "time to execute Python code": 1700.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 9500.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "vec",
+   "phase": "measure",
+   "round": 0,
+   "group": "37500-measure-vec-0-15",
+   "classification_ms": 1428.42785299581,
+   "orders_a_ms": 253.007728002558,
+   "dlq_ms": 99.59058800450293,
+   "total_ms": 1782.386872000643,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3216,
+   "executor_cpu_ms": 2314.322832,
+   "python_metrics": {
+    "time to run Python workers": 1800.0,
+    "data returned from Python workers": 1256038.4,
+    "time to execute Python code": 1700.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 8900.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "vec",
+   "phase": "measure",
+   "round": 0,
+   "group": "37500-measure-vec-0-16",
+   "classification_ms": 1591.7639730032533,
+   "orders_a_ms": 222.09757800010266,
+   "dlq_ms": 99.04437100340147,
+   "total_ms": 1914.3611929976032,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3653,
+   "executor_cpu_ms": 2530.98162,
+   "python_metrics": {
+    "time to run Python workers": 1900.0,
+    "data returned from Python workers": 1256038.4,
+    "time to execute Python code": 1900.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 8800.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "vec",
+   "phase": "measure",
+   "round": 0,
+   "group": "37500-measure-vec-0-17",
+   "classification_ms": 1670.7311970021692,
+   "orders_a_ms": 292.33327400288545,
+   "dlq_ms": 134.72781699965708,
+   "total_ms": 2103.576733999944,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3875,
+   "executor_cpu_ms": 2733.446475,
+   "python_metrics": {
+    "time to run Python workers": 2000.0,
+    "data returned from Python workers": 1256038.4,
+    "time to execute Python code": 2000.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 9200.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "d6",
+   "phase": "measure",
+   "round": 0,
+   "group": "37500-measure-d6-0-18",
+   "classification_ms": 2432.3252589965705,
+   "orders_a_ms": 225.08060200198088,
+   "dlq_ms": 106.317465993925,
+   "total_ms": 2765.715857000032,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 8,
+   "executor_run_ms": 4823,
+   "executor_cpu_ms": 3331.620438,
+   "python_metrics": {
+    "time to run Python workers": 755.0,
+    "data returned from Python workers": 224256.0,
+    "time to execute Python code": 695.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 15100.0,
+    "data sent to Python workers": 1593446.4
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "d6",
+   "phase": "measure",
+   "round": 0,
+   "group": "37500-measure-d6-0-19",
+   "classification_ms": 2066.771167999832,
+   "orders_a_ms": 200.01103899994632,
+   "dlq_ms": 103.71884099731687,
+   "total_ms": 2372.6646400027676,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 8,
+   "executor_run_ms": 4251,
+   "executor_cpu_ms": 2946.402185,
+   "python_metrics": {
+    "time to run Python workers": 688.0,
+    "data returned from Python workers": 224256.0,
+    "time to execute Python code": 650.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 16600.0,
+    "data sent to Python workers": 1593446.4
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "d6",
+   "phase": "measure",
+   "round": 0,
+   "group": "37500-measure-d6-0-20",
+   "classification_ms": 2117.9537740026717,
+   "orders_a_ms": 235.51759199472144,
+   "dlq_ms": 95.71193900046637,
+   "total_ms": 2452.1402530008345,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 8,
+   "executor_run_ms": 4077,
+   "executor_cpu_ms": 3035.50725,
+   "python_metrics": {
+    "time to run Python workers": 656.0,
+    "data returned from Python workers": 224256.0,
+    "time to execute Python code": 620.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 13600.0,
+    "data sent to Python workers": 1593446.4
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "control",
+   "phase": "measure",
+   "round": 0,
+   "group": "37500-measure-control-0-21",
+   "classification_ms": 1532.500754998182,
+   "orders_a_ms": 276.3587489971542,
+   "dlq_ms": 133.0512729982729,
+   "total_ms": 1942.7739949969691,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3628,
+   "executor_cpu_ms": 2976.160631,
+   "python_metrics": {}
+  },
+  {
+   "size": 37500,
+   "variant": "control",
+   "phase": "measure",
+   "round": 0,
+   "group": "37500-measure-control-0-22",
+   "classification_ms": 1601.427171000978,
+   "orders_a_ms": 228.62774799432373,
+   "dlq_ms": 106.73680100444471,
+   "total_ms": 1938.008400000399,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3560,
+   "executor_cpu_ms": 3005.236183,
+   "python_metrics": {}
+  },
+  {
+   "size": 37500,
+   "variant": "control",
+   "phase": "measure",
+   "round": 0,
+   "group": "37500-measure-control-0-23",
+   "classification_ms": 1595.5060530031915,
+   "orders_a_ms": 225.05755000020145,
+   "dlq_ms": 95.13417299604043,
+   "total_ms": 1916.7942060012138,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3472,
+   "executor_cpu_ms": 2891.838875,
+   "python_metrics": {}
+  },
+  {
+   "size": 37500,
+   "variant": "vec",
+   "phase": "measure",
+   "round": 1,
+   "group": "37500-measure-vec-1-24",
+   "classification_ms": 1603.3010690007359,
+   "orders_a_ms": 220.26096400077222,
+   "dlq_ms": 91.00852400297299,
+   "total_ms": 1915.794544001983,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3225,
+   "executor_cpu_ms": 2343.53963,
+   "python_metrics": {
+    "time to run Python workers": 2000.0,
+    "data returned from Python workers": 1256038.4,
+    "time to execute Python code": 1900.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 27500.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "vec",
+   "phase": "measure",
+   "round": 1,
+   "group": "37500-measure-vec-1-25",
+   "classification_ms": 1653.7672230042517,
+   "orders_a_ms": 357.6008699965314,
+   "dlq_ms": 1743.5605339996982,
+   "total_ms": 3756.0308030006127,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 4015,
+   "executor_cpu_ms": 2719.39368,
+   "python_metrics": {
+    "time to run Python workers": 2000.0,
+    "data returned from Python workers": 1256038.4,
+    "time to execute Python code": 1900.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 25700.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "vec",
+   "phase": "measure",
+   "round": 1,
+   "group": "37500-measure-vec-1-26",
+   "classification_ms": 1737.4810880064615,
+   "orders_a_ms": 360.1576799992472,
+   "dlq_ms": 108.74781900201924,
+   "total_ms": 2207.5116139967577,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 4008,
+   "executor_cpu_ms": 2461.306979,
+   "python_metrics": {
+    "time to run Python workers": 1800.0,
+    "data returned from Python workers": 1256038.4,
+    "time to execute Python code": 1700.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 14700.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "d6",
+   "phase": "measure",
+   "round": 1,
+   "group": "37500-measure-d6-1-27",
+   "classification_ms": 2097.4207449980895,
+   "orders_a_ms": 221.40819600463146,
+   "dlq_ms": 87.71144099591766,
+   "total_ms": 2408.864305994939,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 8,
+   "executor_run_ms": 4343,
+   "executor_cpu_ms": 2938.979709,
+   "python_metrics": {
+    "time to run Python workers": 943.0,
+    "data returned from Python workers": 224256.0,
+    "time to execute Python code": 886.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 19700.0,
+    "data sent to Python workers": 1593446.4
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "d6",
+   "phase": "measure",
+   "round": 1,
+   "group": "37500-measure-d6-1-28",
+   "classification_ms": 2069.168599002296,
+   "orders_a_ms": 203.98056600242853,
+   "dlq_ms": 100.95717299554963,
+   "total_ms": 2375.841916000354,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 8,
+   "executor_run_ms": 4283,
+   "executor_cpu_ms": 3058.903648,
+   "python_metrics": {
+    "time to run Python workers": 690.0,
+    "data returned from Python workers": 224256.0,
+    "time to execute Python code": 657.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 15900.0,
+    "data sent to Python workers": 1593446.4
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "d6",
+   "phase": "measure",
+   "round": 1,
+   "group": "37500-measure-d6-1-29",
+   "classification_ms": 2253.651874998468,
+   "orders_a_ms": 211.08887100126594,
+   "dlq_ms": 108.58787799952552,
+   "total_ms": 2575.6629840034293,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 8,
+   "executor_run_ms": 4711,
+   "executor_cpu_ms": 3409.72847,
+   "python_metrics": {
+    "time to run Python workers": 689.0,
+    "data returned from Python workers": 224256.0,
+    "time to execute Python code": 654.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 14200.0,
+    "data sent to Python workers": 1593446.4
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "control",
+   "phase": "measure",
+   "round": 1,
+   "group": "37500-measure-control-1-30",
+   "classification_ms": 1612.506167999527,
+   "orders_a_ms": 270.6492280049133,
+   "dlq_ms": 96.66695399937453,
+   "total_ms": 1981.2096359964926,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3627,
+   "executor_cpu_ms": 2874.492677,
+   "python_metrics": {}
+  },
+  {
+   "size": 37500,
+   "variant": "control",
+   "phase": "measure",
+   "round": 1,
+   "group": "37500-measure-control-1-31",
+   "classification_ms": 1525.198586001352,
+   "orders_a_ms": 250.5712170022889,
+   "dlq_ms": 136.75209500070196,
+   "total_ms": 1913.5662539993064,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3571,
+   "executor_cpu_ms": 2911.589459,
+   "python_metrics": {}
+  },
+  {
+   "size": 37500,
+   "variant": "control",
+   "phase": "measure",
+   "round": 1,
+   "group": "37500-measure-control-1-32",
+   "classification_ms": 1672.0130660032737,
+   "orders_a_ms": 282.8184340032749,
+   "dlq_ms": 123.82761099433992,
+   "total_ms": 2079.9214330036193,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3894,
+   "executor_cpu_ms": 3195.332778,
+   "python_metrics": {}
+  },
+  {
+   "size": 37500,
+   "variant": "d3",
+   "phase": "measure",
+   "round": 1,
+   "group": "37500-measure-d3-1-33",
+   "classification_ms": 1722.7060510049341,
+   "orders_a_ms": 254.88722600130131,
+   "dlq_ms": 129.90736099891365,
+   "total_ms": 2108.5426309946342,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3731,
+   "executor_cpu_ms": 2667.436757,
+   "python_metrics": {
+    "time to run Python workers": 2400.0,
+    "data returned from Python workers": 1241907.2,
+    "time to execute Python code": 2400.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 28400.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "d3",
+   "phase": "measure",
+   "round": 1,
+   "group": "37500-measure-d3-1-34",
+   "classification_ms": 1658.8271779983188,
+   "orders_a_ms": 213.6788229981903,
+   "dlq_ms": 96.89929599699099,
+   "total_ms": 1970.494882996718,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3834,
+   "executor_cpu_ms": 2783.303878,
+   "python_metrics": {
+    "time to run Python workers": 2200.0,
+    "data returned from Python workers": 1241907.2,
+    "time to execute Python code": 2100.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 26700.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "d3",
+   "phase": "measure",
+   "round": 1,
+   "group": "37500-measure-d3-1-35",
+   "classification_ms": 1792.7034200038179,
+   "orders_a_ms": 221.10470000188798,
+   "dlq_ms": 94.69037899543764,
+   "total_ms": 2109.5498299982864,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 4105,
+   "executor_cpu_ms": 3114.227295,
+   "python_metrics": {
+    "time to run Python workers": 2900.0,
+    "data returned from Python workers": 1241907.2,
+    "time to execute Python code": 2800.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 9500.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "d6",
+   "phase": "measure",
+   "round": 2,
+   "group": "37500-measure-d6-2-36",
+   "classification_ms": 2087.254865000432,
+   "orders_a_ms": 198.98621999891475,
+   "dlq_ms": 109.03379099909216,
+   "total_ms": 2397.3522650048835,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 8,
+   "executor_run_ms": 4350,
+   "executor_cpu_ms": 3054.530752,
+   "python_metrics": {
+    "time to run Python workers": 808.0,
+    "data returned from Python workers": 224256.0,
+    "time to execute Python code": 770.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 13900.0,
+    "data sent to Python workers": 1593446.4
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "d6",
+   "phase": "measure",
+   "round": 2,
+   "group": "37500-measure-d6-2-37",
+   "classification_ms": 2069.393083002069,
+   "orders_a_ms": 217.74943299533334,
+   "dlq_ms": 97.22412200062536,
+   "total_ms": 2386.477295003715,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 8,
+   "executor_run_ms": 4239,
+   "executor_cpu_ms": 3118.772889,
+   "python_metrics": {
+    "time to run Python workers": 696.0,
+    "data returned from Python workers": 224256.0,
+    "time to execute Python code": 650.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 14700.0,
+    "data sent to Python workers": 1593446.4
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "d6",
+   "phase": "measure",
+   "round": 2,
+   "group": "37500-measure-d6-2-38",
+   "classification_ms": 2183.5065960040083,
+   "orders_a_ms": 282.99786500429036,
+   "dlq_ms": 88.61536600306863,
+   "total_ms": 2557.1092890022555,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 8,
+   "executor_run_ms": 4533,
+   "executor_cpu_ms": 3198.594335,
+   "python_metrics": {
+    "time to run Python workers": 710.0,
+    "data returned from Python workers": 224256.0,
+    "time to execute Python code": 672.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 13800.0,
+    "data sent to Python workers": 1593446.4
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "control",
+   "phase": "measure",
+   "round": 2,
+   "group": "37500-measure-control-2-39",
+   "classification_ms": 1554.0025039954344,
+   "orders_a_ms": 249.65830200380879,
+   "dlq_ms": 95.60242400038987,
+   "total_ms": 1900.2858129970264,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3584,
+   "executor_cpu_ms": 2985.177132,
+   "python_metrics": {}
+  },
+  {
+   "size": 37500,
+   "variant": "control",
+   "phase": "measure",
+   "round": 2,
+   "group": "37500-measure-control-2-40",
+   "classification_ms": 1790.1798620005138,
+   "orders_a_ms": 307.3701480025193,
+   "dlq_ms": 108.35117600072408,
+   "total_ms": 2206.9361269968795,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 4115,
+   "executor_cpu_ms": 3395.599383,
+   "python_metrics": {}
+  },
+  {
+   "size": 37500,
+   "variant": "control",
+   "phase": "measure",
+   "round": 2,
+   "group": "37500-measure-control-2-41",
+   "classification_ms": 1611.9323259990779,
+   "orders_a_ms": 247.26921399997082,
+   "dlq_ms": 87.57358900038525,
+   "total_ms": 1947.938728997542,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3483,
+   "executor_cpu_ms": 2826.526631,
+   "python_metrics": {}
+  },
+  {
+   "size": 37500,
+   "variant": "d3",
+   "phase": "measure",
+   "round": 2,
+   "group": "37500-measure-d3-2-42",
+   "classification_ms": 1843.601591004699,
+   "orders_a_ms": 273.082637002517,
+   "dlq_ms": 132.6848449971294,
+   "total_ms": 2250.4311459997552,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 4631,
+   "executor_cpu_ms": 3139.396065,
+   "python_metrics": {
+    "time to run Python workers": 3100.0,
+    "data returned from Python workers": 1241907.2,
+    "time to execute Python code": 3000.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 28200.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "d3",
+   "phase": "measure",
+   "round": 2,
+   "group": "37500-measure-d3-2-43",
+   "classification_ms": 1915.9800729976268,
+   "orders_a_ms": 215.93857699917862,
+   "dlq_ms": 98.45333200064488,
+   "total_ms": 2231.5351290017134,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 4595,
+   "executor_cpu_ms": 3276.913794,
+   "python_metrics": {
+    "time to run Python workers": 2800.0,
+    "data returned from Python workers": 1241907.2,
+    "time to execute Python code": 2700.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 27500.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "d3",
+   "phase": "measure",
+   "round": 2,
+   "group": "37500-measure-d3-2-44",
+   "classification_ms": 1626.8162990018027,
+   "orders_a_ms": 213.87702100037131,
+   "dlq_ms": 103.60731899709208,
+   "total_ms": 1945.574878998741,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3696,
+   "executor_cpu_ms": 2655.999742,
+   "python_metrics": {
+    "time to run Python workers": 2500.0,
+    "data returned from Python workers": 1241907.2,
+    "time to execute Python code": 2400.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 10300.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "vec",
+   "phase": "measure",
+   "round": 2,
+   "group": "37500-measure-vec-2-45",
+   "classification_ms": 1557.922708998376,
+   "orders_a_ms": 205.59494999906747,
+   "dlq_ms": 107.6104599997052,
+   "total_ms": 1872.397244995227,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3535,
+   "executor_cpu_ms": 2461.285923,
+   "python_metrics": {
+    "time to run Python workers": 2100.0,
+    "data returned from Python workers": 1256038.4,
+    "time to execute Python code": 2000.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 9800.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "vec",
+   "phase": "measure",
+   "round": 2,
+   "group": "37500-measure-vec-2-46",
+   "classification_ms": 1525.3162959998008,
+   "orders_a_ms": 197.85606900404673,
+   "dlq_ms": 95.19393999653403,
+   "total_ms": 1819.60503099981,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3182,
+   "executor_cpu_ms": 2339.750878,
+   "python_metrics": {
+    "time to run Python workers": 2100.0,
+    "data returned from Python workers": 1256038.4,
+    "time to execute Python code": 2000.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 9100.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "vec",
+   "phase": "measure",
+   "round": 2,
+   "group": "37500-measure-vec-2-47",
+   "classification_ms": 1607.0090369976242,
+   "orders_a_ms": 251.53082899487345,
+   "dlq_ms": 104.35530499671586,
+   "total_ms": 1963.8936209958047,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3671,
+   "executor_cpu_ms": 2645.076852,
+   "python_metrics": {
+    "time to run Python workers": 2200.0,
+    "data returned from Python workers": 1256038.4,
+    "time to execute Python code": 2200.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 8900.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "control",
+   "phase": "measure",
+   "round": 3,
+   "group": "37500-measure-control-3-48",
+   "classification_ms": 1650.5582799945842,
+   "orders_a_ms": 311.110901995562,
+   "dlq_ms": 117.24247499660123,
+   "total_ms": 2080.2010769984918,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3853,
+   "executor_cpu_ms": 3255.530437,
+   "python_metrics": {}
+  },
+  {
+   "size": 37500,
+   "variant": "control",
+   "phase": "measure",
+   "round": 3,
+   "group": "37500-measure-control-3-49",
+   "classification_ms": 1831.4123189993552,
+   "orders_a_ms": 204.12384000519523,
+   "dlq_ms": 88.09668399771908,
+   "total_ms": 2124.682929003029,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3922,
+   "executor_cpu_ms": 3189.87965,
+   "python_metrics": {}
+  },
+  {
+   "size": 37500,
+   "variant": "control",
+   "phase": "measure",
+   "round": 3,
+   "group": "37500-measure-control-3-50",
+   "classification_ms": 1610.2742919974844,
+   "orders_a_ms": 215.79263400053605,
+   "dlq_ms": 92.99116400507046,
+   "total_ms": 1919.910124001035,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3465,
+   "executor_cpu_ms": 2967.766055,
+   "python_metrics": {}
+  },
+  {
+   "size": 37500,
+   "variant": "d3",
+   "phase": "measure",
+   "round": 3,
+   "group": "37500-measure-d3-3-51",
+   "classification_ms": 1420.0270430010278,
+   "orders_a_ms": 213.97690299636452,
+   "dlq_ms": 95.34820800035959,
+   "total_ms": 1730.5822060006903,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3271,
+   "executor_cpu_ms": 2341.16943,
+   "python_metrics": {
+    "time to run Python workers": 2100.0,
+    "data returned from Python workers": 1241907.2,
+    "time to execute Python code": 2100.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 27400.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "d3",
+   "phase": "measure",
+   "round": 3,
+   "group": "37500-measure-d3-3-52",
+   "classification_ms": 1482.5480290019186,
+   "orders_a_ms": 213.56095100054517,
+   "dlq_ms": 99.48790400085272,
+   "total_ms": 1796.5785359992879,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3222,
+   "executor_cpu_ms": 2379.994974,
+   "python_metrics": {
+    "time to run Python workers": 2000.0,
+    "data returned from Python workers": 1241907.2,
+    "time to execute Python code": 2000.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 27200.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "d3",
+   "phase": "measure",
+   "round": 3,
+   "group": "37500-measure-d3-3-53",
+   "classification_ms": 1585.3763819977758,
+   "orders_a_ms": 248.89523899764754,
+   "dlq_ms": 110.74560399720212,
+   "total_ms": 1946.147362003103,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3592,
+   "executor_cpu_ms": 2662.48547,
+   "python_metrics": {
+    "time to run Python workers": 1800.0,
+    "data returned from Python workers": 1241907.2,
+    "time to execute Python code": 1700.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 8500.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "vec",
+   "phase": "measure",
+   "round": 3,
+   "group": "37500-measure-vec-3-54",
+   "classification_ms": 1433.7025780041586,
+   "orders_a_ms": 243.0991119981627,
+   "dlq_ms": 97.45424799621105,
+   "total_ms": 1775.3944029973354,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3216,
+   "executor_cpu_ms": 2359.137175,
+   "python_metrics": {
+    "time to run Python workers": 1800.0,
+    "data returned from Python workers": 1256038.4,
+    "time to execute Python code": 1700.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 9200.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "vec",
+   "phase": "measure",
+   "round": 3,
+   "group": "37500-measure-vec-3-55",
+   "classification_ms": 1540.1186980016064,
+   "orders_a_ms": 213.57251400331734,
+   "dlq_ms": 99.65487100271275,
+   "total_ms": 1854.8801310025738,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3642,
+   "executor_cpu_ms": 2618.840905,
+   "python_metrics": {
+    "time to run Python workers": 2100.0,
+    "data returned from Python workers": 1256038.4,
+    "time to execute Python code": 2000.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 9300.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "vec",
+   "phase": "measure",
+   "round": 3,
+   "group": "37500-measure-vec-3-56",
+   "classification_ms": 1464.1691950018867,
+   "orders_a_ms": 230.30469300283585,
+   "dlq_ms": 94.62984400306595,
+   "total_ms": 1790.304736001417,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3397,
+   "executor_cpu_ms": 2428.054477,
+   "python_metrics": {
+    "time to run Python workers": 1900.0,
+    "data returned from Python workers": 1256038.4,
+    "time to execute Python code": 1900.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 9100.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "d6",
+   "phase": "measure",
+   "round": 3,
+   "group": "37500-measure-d6-3-57",
+   "classification_ms": 2086.591047998809,
+   "orders_a_ms": 343.01698399940506,
+   "dlq_ms": 115.05888400279218,
+   "total_ms": 2546.671462005179,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 8,
+   "executor_run_ms": 4551,
+   "executor_cpu_ms": 3161.587222,
+   "python_metrics": {
+    "time to run Python workers": 801.0,
+    "data returned from Python workers": 224256.0,
+    "time to execute Python code": 737.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 12800.0,
+    "data sent to Python workers": 1593446.4
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "d6",
+   "phase": "measure",
+   "round": 3,
+   "group": "37500-measure-d6-3-58",
+   "classification_ms": 2430.6708160002017,
+   "orders_a_ms": 201.5984199970262,
+   "dlq_ms": 86.78253799735103,
+   "total_ms": 2720.766772996285,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 8,
+   "executor_run_ms": 5132,
+   "executor_cpu_ms": 3604.173749,
+   "python_metrics": {
+    "time to run Python workers": 853.0,
+    "data returned from Python workers": 224256.0,
+    "time to execute Python code": 814.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 16000.0,
+    "data sent to Python workers": 1593446.4
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "d6",
+   "phase": "measure",
+   "round": 3,
+   "group": "37500-measure-d6-3-59",
+   "classification_ms": 2142.669864995696,
+   "orders_a_ms": 206.06493200466502,
+   "dlq_ms": 105.20736300532008,
+   "total_ms": 2456.002860002627,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 8,
+   "executor_run_ms": 4582,
+   "executor_cpu_ms": 3094.890752,
+   "python_metrics": {
+    "time to run Python workers": 947.0,
+    "data returned from Python workers": 224256.0,
+    "time to execute Python code": 901.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 15100.0,
+    "data sent to Python workers": 1593446.4
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "d3",
+   "phase": "measure",
+   "round": 4,
+   "group": "37500-measure-d3-4-60",
+   "classification_ms": 1476.9793939994997,
+   "orders_a_ms": 240.48661800043192,
+   "dlq_ms": 104.18674399988959,
+   "total_ms": 1822.883715001808,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3375,
+   "executor_cpu_ms": 2434.175372,
+   "python_metrics": {
+    "time to run Python workers": 2200.0,
+    "data returned from Python workers": 1241907.2,
+    "time to execute Python code": 2100.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 9600.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "d3",
+   "phase": "measure",
+   "round": 4,
+   "group": "37500-measure-d3-4-61",
+   "classification_ms": 1451.2858919988503,
+   "orders_a_ms": 197.7548129943898,
+   "dlq_ms": 96.49179000552977,
+   "total_ms": 1746.60533000133,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3160,
+   "executor_cpu_ms": 2371.278188,
+   "python_metrics": {
+    "time to run Python workers": 1900.0,
+    "data returned from Python workers": 1241907.2,
+    "time to execute Python code": 1900.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 7800.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "d3",
+   "phase": "measure",
+   "round": 4,
+   "group": "37500-measure-d3-4-62",
+   "classification_ms": 1478.1079520034837,
+   "orders_a_ms": 221.90439300175058,
+   "dlq_ms": 93.45609400043031,
+   "total_ms": 1794.4814870061236,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3424,
+   "executor_cpu_ms": 2523.989119,
+   "python_metrics": {
+    "time to run Python workers": 1900.0,
+    "data returned from Python workers": 1241907.2,
+    "time to execute Python code": 1900.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 8400.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "vec",
+   "phase": "measure",
+   "round": 4,
+   "group": "37500-measure-vec-4-63",
+   "classification_ms": 1643.0878570026834,
+   "orders_a_ms": 214.14974499930395,
+   "dlq_ms": 93.63041900360258,
+   "total_ms": 1952.0282579978812,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3899,
+   "executor_cpu_ms": 2613.649719,
+   "python_metrics": {
+    "time to run Python workers": 2300.0,
+    "data returned from Python workers": 1256038.4,
+    "time to execute Python code": 2200.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 8600.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "vec",
+   "phase": "measure",
+   "round": 4,
+   "group": "37500-measure-vec-4-64",
+   "classification_ms": 1466.7662040010327,
+   "orders_a_ms": 212.08160300011514,
+   "dlq_ms": 90.99441099533578,
+   "total_ms": 1771.0688799998024,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3426,
+   "executor_cpu_ms": 2522.177315,
+   "python_metrics": {
+    "time to run Python workers": 1900.0,
+    "data returned from Python workers": 1256038.4,
+    "time to execute Python code": 1900.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 9200.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "vec",
+   "phase": "measure",
+   "round": 4,
+   "group": "37500-measure-vec-4-65",
+   "classification_ms": 1470.1043120003305,
+   "orders_a_ms": 218.8929210024071,
+   "dlq_ms": 93.4652569994796,
+   "total_ms": 1783.5618829994928,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3428,
+   "executor_cpu_ms": 2431.388226,
+   "python_metrics": {
+    "time to run Python workers": 1800.0,
+    "data returned from Python workers": 1256038.4,
+    "time to execute Python code": 1700.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 8900.0,
+    "data sent to Python workers": 1748992.0
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "d6",
+   "phase": "measure",
+   "round": 4,
+   "group": "37500-measure-d6-4-66",
+   "classification_ms": 2347.8927619944443,
+   "orders_a_ms": 310.04524000309175,
+   "dlq_ms": 90.58542099955957,
+   "total_ms": 2750.4567819996737,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 8,
+   "executor_run_ms": 5241,
+   "executor_cpu_ms": 3721.761413,
+   "python_metrics": {
+    "time to run Python workers": 827.0,
+    "data returned from Python workers": 224256.0,
+    "time to execute Python code": 788.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 13400.0,
+    "data sent to Python workers": 1593446.4
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "d6",
+   "phase": "measure",
+   "round": 4,
+   "group": "37500-measure-d6-4-67",
+   "classification_ms": 2098.8051520034787,
+   "orders_a_ms": 228.49137499724748,
+   "dlq_ms": 87.75995299947681,
+   "total_ms": 2416.889039996022,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 8,
+   "executor_run_ms": 4507,
+   "executor_cpu_ms": 2969.235187,
+   "python_metrics": {
+    "time to run Python workers": 797.0,
+    "data returned from Python workers": 224256.0,
+    "time to execute Python code": 756.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 15800.0,
+    "data sent to Python workers": 1593446.4
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "d6",
+   "phase": "measure",
+   "round": 4,
+   "group": "37500-measure-d6-4-68",
+   "classification_ms": 2254.1346389989485,
+   "orders_a_ms": 221.5316010042443,
+   "dlq_ms": 86.2412200003746,
+   "total_ms": 2563.665535002656,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 8,
+   "executor_run_ms": 4728,
+   "executor_cpu_ms": 2972.088404,
+   "python_metrics": {
+    "time to run Python workers": 1200.0,
+    "data returned from Python workers": 224256.0,
+    "time to execute Python code": 1100.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 14100.0,
+    "data sent to Python workers": 1593446.4
+   }
+  },
+  {
+   "size": 37500,
+   "variant": "control",
+   "phase": "measure",
+   "round": 4,
+   "group": "37500-measure-control-4-69",
+   "classification_ms": 1591.3127769963467,
+   "orders_a_ms": 252.7654529985739,
+   "dlq_ms": 84.5871450001141,
+   "total_ms": 1929.8560860042926,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3644,
+   "executor_cpu_ms": 3011.605898,
+   "python_metrics": {}
+  },
+  {
+   "size": 37500,
+   "variant": "control",
+   "phase": "measure",
+   "round": 4,
+   "group": "37500-measure-control-4-70",
+   "classification_ms": 1571.4967669991893,
+   "orders_a_ms": 182.7130550009315,
+   "dlq_ms": 106.19825300091179,
+   "total_ms": 1861.7483470006846,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 5,
+   "executor_run_ms": 3503,
+   "executor_cpu_ms": 2896.298427,
+   "python_metrics": {}
+  },
+  {
+   "size": 37500,
+   "variant": "control",
+   "phase": "measure",
+   "round": 4,
+   "group": "37500-measure-control-4-71",
+   "classification_ms": 1525.9688580044894,
+   "orders_a_ms": 240.05784499604488,
+   "dlq_ms": 94.64205399854109,
+   "total_ms": 1861.7877419965225,
+   "counts": {
+    "dlq": 1862,
+    "order": 31865,
+    "excluded": 3773
+   },
+   "jobs": 8,
+   "executor_run_ms": 9782,
+   "executor_cpu_ms": 3580.522243,
+   "python_metrics": {}
+  },
+  {
+   "size": 60000,
+   "variant": "d3",
+   "phase": "warmup",
+   "round": 0,
+   "group": "60000-warmup-d3-0-0",
+   "classification_ms": 3645.5068799987203,
+   "orders_a_ms": 557.401279998885,
+   "dlq_ms": 221.35506099584745,
+   "total_ms": 4425.668716001383,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 8624,
+   "executor_cpu_ms": 5527.249549,
+   "python_metrics": {
+    "time to run Python workers": 5500.0,
+    "data returned from Python workers": 1993011.2,
+    "time to execute Python code": 5300.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 46000.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "d3",
+   "phase": "warmup",
+   "round": 0,
+   "group": "60000-warmup-d3-0-1",
+   "classification_ms": 2603.4907900029793,
+   "orders_a_ms": 391.323862997524,
+   "dlq_ms": 307.7912599983392,
+   "total_ms": 3304.797951001092,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 6614,
+   "executor_cpu_ms": 4919.125201,
+   "python_metrics": {
+    "time to run Python workers": 3800.0,
+    "data returned from Python workers": 1993011.2,
+    "time to execute Python code": 3300.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 50400.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "d3",
+   "phase": "warmup",
+   "round": 0,
+   "group": "60000-warmup-d3-0-2",
+   "classification_ms": 2546.1042300012195,
+   "orders_a_ms": 313.18265900335973,
+   "dlq_ms": 127.28019800124457,
+   "total_ms": 2987.533405997965,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 6350,
+   "executor_cpu_ms": 4472.469032,
+   "python_metrics": {
+    "time to run Python workers": 4400.0,
+    "data returned from Python workers": 1993011.2,
+    "time to execute Python code": 4300.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 12100.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "vec",
+   "phase": "warmup",
+   "round": 0,
+   "group": "60000-warmup-vec-0-3",
+   "classification_ms": 3428.374424998765,
+   "orders_a_ms": 264.41810200049076,
+   "dlq_ms": 120.16543899517274,
+   "total_ms": 3814.2018690050463,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 9400,
+   "executor_cpu_ms": 4373.915243,
+   "python_metrics": {
+    "time to run Python workers": 3100.0,
+    "data returned from Python workers": 2015641.6,
+    "time to execute Python code": 3100.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 9500.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "vec",
+   "phase": "warmup",
+   "round": 0,
+   "group": "60000-warmup-vec-0-4",
+   "classification_ms": 3045.524581000791,
+   "orders_a_ms": 324.3482899997616,
+   "dlq_ms": 100.8242780008004,
+   "total_ms": 3471.8104749990744,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 7885,
+   "executor_cpu_ms": 4396.31555,
+   "python_metrics": {
+    "time to run Python workers": 3600.0,
+    "data returned from Python workers": 2015641.6,
+    "time to execute Python code": 3600.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 15800.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "vec",
+   "phase": "warmup",
+   "round": 0,
+   "group": "60000-warmup-vec-0-5",
+   "classification_ms": 3407.1852779961773,
+   "orders_a_ms": 266.9059979962185,
+   "dlq_ms": 101.07635000167647,
+   "total_ms": 3776.2774719958543,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 9295,
+   "executor_cpu_ms": 4525.274379,
+   "python_metrics": {
+    "time to run Python workers": 7100.0,
+    "data returned from Python workers": 2015641.6,
+    "time to execute Python code": 6900.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 18800.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "d6",
+   "phase": "warmup",
+   "round": 0,
+   "group": "60000-warmup-d6-0-6",
+   "classification_ms": 3117.1174039991456,
+   "orders_a_ms": 407.06331399997,
+   "dlq_ms": 104.64309800590854,
+   "total_ms": 3630.5908460053615,
+   "counts": {
+    "dlq": 3054,
+    "order": 50926,
+    "excluded": 6020
+   },
+   "jobs": 8,
+   "executor_run_ms": 7835,
+   "executor_cpu_ms": 4938.232604,
+   "python_metrics": {
+    "time to run Python workers": 1300.0,
+    "data returned from Python workers": 366592.0,
+    "time to execute Python code": 1200.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 24500.0,
+    "data sent to Python workers": 2621440.0
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "d6",
+   "phase": "warmup",
+   "round": 0,
+   "group": "60000-warmup-d6-0-7",
+   "classification_ms": 3250.730186002329,
+   "orders_a_ms": 272.5322380065336,
+   "dlq_ms": 117.27628500375431,
+   "total_ms": 3642.4799079977674,
+   "counts": {
+    "dlq": 3054,
+    "order": 50926,
+    "excluded": 6020
+   },
+   "jobs": 8,
+   "executor_run_ms": 7745,
+   "executor_cpu_ms": 5029.000269,
+   "python_metrics": {
+    "time to run Python workers": 1300.0,
+    "data returned from Python workers": 366592.0,
+    "time to execute Python code": 1200.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 21800.0,
+    "data sent to Python workers": 2621440.0
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "d6",
+   "phase": "warmup",
+   "round": 0,
+   "group": "60000-warmup-d6-0-8",
+   "classification_ms": 2979.754699001205,
+   "orders_a_ms": 281.7025059994194,
+   "dlq_ms": 94.69354300381383,
+   "total_ms": 3358.1771879980806,
+   "counts": {
+    "dlq": 3054,
+    "order": 50926,
+    "excluded": 6020
+   },
+   "jobs": 8,
+   "executor_run_ms": 6996,
+   "executor_cpu_ms": 4845.595801,
+   "python_metrics": {
+    "time to run Python workers": 1100.0,
+    "data returned from Python workers": 366592.0,
+    "time to execute Python code": 1100.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 20200.0,
+    "data sent to Python workers": 2621440.0
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "control",
+   "phase": "warmup",
+   "round": 0,
+   "group": "60000-warmup-control-0-9",
+   "classification_ms": 2520.0989000004483,
+   "orders_a_ms": 370.887359000335,
+   "dlq_ms": 94.11059300327906,
+   "total_ms": 2986.231568000221,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 6834,
+   "executor_cpu_ms": 5446.43966,
+   "python_metrics": {}
+  },
+  {
+   "size": 60000,
+   "variant": "control",
+   "phase": "warmup",
+   "round": 0,
+   "group": "60000-warmup-control-0-10",
+   "classification_ms": 2188.1272480022744,
+   "orders_a_ms": 253.04904600488953,
+   "dlq_ms": 108.90953499620082,
+   "total_ms": 2551.3521090033464,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5442,
+   "executor_cpu_ms": 4564.825271,
+   "python_metrics": {}
+  },
+  {
+   "size": 60000,
+   "variant": "control",
+   "phase": "warmup",
+   "round": 0,
+   "group": "60000-warmup-control-0-11",
+   "classification_ms": 2411.1761859967373,
+   "orders_a_ms": 269.224450996262,
+   "dlq_ms": 113.7358990017674,
+   "total_ms": 2795.279206999112,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 6092,
+   "executor_cpu_ms": 4689.645161,
+   "python_metrics": {}
+  },
+  {
+   "size": 60000,
+   "variant": "d3",
+   "phase": "measure",
+   "round": 0,
+   "group": "60000-measure-d3-0-12",
+   "classification_ms": 2564.1203340055654,
+   "orders_a_ms": 310.824895001133,
+   "dlq_ms": 131.0626579943346,
+   "total_ms": 3006.9756020020577,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 6850,
+   "executor_cpu_ms": 4610.239669,
+   "python_metrics": {
+    "time to run Python workers": 4600.0,
+    "data returned from Python workers": 1993011.2,
+    "time to execute Python code": 4500.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 38200.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "d3",
+   "phase": "measure",
+   "round": 0,
+   "group": "60000-measure-d3-0-13",
+   "classification_ms": 2387.490806999267,
+   "orders_a_ms": 344.86019000178203,
+   "dlq_ms": 113.82390200014925,
+   "total_ms": 2847.3343969963025,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 6389,
+   "executor_cpu_ms": 4486.552267,
+   "python_metrics": {
+    "time to run Python workers": 4400.0,
+    "data returned from Python workers": 1993011.2,
+    "time to execute Python code": 4300.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 36600.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "d3",
+   "phase": "measure",
+   "round": 0,
+   "group": "60000-measure-d3-0-14",
+   "classification_ms": 2258.8744210006553,
+   "orders_a_ms": 266.94666399998823,
+   "dlq_ms": 113.08893900422845,
+   "total_ms": 2640.056061994983,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5841,
+   "executor_cpu_ms": 4191.112589,
+   "python_metrics": {
+    "time to run Python workers": 3500.0,
+    "data returned from Python workers": 1993011.2,
+    "time to execute Python code": 3500.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 12900.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "vec",
+   "phase": "measure",
+   "round": 0,
+   "group": "60000-measure-vec-0-15",
+   "classification_ms": 2362.7342140025576,
+   "orders_a_ms": 299.74562599818455,
+   "dlq_ms": 135.59602700115647,
+   "total_ms": 2799.1996189957717,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 6096,
+   "executor_cpu_ms": 4481.737186,
+   "python_metrics": {
+    "time to run Python workers": 4000.0,
+    "data returned from Python workers": 2015641.6,
+    "time to execute Python code": 3900.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 12100.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "vec",
+   "phase": "measure",
+   "round": 0,
+   "group": "60000-measure-vec-0-16",
+   "classification_ms": 2147.422178997658,
+   "orders_a_ms": 253.1601579976268,
+   "dlq_ms": 102.18868600350106,
+   "total_ms": 2503.867295003147,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5332,
+   "executor_cpu_ms": 3815.826191,
+   "python_metrics": {
+    "time to run Python workers": 3600.0,
+    "data returned from Python workers": 2015641.6,
+    "time to execute Python code": 3600.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 12700.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "vec",
+   "phase": "measure",
+   "round": 0,
+   "group": "60000-measure-vec-0-17",
+   "classification_ms": 2271.6216660046484,
+   "orders_a_ms": 273.14427900273586,
+   "dlq_ms": 100.59194600034971,
+   "total_ms": 2646.3701560060144,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5869,
+   "executor_cpu_ms": 4248.138902,
+   "python_metrics": {
+    "time to run Python workers": 3300.0,
+    "data returned from Python workers": 2015641.6,
+    "time to execute Python code": 3200.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 11900.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "d6",
+   "phase": "measure",
+   "round": 0,
+   "group": "60000-measure-d6-0-18",
+   "classification_ms": 2884.784691996174,
+   "orders_a_ms": 311.1874180031009,
+   "dlq_ms": 106.61331600567792,
+   "total_ms": 3304.217835997406,
+   "counts": {
+    "dlq": 3054,
+    "order": 50926,
+    "excluded": 6020
+   },
+   "jobs": 8,
+   "executor_run_ms": 7076,
+   "executor_cpu_ms": 5048.235433,
+   "python_metrics": {
+    "time to run Python workers": 1200.0,
+    "data returned from Python workers": 366592.0,
+    "time to execute Python code": 1100.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 17800.0,
+    "data sent to Python workers": 2621440.0
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "d6",
+   "phase": "measure",
+   "round": 0,
+   "group": "60000-measure-d6-0-19",
+   "classification_ms": 2848.526382003911,
+   "orders_a_ms": 283.82828000030713,
+   "dlq_ms": 106.91093099740101,
+   "total_ms": 3241.192028996011,
+   "counts": {
+    "dlq": 3054,
+    "order": 50926,
+    "excluded": 6020
+   },
+   "jobs": 8,
+   "executor_run_ms": 6618,
+   "executor_cpu_ms": 4706.83266,
+   "python_metrics": {
+    "time to run Python workers": 1300.0,
+    "data returned from Python workers": 366592.0,
+    "time to execute Python code": 1200.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 20400.0,
+    "data sent to Python workers": 2621440.0
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "d6",
+   "phase": "measure",
+   "round": 0,
+   "group": "60000-measure-d6-0-20",
+   "classification_ms": 2856.0336349983118,
+   "orders_a_ms": 303.29671999788843,
+   "dlq_ms": 113.02555200381903,
+   "total_ms": 3274.663458993018,
+   "counts": {
+    "dlq": 3054,
+    "order": 50926,
+    "excluded": 6020
+   },
+   "jobs": 8,
+   "executor_run_ms": 6948,
+   "executor_cpu_ms": 4586.341791,
+   "python_metrics": {
+    "time to run Python workers": 1400.0,
+    "data returned from Python workers": 366592.0,
+    "time to execute Python code": 1400.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 18000.0,
+    "data sent to Python workers": 2621440.0
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "control",
+   "phase": "measure",
+   "round": 0,
+   "group": "60000-measure-control-0-21",
+   "classification_ms": 2558.855940005742,
+   "orders_a_ms": 277.8303840023,
+   "dlq_ms": 108.89310300262878,
+   "total_ms": 2946.830033994047,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 6624,
+   "executor_cpu_ms": 5590.019779,
+   "python_metrics": {}
+  },
+  {
+   "size": 60000,
+   "variant": "control",
+   "phase": "measure",
+   "round": 0,
+   "group": "60000-measure-control-0-22",
+   "classification_ms": 2072.0230980005,
+   "orders_a_ms": 250.6858659980935,
+   "dlq_ms": 101.91466800461058,
+   "total_ms": 2425.742494997394,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5299,
+   "executor_cpu_ms": 4318.563241,
+   "python_metrics": {}
+  },
+  {
+   "size": 60000,
+   "variant": "control",
+   "phase": "measure",
+   "round": 0,
+   "group": "60000-measure-control-0-23",
+   "classification_ms": 2062.123910000082,
+   "orders_a_ms": 266.5681900034542,
+   "dlq_ms": 122.65206799929729,
+   "total_ms": 2452.524555999844,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5042,
+   "executor_cpu_ms": 4237.44932,
+   "python_metrics": {}
+  },
+  {
+   "size": 60000,
+   "variant": "vec",
+   "phase": "measure",
+   "round": 1,
+   "group": "60000-measure-vec-1-24",
+   "classification_ms": 2171.3913470011903,
+   "orders_a_ms": 281.720940998639,
+   "dlq_ms": 113.43742800090695,
+   "total_ms": 2567.487756998162,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5533,
+   "executor_cpu_ms": 3899.973903,
+   "python_metrics": {
+    "time to run Python workers": 3500.0,
+    "data returned from Python workers": 2015641.6,
+    "time to execute Python code": 3500.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 35900.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "vec",
+   "phase": "measure",
+   "round": 1,
+   "group": "60000-measure-vec-1-25",
+   "classification_ms": 2168.6948130009114,
+   "orders_a_ms": 295.873605995439,
+   "dlq_ms": 108.25708500487963,
+   "total_ms": 2573.828084001434,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5726,
+   "executor_cpu_ms": 4171.909157,
+   "python_metrics": {
+    "time to run Python workers": 3300.0,
+    "data returned from Python workers": 2015641.6,
+    "time to execute Python code": 3300.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 33900.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "vec",
+   "phase": "measure",
+   "round": 1,
+   "group": "60000-measure-vec-1-26",
+   "classification_ms": 1948.9215279972996,
+   "orders_a_ms": 289.2387480023899,
+   "dlq_ms": 165.2714259980712,
+   "total_ms": 2404.929049000202,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5066,
+   "executor_cpu_ms": 3733.154588,
+   "python_metrics": {
+    "time to run Python workers": 3100.0,
+    "data returned from Python workers": 2015641.6,
+    "time to execute Python code": 3000.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 11800.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "d6",
+   "phase": "measure",
+   "round": 1,
+   "group": "60000-measure-d6-1-27",
+   "classification_ms": 2922.9087959975004,
+   "orders_a_ms": 334.8737050037016,
+   "dlq_ms": 116.05389600299532,
+   "total_ms": 3376.566418999573,
+   "counts": {
+    "dlq": 3054,
+    "order": 50926,
+    "excluded": 6020
+   },
+   "jobs": 8,
+   "executor_run_ms": 7105,
+   "executor_cpu_ms": 4798.469068,
+   "python_metrics": {
+    "time to run Python workers": 1500.0,
+    "data returned from Python workers": 366592.0,
+    "time to execute Python code": 1400.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 17300.0,
+    "data sent to Python workers": 2621440.0
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "d6",
+   "phase": "measure",
+   "round": 1,
+   "group": "60000-measure-d6-1-28",
+   "classification_ms": 3212.458088004496,
+   "orders_a_ms": 279.21905400580727,
+   "dlq_ms": 109.01182999805314,
+   "total_ms": 3602.9727479981375,
+   "counts": {
+    "dlq": 3054,
+    "order": 50926,
+    "excluded": 6020
+   },
+   "jobs": 8,
+   "executor_run_ms": 7537,
+   "executor_cpu_ms": 4722.729205,
+   "python_metrics": {
+    "time to run Python workers": 1600.0,
+    "data returned from Python workers": 366592.0,
+    "time to execute Python code": 1500.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 20800.0,
+    "data sent to Python workers": 2621440.0
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "d6",
+   "phase": "measure",
+   "round": 1,
+   "group": "60000-measure-d6-1-29",
+   "classification_ms": 2832.169226996484,
+   "orders_a_ms": 245.3370029979851,
+   "dlq_ms": 107.44232899742201,
+   "total_ms": 3187.1484690054785,
+   "counts": {
+    "dlq": 3054,
+    "order": 50926,
+    "excluded": 6020
+   },
+   "jobs": 8,
+   "executor_run_ms": 6230,
+   "executor_cpu_ms": 4335.341864,
+   "python_metrics": {
+    "time to run Python workers": 958.0,
+    "data returned from Python workers": 366592.0,
+    "time to execute Python code": 918.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 19800.0,
+    "data sent to Python workers": 2621440.0
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "control",
+   "phase": "measure",
+   "round": 1,
+   "group": "60000-measure-control-1-30",
+   "classification_ms": 2134.1566320043057,
+   "orders_a_ms": 322.05030399927637,
+   "dlq_ms": 97.00677799992263,
+   "total_ms": 2554.4990319976932,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5241,
+   "executor_cpu_ms": 4298.157058,
+   "python_metrics": {}
+  },
+  {
+   "size": 60000,
+   "variant": "control",
+   "phase": "measure",
+   "round": 1,
+   "group": "60000-measure-control-1-31",
+   "classification_ms": 2434.1412720023072,
+   "orders_a_ms": 295.54314500273904,
+   "dlq_ms": 150.55652600130998,
+   "total_ms": 2884.397062000062,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 6435,
+   "executor_cpu_ms": 4939.68611,
+   "python_metrics": {}
+  },
+  {
+   "size": 60000,
+   "variant": "control",
+   "phase": "measure",
+   "round": 1,
+   "group": "60000-measure-control-1-32",
+   "classification_ms": 2138.506231996871,
+   "orders_a_ms": 231.19829699862748,
+   "dlq_ms": 128.0881309940014,
+   "total_ms": 2498.9490500011016,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5347,
+   "executor_cpu_ms": 4339.476053,
+   "python_metrics": {}
+  },
+  {
+   "size": 60000,
+   "variant": "d3",
+   "phase": "measure",
+   "round": 1,
+   "group": "60000-measure-d3-1-33",
+   "classification_ms": 2339.160268995329,
+   "orders_a_ms": 373.0907089993707,
+   "dlq_ms": 155.84559399576392,
+   "total_ms": 2869.279223996273,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5975,
+   "executor_cpu_ms": 4397.491515,
+   "python_metrics": {
+    "time to run Python workers": 3700.0,
+    "data returned from Python workers": 1993011.2,
+    "time to execute Python code": 3600.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 36100.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "d3",
+   "phase": "measure",
+   "round": 1,
+   "group": "60000-measure-d3-1-34",
+   "classification_ms": 2246.9812909985194,
+   "orders_a_ms": 327.2569359978661,
+   "dlq_ms": 110.67744400497759,
+   "total_ms": 2685.7984499947634,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5445,
+   "executor_cpu_ms": 4015.013154,
+   "python_metrics": {
+    "time to run Python workers": 3400.0,
+    "data returned from Python workers": 1993011.2,
+    "time to execute Python code": 3300.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 35300.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "d3",
+   "phase": "measure",
+   "round": 1,
+   "group": "60000-measure-d3-1-35",
+   "classification_ms": 2163.437057999545,
+   "orders_a_ms": 263.64472899877,
+   "dlq_ms": 133.4544619967346,
+   "total_ms": 2561.8155260017375,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5212,
+   "executor_cpu_ms": 3791.991789,
+   "python_metrics": {
+    "time to run Python workers": 3400.0,
+    "data returned from Python workers": 1993011.2,
+    "time to execute Python code": 3400.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 13100.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "d6",
+   "phase": "measure",
+   "round": 2,
+   "group": "60000-measure-d6-2-36",
+   "classification_ms": 2705.7967809960246,
+   "orders_a_ms": 295.41427300137,
+   "dlq_ms": 98.42874699825188,
+   "total_ms": 3101.27388699766,
+   "counts": {
+    "dlq": 3054,
+    "order": 50926,
+    "excluded": 6020
+   },
+   "jobs": 8,
+   "executor_run_ms": 6420,
+   "executor_cpu_ms": 4520.487571,
+   "python_metrics": {
+    "time to run Python workers": 1100.0,
+    "data returned from Python workers": 366592.0,
+    "time to execute Python code": 1100.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 17500.0,
+    "data sent to Python workers": 2621440.0
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "d6",
+   "phase": "measure",
+   "round": 2,
+   "group": "60000-measure-d6-2-37",
+   "classification_ms": 2525.497262002318,
+   "orders_a_ms": 334.10767700115684,
+   "dlq_ms": 106.77323200070532,
+   "total_ms": 2968.510138998681,
+   "counts": {
+    "dlq": 3054,
+    "order": 50926,
+    "excluded": 6020
+   },
+   "jobs": 8,
+   "executor_run_ms": 5894,
+   "executor_cpu_ms": 4124.641526,
+   "python_metrics": {
+    "time to run Python workers": 1000.0,
+    "data returned from Python workers": 366592.0,
+    "time to execute Python code": 1000.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 18300.0,
+    "data sent to Python workers": 2621440.0
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "d6",
+   "phase": "measure",
+   "round": 2,
+   "group": "60000-measure-d6-2-38",
+   "classification_ms": 2939.8168080006144,
+   "orders_a_ms": 262.7398269978585,
+   "dlq_ms": 140.12174999515992,
+   "total_ms": 3344.1030790054356,
+   "counts": {
+    "dlq": 3054,
+    "order": 50926,
+    "excluded": 6020
+   },
+   "jobs": 8,
+   "executor_run_ms": 7006,
+   "executor_cpu_ms": 4831.251645,
+   "python_metrics": {
+    "time to run Python workers": 1200.0,
+    "data returned from Python workers": 366592.0,
+    "time to execute Python code": 1200.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 17700.0,
+    "data sent to Python workers": 2621440.0
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "control",
+   "phase": "measure",
+   "round": 2,
+   "group": "60000-measure-control-2-39",
+   "classification_ms": 2486.4018950029276,
+   "orders_a_ms": 386.13719100249,
+   "dlq_ms": 122.41046400595224,
+   "total_ms": 2996.12180099939,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 6604,
+   "executor_cpu_ms": 5332.560648,
+   "python_metrics": {}
+  },
+  {
+   "size": 60000,
+   "variant": "control",
+   "phase": "measure",
+   "round": 2,
+   "group": "60000-measure-control-2-40",
+   "classification_ms": 2229.452735002269,
+   "orders_a_ms": 255.4652740000165,
+   "dlq_ms": 120.5557069988572,
+   "total_ms": 2606.601750005211,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5420,
+   "executor_cpu_ms": 4462.141336,
+   "python_metrics": {}
+  },
+  {
+   "size": 60000,
+   "variant": "control",
+   "phase": "measure",
+   "round": 2,
+   "group": "60000-measure-control-2-41",
+   "classification_ms": 2128.1992860022,
+   "orders_a_ms": 331.8122080017929,
+   "dlq_ms": 110.1864320007735,
+   "total_ms": 2571.201023994945,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5373,
+   "executor_cpu_ms": 4587.363908,
+   "python_metrics": {}
+  },
+  {
+   "size": 60000,
+   "variant": "d3",
+   "phase": "measure",
+   "round": 2,
+   "group": "60000-measure-d3-2-42",
+   "classification_ms": 2038.0836330004968,
+   "orders_a_ms": 304.4462819962064,
+   "dlq_ms": 99.12508699926548,
+   "total_ms": 2442.6556510006776,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5068,
+   "executor_cpu_ms": 3795.074806,
+   "python_metrics": {
+    "time to run Python workers": 3200.0,
+    "data returned from Python workers": 1993011.2,
+    "time to execute Python code": 3100.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 37600.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "d3",
+   "phase": "measure",
+   "round": 2,
+   "group": "60000-measure-d3-2-43",
+   "classification_ms": 2062.0802589983214,
+   "orders_a_ms": 278.7003939956776,
+   "dlq_ms": 115.83448800229235,
+   "total_ms": 2457.7421319991117,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5183,
+   "executor_cpu_ms": 3941.846048,
+   "python_metrics": {
+    "time to run Python workers": 3400.0,
+    "data returned from Python workers": 1993011.2,
+    "time to execute Python code": 3300.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 34600.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "d3",
+   "phase": "measure",
+   "round": 2,
+   "group": "60000-measure-d3-2-44",
+   "classification_ms": 2148.076628000126,
+   "orders_a_ms": 243.13461699784966,
+   "dlq_ms": 107.8334289995837,
+   "total_ms": 2500.140771000588,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5397,
+   "executor_cpu_ms": 3903.058294,
+   "python_metrics": {
+    "time to run Python workers": 3400.0,
+    "data returned from Python workers": 1993011.2,
+    "time to execute Python code": 3300.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 11400.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "vec",
+   "phase": "measure",
+   "round": 2,
+   "group": "60000-measure-vec-2-45",
+   "classification_ms": 2217.4958899995545,
+   "orders_a_ms": 249.05728200246813,
+   "dlq_ms": 120.96813799871597,
+   "total_ms": 2588.459658996726,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5666,
+   "executor_cpu_ms": 3819.295243,
+   "python_metrics": {
+    "time to run Python workers": 3600.0,
+    "data returned from Python workers": 2015641.6,
+    "time to execute Python code": 3600.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 11400.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "vec",
+   "phase": "measure",
+   "round": 2,
+   "group": "60000-measure-vec-2-46",
+   "classification_ms": 2914.1699579995475,
+   "orders_a_ms": 269.62444300443167,
+   "dlq_ms": 153.19471999828238,
+   "total_ms": 3344.652498999494,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 7482,
+   "executor_cpu_ms": 5287.312062,
+   "python_metrics": {
+    "time to run Python workers": 5300.0,
+    "data returned from Python workers": 2015641.6,
+    "time to execute Python code": 5300.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 12100.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "vec",
+   "phase": "measure",
+   "round": 2,
+   "group": "60000-measure-vec-2-47",
+   "classification_ms": 2061.1890130021493,
+   "orders_a_ms": 261.70188099786174,
+   "dlq_ms": 132.87754699558718,
+   "total_ms": 2456.6817919985624,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5106,
+   "executor_cpu_ms": 3789.932331,
+   "python_metrics": {
+    "time to run Python workers": 3300.0,
+    "data returned from Python workers": 2015641.6,
+    "time to execute Python code": 3200.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 14200.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "control",
+   "phase": "measure",
+   "round": 3,
+   "group": "60000-measure-control-3-48",
+   "classification_ms": 2035.2991830004612,
+   "orders_a_ms": 345.99325300223427,
+   "dlq_ms": 95.12244800134795,
+   "total_ms": 2477.383915000246,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5145,
+   "executor_cpu_ms": 4311.736739,
+   "python_metrics": {}
+  },
+  {
+   "size": 60000,
+   "variant": "control",
+   "phase": "measure",
+   "round": 3,
+   "group": "60000-measure-control-3-49",
+   "classification_ms": 2162.272772002325,
+   "orders_a_ms": 298.0224960047053,
+   "dlq_ms": 106.7518980053137,
+   "total_ms": 2568.225522998546,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5384,
+   "executor_cpu_ms": 4492.730429,
+   "python_metrics": {}
+  },
+  {
+   "size": 60000,
+   "variant": "control",
+   "phase": "measure",
+   "round": 3,
+   "group": "60000-measure-control-3-50",
+   "classification_ms": 2013.506324001355,
+   "orders_a_ms": 318.4491019928828,
+   "dlq_ms": 92.63896800257498,
+   "total_ms": 2425.5290610017255,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5190,
+   "executor_cpu_ms": 4380.339567,
+   "python_metrics": {}
+  },
+  {
+   "size": 60000,
+   "variant": "d3",
+   "phase": "measure",
+   "round": 3,
+   "group": "60000-measure-d3-3-51",
+   "classification_ms": 2092.92752899637,
+   "orders_a_ms": 256.514264998259,
+   "dlq_ms": 105.0129220020608,
+   "total_ms": 2455.5062599974917,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5312,
+   "executor_cpu_ms": 4043.045897,
+   "python_metrics": {
+    "time to run Python workers": 3500.0,
+    "data returned from Python workers": 1993011.2,
+    "time to execute Python code": 3400.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 34100.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "d3",
+   "phase": "measure",
+   "round": 3,
+   "group": "60000-measure-d3-3-52",
+   "classification_ms": 2138.097850998747,
+   "orders_a_ms": 271.564775997831,
+   "dlq_ms": 125.43248500151094,
+   "total_ms": 2536.3162840003497,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5481,
+   "executor_cpu_ms": 3894.980093,
+   "python_metrics": {
+    "time to run Python workers": 3300.0,
+    "data returned from Python workers": 1993011.2,
+    "time to execute Python code": 3300.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 33700.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "d3",
+   "phase": "measure",
+   "round": 3,
+   "group": "60000-measure-d3-3-53",
+   "classification_ms": 2553.4688849947997,
+   "orders_a_ms": 260.0691480038222,
+   "dlq_ms": 128.93359900044743,
+   "total_ms": 2948.9854790008394,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 6434,
+   "executor_cpu_ms": 4467.542661,
+   "python_metrics": {
+    "time to run Python workers": 4100.0,
+    "data returned from Python workers": 1993011.2,
+    "time to execute Python code": 4000.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 11900.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "vec",
+   "phase": "measure",
+   "round": 3,
+   "group": "60000-measure-vec-3-54",
+   "classification_ms": 2152.876524000021,
+   "orders_a_ms": 314.53439800679917,
+   "dlq_ms": 112.51823600468924,
+   "total_ms": 2580.86169300077,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5600,
+   "executor_cpu_ms": 3972.129662,
+   "python_metrics": {
+    "time to run Python workers": 3600.0,
+    "data returned from Python workers": 2015641.6,
+    "time to execute Python code": 3500.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 13000.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "vec",
+   "phase": "measure",
+   "round": 3,
+   "group": "60000-measure-vec-3-55",
+   "classification_ms": 2074.6408049963065,
+   "orders_a_ms": 291.21799399581505,
+   "dlq_ms": 99.43309600203065,
+   "total_ms": 2466.2959730048897,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5358,
+   "executor_cpu_ms": 4060.162641,
+   "python_metrics": {
+    "time to run Python workers": 3500.0,
+    "data returned from Python workers": 2015641.6,
+    "time to execute Python code": 3400.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 12000.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "vec",
+   "phase": "measure",
+   "round": 3,
+   "group": "60000-measure-vec-3-56",
+   "classification_ms": 2162.8824670042377,
+   "orders_a_ms": 265.619838006387,
+   "dlq_ms": 106.16992399445735,
+   "total_ms": 2535.6957469994086,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5432,
+   "executor_cpu_ms": 3829.819979,
+   "python_metrics": {
+    "time to run Python workers": 3300.0,
+    "data returned from Python workers": 2015641.6,
+    "time to execute Python code": 3200.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 11600.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "d6",
+   "phase": "measure",
+   "round": 3,
+   "group": "60000-measure-d6-3-57",
+   "classification_ms": 3143.265064994921,
+   "orders_a_ms": 302.48964299971703,
+   "dlq_ms": 125.37181300285738,
+   "total_ms": 3573.0916160027846,
+   "counts": {
+    "dlq": 3054,
+    "order": 50926,
+    "excluded": 6020
+   },
+   "jobs": 8,
+   "executor_run_ms": 7796,
+   "executor_cpu_ms": 5127.088624,
+   "python_metrics": {
+    "time to run Python workers": 1300.0,
+    "data returned from Python workers": 366592.0,
+    "time to execute Python code": 1200.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 18100.0,
+    "data sent to Python workers": 2621440.0
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "d6",
+   "phase": "measure",
+   "round": 3,
+   "group": "60000-measure-d6-3-58",
+   "classification_ms": 2910.905871001887,
+   "orders_a_ms": 315.11363699974027,
+   "dlq_ms": 124.37334900459973,
+   "total_ms": 3352.333725997596,
+   "counts": {
+    "dlq": 3054,
+    "order": 50926,
+    "excluded": 6020
+   },
+   "jobs": 8,
+   "executor_run_ms": 6760,
+   "executor_cpu_ms": 4764.060601,
+   "python_metrics": {
+    "time to run Python workers": 1000.0,
+    "data returned from Python workers": 366592.0,
+    "time to execute Python code": 985.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 21200.0,
+    "data sent to Python workers": 2621440.0
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "d6",
+   "phase": "measure",
+   "round": 3,
+   "group": "60000-measure-d6-3-59",
+   "classification_ms": 3088.521290002973,
+   "orders_a_ms": 267.19225999841,
+   "dlq_ms": 134.0852889989037,
+   "total_ms": 3497.8726510016713,
+   "counts": {
+    "dlq": 3054,
+    "order": 50926,
+    "excluded": 6020
+   },
+   "jobs": 8,
+   "executor_run_ms": 7012,
+   "executor_cpu_ms": 4764.362495,
+   "python_metrics": {
+    "time to run Python workers": 1100.0,
+    "data returned from Python workers": 366592.0,
+    "time to execute Python code": 1100.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 19400.0,
+    "data sent to Python workers": 2621440.0
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "d3",
+   "phase": "measure",
+   "round": 4,
+   "group": "60000-measure-d3-4-60",
+   "classification_ms": 2159.881014995335,
+   "orders_a_ms": 310.54504300118424,
+   "dlq_ms": 119.15342600696022,
+   "total_ms": 2590.635963002569,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5595,
+   "executor_cpu_ms": 3928.661433,
+   "python_metrics": {
+    "time to run Python workers": 3700.0,
+    "data returned from Python workers": 1993011.2,
+    "time to execute Python code": 3700.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 13300.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "d3",
+   "phase": "measure",
+   "round": 4,
+   "group": "60000-measure-d3-4-61",
+   "classification_ms": 2235.875489001046,
+   "orders_a_ms": 293.89250600070227,
+   "dlq_ms": 102.00810500100488,
+   "total_ms": 2632.719086999714,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5711,
+   "executor_cpu_ms": 4042.70714,
+   "python_metrics": {
+    "time to run Python workers": 3900.0,
+    "data returned from Python workers": 1993011.2,
+    "time to execute Python code": 3800.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 10400.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "d3",
+   "phase": "measure",
+   "round": 4,
+   "group": "60000-measure-d3-4-62",
+   "classification_ms": 2319.51432400092,
+   "orders_a_ms": 263.49989700247534,
+   "dlq_ms": 101.78908800298814,
+   "total_ms": 2685.800529005064,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5861,
+   "executor_cpu_ms": 3991.537157,
+   "python_metrics": {
+    "time to run Python workers": 3800.0,
+    "data returned from Python workers": 1993011.2,
+    "time to execute Python code": 3800.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 12100.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "vec",
+   "phase": "measure",
+   "round": 4,
+   "group": "60000-measure-vec-4-63",
+   "classification_ms": 2308.2939890009584,
+   "orders_a_ms": 290.13960900192615,
+   "dlq_ms": 112.97159700188786,
+   "total_ms": 2712.3609589980333,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5871,
+   "executor_cpu_ms": 4009.794485,
+   "python_metrics": {
+    "time to run Python workers": 3700.0,
+    "data returned from Python workers": 2015641.6,
+    "time to execute Python code": 3700.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 12100.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "vec",
+   "phase": "measure",
+   "round": 4,
+   "group": "60000-measure-vec-4-64",
+   "classification_ms": 2220.362618994841,
+   "orders_a_ms": 262.22401499398984,
+   "dlq_ms": 128.79625300411135,
+   "total_ms": 2612.3866669950075,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5480,
+   "executor_cpu_ms": 3925.887777,
+   "python_metrics": {
+    "time to run Python workers": 3500.0,
+    "data returned from Python workers": 2015641.6,
+    "time to execute Python code": 3400.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 12500.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "vec",
+   "phase": "measure",
+   "round": 4,
+   "group": "60000-measure-vec-4-65",
+   "classification_ms": 2655.958164999902,
+   "orders_a_ms": 272.04656899994006,
+   "dlq_ms": 113.79112400027225,
+   "total_ms": 3042.9383410009905,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 6375,
+   "executor_cpu_ms": 4626.113738,
+   "python_metrics": {
+    "time to run Python workers": 4400.0,
+    "data returned from Python workers": 2015641.6,
+    "time to execute Python code": 4400.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 12700.0,
+    "data sent to Python workers": 2831155.2
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "d6",
+   "phase": "measure",
+   "round": 4,
+   "group": "60000-measure-d6-4-66",
+   "classification_ms": 2880.1776570035145,
+   "orders_a_ms": 280.0558460003231,
+   "dlq_ms": 154.83778299676487,
+   "total_ms": 3316.988932005188,
+   "counts": {
+    "dlq": 3054,
+    "order": 50926,
+    "excluded": 6020
+   },
+   "jobs": 8,
+   "executor_run_ms": 6782,
+   "executor_cpu_ms": 4632.868913,
+   "python_metrics": {
+    "time to run Python workers": 1200.0,
+    "data returned from Python workers": 366592.0,
+    "time to execute Python code": 1100.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 19200.0,
+    "data sent to Python workers": 2621440.0
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "d6",
+   "phase": "measure",
+   "round": 4,
+   "group": "60000-measure-d6-4-67",
+   "classification_ms": 2832.1396070023184,
+   "orders_a_ms": 256.9073229969945,
+   "dlq_ms": 121.08342799911043,
+   "total_ms": 3211.88365600392,
+   "counts": {
+    "dlq": 3054,
+    "order": 50926,
+    "excluded": 6020
+   },
+   "jobs": 8,
+   "executor_run_ms": 6735,
+   "executor_cpu_ms": 4840.569425,
+   "python_metrics": {
+    "time to run Python workers": 1200.0,
+    "data returned from Python workers": 366592.0,
+    "time to execute Python code": 1100.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 20000.0,
+    "data sent to Python workers": 2621440.0
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "d6",
+   "phase": "measure",
+   "round": 4,
+   "group": "60000-measure-d6-4-68",
+   "classification_ms": 2792.4962140023126,
+   "orders_a_ms": 272.69648799847346,
+   "dlq_ms": 162.8926230041543,
+   "total_ms": 3236.483791995852,
+   "counts": {
+    "dlq": 3054,
+    "order": 50926,
+    "excluded": 6020
+   },
+   "jobs": 8,
+   "executor_run_ms": 6426,
+   "executor_cpu_ms": 4470.148003,
+   "python_metrics": {
+    "time to run Python workers": 1100.0,
+    "data returned from Python workers": 366592.0,
+    "time to execute Python code": 1100.0,
+    "time to start Python workers": 0.0,
+    "time to initialize Python workers": 18100.0,
+    "data sent to Python workers": 2621440.0
+   }
+  },
+  {
+   "size": 60000,
+   "variant": "control",
+   "phase": "measure",
+   "round": 4,
+   "group": "60000-measure-control-4-69",
+   "classification_ms": 2169.3571509968024,
+   "orders_a_ms": 293.37983400182566,
+   "dlq_ms": 142.62229399901116,
+   "total_ms": 2611.984076000226,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5477,
+   "executor_cpu_ms": 4389.222166,
+   "python_metrics": {}
+  },
+  {
+   "size": 60000,
+   "variant": "control",
+   "phase": "measure",
+   "round": 4,
+   "group": "60000-measure-control-4-70",
+   "classification_ms": 2261.132275998534,
+   "orders_a_ms": 431.0192510019988,
+   "dlq_ms": 123.7204790013493,
+   "total_ms": 2816.8535939985304,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5738,
+   "executor_cpu_ms": 4627.602061,
+   "python_metrics": {}
+  },
+  {
+   "size": 60000,
+   "variant": "control",
+   "phase": "measure",
+   "round": 4,
+   "group": "60000-measure-control-4-71",
+   "classification_ms": 2421.451517002424,
+   "orders_a_ms": 271.3450119990739,
+   "dlq_ms": 110.92676300177118,
+   "total_ms": 2804.6644720016047,
+   "counts": {
+    "dlq": 3054,
+    "excluded": 6020,
+    "order": 50926
+   },
+   "jobs": 5,
+   "executor_run_ms": 5891,
+   "executor_cpu_ms": 4653.638698,
+   "python_metrics": {}
+  }
+ ],
+ "summary": {
+  "37500/d3": {
+   "n": 15,
+   "jobs": [
+    5
+   ],
+   "total_ms": {
+    "median": 1946.1,
+    "p95": 2250.4,
+    "n": 15
+   },
+   "classification_ms": {
+    "median": 1626.8,
+    "p95": 1916.0,
+    "n": 15
+   },
+   "orders_a_ms": {
+    "median": 221.9,
+    "p95": 273.1,
+    "n": 15
+   },
+   "dlq_ms": {
+    "median": 99.5,
+    "p95": 132.7,
+    "n": 15
+   },
+   "executor_run_ms": {
+    "median": 3696,
+    "p95": 4631,
+    "n": 15
+   },
+   "executor_cpu_ms": {
+    "median": 2662.5,
+    "p95": 3276.9,
+    "n": 15
+   },
+   "python_metrics_median": {
+    "data returned from Python workers": 1241907.2,
+    "data sent to Python workers": 1748992.0,
+    "time to execute Python code": 2100.0,
+    "time to initialize Python workers": 26700.0,
+    "time to run Python workers": 2200.0,
+    "time to start Python workers": 0.0
+   }
+  },
+  "37500/vec": {
+   "n": 15,
+   "jobs": [
+    5
+   ],
+   "total_ms": {
+    "median": 1872.4,
+    "p95": 3756.0,
+    "n": 15
+   },
+   "classification_ms": {
+    "median": 1557.9,
+    "p95": 1737.5,
+    "n": 15
+   },
+   "orders_a_ms": {
+    "median": 222.1,
+    "p95": 360.2,
+    "n": 15
+   },
+   "dlq_ms": {
+    "median": 99.0,
+    "p95": 1743.6,
+    "n": 15
+   },
+   "executor_run_ms": {
+    "median": 3535,
+    "p95": 4015,
+    "n": 15
+   },
+   "executor_cpu_ms": {
+    "median": 2461.3,
+    "p95": 2733.4,
+    "n": 15
+   },
+   "python_metrics_median": {
+    "data returned from Python workers": 1256038.4,
+    "data sent to Python workers": 1748992.0,
+    "time to execute Python code": 1900.0,
+    "time to initialize Python workers": 9200.0,
+    "time to run Python workers": 2000.0,
+    "time to start Python workers": 0.0
+   }
+  },
+  "37500/d6": {
+   "n": 15,
+   "jobs": [
+    8
+   ],
+   "total_ms": {
+    "median": 2456.0,
+    "p95": 2765.7,
+    "n": 15
+   },
+   "classification_ms": {
+    "median": 2118.0,
+    "p95": 2432.3,
+    "n": 15
+   },
+   "orders_a_ms": {
+    "median": 221.4,
+    "p95": 343.0,
+    "n": 15
+   },
+   "dlq_ms": {
+    "median": 97.2,
+    "p95": 115.1,
+    "n": 15
+   },
+   "executor_run_ms": {
+    "median": 4533,
+    "p95": 5241,
+    "n": 15
+   },
+   "executor_cpu_ms": {
+    "median": 3094.9,
+    "p95": 3721.8,
+    "n": 15
+   },
+   "python_metrics_median": {
+    "data returned from Python workers": 224256.0,
+    "data sent to Python workers": 1593446.4,
+    "time to execute Python code": 737.0,
+    "time to initialize Python workers": 14700.0,
+    "time to run Python workers": 797.0,
+    "time to start Python workers": 0.0
+   }
+  },
+  "37500/control": {
+   "n": 15,
+   "jobs": [
+    5,
+    8
+   ],
+   "total_ms": {
+    "median": 1938.0,
+    "p95": 2206.9,
+    "n": 15
+   },
+   "classification_ms": {
+    "median": 1601.4,
+    "p95": 1831.4,
+    "n": 15
+   },
+   "orders_a_ms": {
+    "median": 249.7,
+    "p95": 311.1,
+    "n": 15
+   },
+   "dlq_ms": {
+    "median": 96.7,
+    "p95": 136.8,
+    "n": 15
+   },
+   "executor_run_ms": {
+    "median": 3627,
+    "p95": 9782,
+    "n": 15
+   },
+   "executor_cpu_ms": {
+    "median": 2985.2,
+    "p95": 3580.5,
+    "n": 15
+   },
+   "python_metrics_median": {}
+  },
+  "60000/d3": {
+   "n": 15,
+   "jobs": [
+    5
+   ],
+   "total_ms": {
+    "median": 2632.7,
+    "p95": 3007.0,
+    "n": 15
+   },
+   "classification_ms": {
+    "median": 2235.9,
+    "p95": 2564.1,
+    "n": 15
+   },
+   "orders_a_ms": {
+    "median": 278.7,
+    "p95": 373.1,
+    "n": 15
+   },
+   "dlq_ms": {
+    "median": 113.8,
+    "p95": 155.8,
+    "n": 15
+   },
+   "executor_run_ms": {
+    "median": 5595,
+    "p95": 6850,
+    "n": 15
+   },
+   "executor_cpu_ms": {
+    "median": 4015.0,
+    "p95": 4610.2,
+    "n": 15
+   },
+   "python_metrics_median": {
+    "data returned from Python workers": 1993011.2,
+    "data sent to Python workers": 2831155.2,
+    "time to execute Python code": 3500.0,
+    "time to initialize Python workers": 33700.0,
+    "time to run Python workers": 3500.0,
+    "time to start Python workers": 0.0
+   }
+  },
+  "60000/vec": {
+   "n": 15,
+   "jobs": [
+    5
+   ],
+   "total_ms": {
+    "median": 2580.9,
+    "p95": 3344.7,
+    "n": 15
+   },
+   "classification_ms": {
+    "median": 2171.4,
+    "p95": 2914.2,
+    "n": 15
+   },
+   "orders_a_ms": {
+    "median": 273.1,
+    "p95": 314.5,
+    "n": 15
+   },
+   "dlq_ms": {
+    "median": 113.4,
+    "p95": 165.3,
+    "n": 15
+   },
+   "executor_run_ms": {
+    "median": 5600,
+    "p95": 7482,
+    "n": 15
+   },
+   "executor_cpu_ms": {
+    "median": 3972.1,
+    "p95": 5287.3,
+    "n": 15
+   },
+   "python_metrics_median": {
+    "data returned from Python workers": 2015641.6,
+    "data sent to Python workers": 2831155.2,
+    "time to execute Python code": 3500.0,
+    "time to initialize Python workers": 12100.0,
+    "time to run Python workers": 3500.0,
+    "time to start Python workers": 0.0
+   }
+  },
+  "60000/d6": {
+   "n": 15,
+   "jobs": [
+    8
+   ],
+   "total_ms": {
+    "median": 3304.2,
+    "p95": 3603.0,
+    "n": 15
+   },
+   "classification_ms": {
+    "median": 2880.2,
+    "p95": 3212.5,
+    "n": 15
+   },
+   "orders_a_ms": {
+    "median": 283.8,
+    "p95": 334.9,
+    "n": 15
+   },
+   "dlq_ms": {
+    "median": 116.1,
+    "p95": 162.9,
+    "n": 15
+   },
+   "executor_run_ms": {
+    "median": 6782,
+    "p95": 7796,
+    "n": 15
+   },
+   "executor_cpu_ms": {
+    "median": 4722.7,
+    "p95": 5127.1,
+    "n": 15
+   },
+   "python_metrics_median": {
+    "data returned from Python workers": 366592.0,
+    "data sent to Python workers": 2621440.0,
+    "time to execute Python code": 1100.0,
+    "time to initialize Python workers": 18300.0,
+    "time to run Python workers": 1200.0,
+    "time to start Python workers": 0.0
+   }
+  },
+  "60000/control": {
+   "n": 15,
+   "jobs": [
+    5
+   ],
+   "total_ms": {
+    "median": 2571.2,
+    "p95": 2996.1,
+    "n": 15
+   },
+   "classification_ms": {
+    "median": 2162.3,
+    "p95": 2558.9,
+    "n": 15
+   },
+   "orders_a_ms": {
+    "median": 295.5,
+    "p95": 431.0,
+    "n": 15
+   },
+   "dlq_ms": {
+    "median": 110.9,
+    "p95": 150.6,
+    "n": 15
+   },
+   "executor_run_ms": {
+    "median": 5384,
+    "p95": 6624,
+    "n": 15
+   },
+   "executor_cpu_ms": {
+    "median": 4462.1,
+    "p95": 5590.0,
+    "n": 15
+   },
+   "python_metrics_median": {}
+  }
+ }
+}

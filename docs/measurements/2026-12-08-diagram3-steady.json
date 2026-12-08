@@ -1,0 +1,1390 @@
+{
+  "profile_report": {
+    "profile": "/home/kang/projects/log-etlm-2-diagram3/apps/log_generator/profiles/steady.csv",
+    "t0_utc": "2026-12-08 06:17:03.463",
+    "generator_run_ids": [
+      "49ad5e2f4727485d8614630c7b83a544",
+      "f539efb0417a47f690dbd3b61d9796ba"
+    ],
+    "spark_run_id": "a809d96f-5072-4531-bae6-9df6e6f32abf",
+    "segments": [
+      {
+        "label": "base",
+        "target_eps": 5000,
+        "start_sec": 0,
+        "end_sec": 300,
+        "judged_from_sec": 120,
+        "producer_rows": 180,
+        "generated_eps": 4998,
+        "acked_eps": 4998,
+        "ack_p95_max_ms": 17.3,
+        "ack_p95_over_limit_rows": 0,
+        "ack_p95_ok_ratio": 1.0,
+        "queue_max": 104,
+        "batches": 35,
+        "input_rows": 874738,
+        "trigger_avg_ms": 2134,
+        "trigger_p99_ms": 2621,
+        "trigger_max_ms": 2621,
+        "trigger_over_5s": 0,
+        "throughput_eps": 11711,
+        "backlog_max": 0,
+        "backlog_last60_max": 0,
+        "backlog_slope_per_sec": 0.0,
+        "backlog_carried_batches": 0,
+        "e2e_sec": {
+          "rows": 764867,
+          "p50": 4.27,
+          "p95": 6.52,
+          "p99": 6.77,
+          "max": 7.37,
+          "over10": 0
+        },
+        "judgement": {
+          "generation": true,
+          "trigger_p99": true,
+          "e2e_p99": true,
+          "backlog": true
+        }
+      },
+      {
+        "label": "peak",
+        "target_eps": 7500,
+        "start_sec": 300,
+        "end_sec": 600,
+        "judged_from_sec": 300,
+        "producer_rows": 300,
+        "generated_eps": 7474,
+        "acked_eps": 7474,
+        "ack_p95_max_ms": 229.7,
+        "ack_p95_over_limit_rows": 2,
+        "ack_p95_ok_ratio": 0.9933,
+        "queue_max": 749,
+        "batches": 59,
+        "input_rows": 2204843,
+        "trigger_avg_ms": 2767,
+        "trigger_p99_ms": 4608,
+        "trigger_max_ms": 4608,
+        "trigger_over_5s": 0,
+        "throughput_eps": 13503,
+        "backlog_max": 0,
+        "backlog_last60_max": 0,
+        "backlog_slope_per_sec": 0.0,
+        "backlog_carried_batches": 0,
+        "e2e_sec": {
+          "rows": 1906335,
+          "p50": 4.73,
+          "p95": 6.98,
+          "p99": 7.35,
+          "max": 8.96,
+          "over10": 0
+        },
+        "judgement": {
+          "generation": true,
+          "trigger_p99": false,
+          "e2e_p99": true,
+          "backlog": true
+        },
+        "strict_batch_e2e_sec": {
+          "rows": 1874642,
+          "p99": 7.357,
+          "max": 8.96,
+          "over10": 0
+        },
+        "actual_next_batch_not_recovered": []
+      }
+    ],
+    "common": {
+      "generated": 3740350,
+      "acked": 3740350,
+      "silver_rows": 3179752,
+      "silver_uniq_event_id": 3179752,
+      "spark_attempts": [
+        {
+          "status": "succeeded",
+          "n": 121
+        }
+      ],
+      "spark_runs_in_query": 1,
+      "host_cpu_busy_cores": {
+        "avg": 3.1,
+        "p95": 5.77,
+        "max": 7.97
+      },
+      "host_stalls": []
+    },
+    "batches": [
+      {
+        "batch_id": 0,
+        "offset_sec": -5.4,
+        "trigger_ms": 3964,
+        "input_rows": 0,
+        "backlog": 0,
+        "k2c_p95": 0
+      },
+      {
+        "batch_id": 1,
+        "offset_sec": 1.5,
+        "trigger_ms": 10933,
+        "input_rows": 7559,
+        "backlog": 0,
+        "k2c_p95": 1453
+      },
+      {
+        "batch_id": 2,
+        "offset_sec": 12.5,
+        "trigger_ms": 8374,
+        "input_rows": 53465,
+        "backlog": 0,
+        "k2c_p95": 10479
+      },
+      {
+        "batch_id": 3,
+        "offset_sec": 20.8,
+        "trigger_ms": 4843,
+        "input_rows": 41812,
+        "backlog": 0,
+        "k2c_p95": 8051
+      },
+      {
+        "batch_id": 4,
+        "offset_sec": 25.7,
+        "trigger_ms": 2999,
+        "input_rows": 24148,
+        "backlog": 0,
+        "k2c_p95": 4670
+      },
+      {
+        "batch_id": 5,
+        "offset_sec": 28.7,
+        "trigger_ms": 2174,
+        "input_rows": 14988,
+        "backlog": 0,
+        "k2c_p95": 2920
+      },
+      {
+        "batch_id": 6,
+        "offset_sec": 31.5,
+        "trigger_ms": 2051,
+        "input_rows": 14197,
+        "backlog": 0,
+        "k2c_p95": 2747
+      },
+      {
+        "batch_id": 7,
+        "offset_sec": 36.5,
+        "trigger_ms": 2424,
+        "input_rows": 25000,
+        "backlog": 0,
+        "k2c_p95": 4801
+      },
+      {
+        "batch_id": 8,
+        "offset_sec": 41.5,
+        "trigger_ms": 2581,
+        "input_rows": 24995,
+        "backlog": 0,
+        "k2c_p95": 4794
+      },
+      {
+        "batch_id": 9,
+        "offset_sec": 46.5,
+        "trigger_ms": 2538,
+        "input_rows": 25019,
+        "backlog": 0,
+        "k2c_p95": 4800
+      },
+      {
+        "batch_id": 10,
+        "offset_sec": 51.5,
+        "trigger_ms": 2401,
+        "input_rows": 24986,
+        "backlog": 0,
+        "k2c_p95": 4791
+      },
+      {
+        "batch_id": 11,
+        "offset_sec": 56.5,
+        "trigger_ms": 2183,
+        "input_rows": 24982,
+        "backlog": 0,
+        "k2c_p95": 4819
+      },
+      {
+        "batch_id": 12,
+        "offset_sec": 61.5,
+        "trigger_ms": 2412,
+        "input_rows": 24972,
+        "backlog": 0,
+        "k2c_p95": 4795
+      },
+      {
+        "batch_id": 13,
+        "offset_sec": 66.5,
+        "trigger_ms": 2180,
+        "input_rows": 25009,
+        "backlog": 0,
+        "k2c_p95": 4792
+      },
+      {
+        "batch_id": 14,
+        "offset_sec": 71.5,
+        "trigger_ms": 2326,
+        "input_rows": 24979,
+        "backlog": 0,
+        "k2c_p95": 4792
+      },
+      {
+        "batch_id": 15,
+        "offset_sec": 76.5,
+        "trigger_ms": 3016,
+        "input_rows": 25016,
+        "backlog": 0,
+        "k2c_p95": 4790
+      },
+      {
+        "batch_id": 16,
+        "offset_sec": 81.5,
+        "trigger_ms": 2310,
+        "input_rows": 24966,
+        "backlog": 0,
+        "k2c_p95": 4789
+      },
+      {
+        "batch_id": 17,
+        "offset_sec": 86.5,
+        "trigger_ms": 2337,
+        "input_rows": 24992,
+        "backlog": 0,
+        "k2c_p95": 4789
+      },
+      {
+        "batch_id": 18,
+        "offset_sec": 91.5,
+        "trigger_ms": 2206,
+        "input_rows": 25002,
+        "backlog": 0,
+        "k2c_p95": 4791
+      },
+      {
+        "batch_id": 19,
+        "offset_sec": 96.5,
+        "trigger_ms": 2370,
+        "input_rows": 25006,
+        "backlog": 0,
+        "k2c_p95": 4808
+      },
+      {
+        "batch_id": 20,
+        "offset_sec": 101.5,
+        "trigger_ms": 2098,
+        "input_rows": 24910,
+        "backlog": 0,
+        "k2c_p95": 4780
+      },
+      {
+        "batch_id": 21,
+        "offset_sec": 106.5,
+        "trigger_ms": 2129,
+        "input_rows": 25009,
+        "backlog": 0,
+        "k2c_p95": 4787
+      },
+      {
+        "batch_id": 22,
+        "offset_sec": 111.5,
+        "trigger_ms": 2355,
+        "input_rows": 24992,
+        "backlog": 0,
+        "k2c_p95": 4788
+      },
+      {
+        "batch_id": 23,
+        "offset_sec": 116.5,
+        "trigger_ms": 2227,
+        "input_rows": 25000,
+        "backlog": 0,
+        "k2c_p95": 4791
+      },
+      {
+        "batch_id": 24,
+        "offset_sec": 121.5,
+        "trigger_ms": 2284,
+        "input_rows": 24963,
+        "backlog": 0,
+        "k2c_p95": 4782
+      },
+      {
+        "batch_id": 25,
+        "offset_sec": 126.5,
+        "trigger_ms": 2187,
+        "input_rows": 24962,
+        "backlog": 0,
+        "k2c_p95": 4788
+      },
+      {
+        "batch_id": 26,
+        "offset_sec": 131.5,
+        "trigger_ms": 2113,
+        "input_rows": 24951,
+        "backlog": 0,
+        "k2c_p95": 4801
+      },
+      {
+        "batch_id": 27,
+        "offset_sec": 136.5,
+        "trigger_ms": 2071,
+        "input_rows": 25012,
+        "backlog": 0,
+        "k2c_p95": 4789
+      },
+      {
+        "batch_id": 28,
+        "offset_sec": 141.5,
+        "trigger_ms": 2099,
+        "input_rows": 24990,
+        "backlog": 0,
+        "k2c_p95": 4790
+      },
+      {
+        "batch_id": 29,
+        "offset_sec": 146.5,
+        "trigger_ms": 2621,
+        "input_rows": 25014,
+        "backlog": 0,
+        "k2c_p95": 4794
+      },
+      {
+        "batch_id": 30,
+        "offset_sec": 151.5,
+        "trigger_ms": 2181,
+        "input_rows": 24937,
+        "backlog": 0,
+        "k2c_p95": 4783
+      },
+      {
+        "batch_id": 31,
+        "offset_sec": 156.5,
+        "trigger_ms": 2099,
+        "input_rows": 24974,
+        "backlog": 0,
+        "k2c_p95": 4790
+      },
+      {
+        "batch_id": 32,
+        "offset_sec": 161.5,
+        "trigger_ms": 2236,
+        "input_rows": 25017,
+        "backlog": 0,
+        "k2c_p95": 4787
+      },
+      {
+        "batch_id": 33,
+        "offset_sec": 166.5,
+        "trigger_ms": 2084,
+        "input_rows": 24978,
+        "backlog": 0,
+        "k2c_p95": 4792
+      },
+      {
+        "batch_id": 34,
+        "offset_sec": 171.5,
+        "trigger_ms": 2071,
+        "input_rows": 25008,
+        "backlog": 0,
+        "k2c_p95": 4789
+      },
+      {
+        "batch_id": 35,
+        "offset_sec": 176.5,
+        "trigger_ms": 2034,
+        "input_rows": 25000,
+        "backlog": 0,
+        "k2c_p95": 4790
+      },
+      {
+        "batch_id": 36,
+        "offset_sec": 181.5,
+        "trigger_ms": 2557,
+        "input_rows": 24986,
+        "backlog": 0,
+        "k2c_p95": 4785
+      },
+      {
+        "batch_id": 37,
+        "offset_sec": 186.5,
+        "trigger_ms": 2016,
+        "input_rows": 25011,
+        "backlog": 0,
+        "k2c_p95": 4788
+      },
+      {
+        "batch_id": 38,
+        "offset_sec": 191.5,
+        "trigger_ms": 2132,
+        "input_rows": 24990,
+        "backlog": 0,
+        "k2c_p95": 4786
+      },
+      {
+        "batch_id": 39,
+        "offset_sec": 196.5,
+        "trigger_ms": 2055,
+        "input_rows": 24988,
+        "backlog": 0,
+        "k2c_p95": 4788
+      },
+      {
+        "batch_id": 40,
+        "offset_sec": 201.5,
+        "trigger_ms": 2118,
+        "input_rows": 25012,
+        "backlog": 0,
+        "k2c_p95": 4787
+      },
+      {
+        "batch_id": 41,
+        "offset_sec": 206.5,
+        "trigger_ms": 2026,
+        "input_rows": 25009,
+        "backlog": 0,
+        "k2c_p95": 4786
+      },
+      {
+        "batch_id": 42,
+        "offset_sec": 211.5,
+        "trigger_ms": 2076,
+        "input_rows": 24970,
+        "backlog": 0,
+        "k2c_p95": 4789
+      },
+      {
+        "batch_id": 43,
+        "offset_sec": 216.5,
+        "trigger_ms": 2289,
+        "input_rows": 24982,
+        "backlog": 0,
+        "k2c_p95": 4803
+      },
+      {
+        "batch_id": 44,
+        "offset_sec": 221.5,
+        "trigger_ms": 2033,
+        "input_rows": 25004,
+        "backlog": 0,
+        "k2c_p95": 4789
+      },
+      {
+        "batch_id": 45,
+        "offset_sec": 226.5,
+        "trigger_ms": 1971,
+        "input_rows": 24973,
+        "backlog": 0,
+        "k2c_p95": 4783
+      },
+      {
+        "batch_id": 46,
+        "offset_sec": 231.5,
+        "trigger_ms": 2265,
+        "input_rows": 25026,
+        "backlog": 0,
+        "k2c_p95": 4790
+      },
+      {
+        "batch_id": 47,
+        "offset_sec": 236.5,
+        "trigger_ms": 2053,
+        "input_rows": 24991,
+        "backlog": 0,
+        "k2c_p95": 4795
+      },
+      {
+        "batch_id": 48,
+        "offset_sec": 241.5,
+        "trigger_ms": 2168,
+        "input_rows": 25017,
+        "backlog": 0,
+        "k2c_p95": 4783
+      },
+      {
+        "batch_id": 49,
+        "offset_sec": 246.5,
+        "trigger_ms": 2070,
+        "input_rows": 24971,
+        "backlog": 0,
+        "k2c_p95": 4783
+      },
+      {
+        "batch_id": 50,
+        "offset_sec": 251.5,
+        "trigger_ms": 2164,
+        "input_rows": 25020,
+        "backlog": 0,
+        "k2c_p95": 4797
+      },
+      {
+        "batch_id": 51,
+        "offset_sec": 256.5,
+        "trigger_ms": 2013,
+        "input_rows": 24991,
+        "backlog": 0,
+        "k2c_p95": 4788
+      },
+      {
+        "batch_id": 52,
+        "offset_sec": 261.5,
+        "trigger_ms": 2057,
+        "input_rows": 25000,
+        "backlog": 0,
+        "k2c_p95": 4786
+      },
+      {
+        "batch_id": 53,
+        "offset_sec": 266.5,
+        "trigger_ms": 2308,
+        "input_rows": 24999,
+        "backlog": 0,
+        "k2c_p95": 4785
+      },
+      {
+        "batch_id": 54,
+        "offset_sec": 271.5,
+        "trigger_ms": 2116,
+        "input_rows": 24984,
+        "backlog": 0,
+        "k2c_p95": 4786
+      },
+      {
+        "batch_id": 55,
+        "offset_sec": 276.5,
+        "trigger_ms": 2046,
+        "input_rows": 25000,
+        "backlog": 0,
+        "k2c_p95": 4790
+      },
+      {
+        "batch_id": 56,
+        "offset_sec": 281.5,
+        "trigger_ms": 2147,
+        "input_rows": 24998,
+        "backlog": 0,
+        "k2c_p95": 4780
+      },
+      {
+        "batch_id": 57,
+        "offset_sec": 286.5,
+        "trigger_ms": 2049,
+        "input_rows": 24986,
+        "backlog": 0,
+        "k2c_p95": 4788
+      },
+      {
+        "batch_id": 58,
+        "offset_sec": 291.5,
+        "trigger_ms": 2087,
+        "input_rows": 24976,
+        "backlog": 0,
+        "k2c_p95": 4792
+      },
+      {
+        "batch_id": 59,
+        "offset_sec": 296.5,
+        "trigger_ms": 2082,
+        "input_rows": 25011,
+        "backlog": 0,
+        "k2c_p95": 4797
+      },
+      {
+        "batch_id": 60,
+        "offset_sec": 301.5,
+        "trigger_ms": 2781,
+        "input_rows": 28688,
+        "backlog": 0,
+        "k2c_p95": 4759
+      },
+      {
+        "batch_id": 61,
+        "offset_sec": 306.5,
+        "trigger_ms": 2593,
+        "input_rows": 37400,
+        "backlog": 0,
+        "k2c_p95": 4787
+      },
+      {
+        "batch_id": 62,
+        "offset_sec": 311.5,
+        "trigger_ms": 2946,
+        "input_rows": 37507,
+        "backlog": 0,
+        "k2c_p95": 4794
+      },
+      {
+        "batch_id": 63,
+        "offset_sec": 316.5,
+        "trigger_ms": 2751,
+        "input_rows": 37465,
+        "backlog": 0,
+        "k2c_p95": 4793
+      },
+      {
+        "batch_id": 64,
+        "offset_sec": 321.5,
+        "trigger_ms": 2825,
+        "input_rows": 37475,
+        "backlog": 0,
+        "k2c_p95": 4789
+      },
+      {
+        "batch_id": 65,
+        "offset_sec": 326.5,
+        "trigger_ms": 2635,
+        "input_rows": 37462,
+        "backlog": 0,
+        "k2c_p95": 4793
+      },
+      {
+        "batch_id": 66,
+        "offset_sec": 331.5,
+        "trigger_ms": 2613,
+        "input_rows": 37480,
+        "backlog": 0,
+        "k2c_p95": 4790
+      },
+      {
+        "batch_id": 67,
+        "offset_sec": 336.5,
+        "trigger_ms": 2956,
+        "input_rows": 37506,
+        "backlog": 0,
+        "k2c_p95": 4796
+      },
+      {
+        "batch_id": 68,
+        "offset_sec": 341.5,
+        "trigger_ms": 2838,
+        "input_rows": 37454,
+        "backlog": 0,
+        "k2c_p95": 4786
+      },
+      {
+        "batch_id": 69,
+        "offset_sec": 346.5,
+        "trigger_ms": 2844,
+        "input_rows": 37485,
+        "backlog": 0,
+        "k2c_p95": 4792
+      },
+      {
+        "batch_id": 70,
+        "offset_sec": 351.5,
+        "trigger_ms": 3524,
+        "input_rows": 37483,
+        "backlog": 0,
+        "k2c_p95": 4792
+      },
+      {
+        "batch_id": 71,
+        "offset_sec": 356.5,
+        "trigger_ms": 2523,
+        "input_rows": 37401,
+        "backlog": 0,
+        "k2c_p95": 4795
+      },
+      {
+        "batch_id": 72,
+        "offset_sec": 361.5,
+        "trigger_ms": 2698,
+        "input_rows": 37518,
+        "backlog": 0,
+        "k2c_p95": 4791
+      },
+      {
+        "batch_id": 73,
+        "offset_sec": 366.5,
+        "trigger_ms": 2526,
+        "input_rows": 37467,
+        "backlog": 0,
+        "k2c_p95": 4789
+      },
+      {
+        "batch_id": 74,
+        "offset_sec": 371.5,
+        "trigger_ms": 3104,
+        "input_rows": 37504,
+        "backlog": 0,
+        "k2c_p95": 4792
+      },
+      {
+        "batch_id": 75,
+        "offset_sec": 376.5,
+        "trigger_ms": 2510,
+        "input_rows": 37457,
+        "backlog": 0,
+        "k2c_p95": 4793
+      },
+      {
+        "batch_id": 76,
+        "offset_sec": 381.5,
+        "trigger_ms": 2752,
+        "input_rows": 37501,
+        "backlog": 0,
+        "k2c_p95": 4782
+      },
+      {
+        "batch_id": 77,
+        "offset_sec": 386.5,
+        "trigger_ms": 2792,
+        "input_rows": 37454,
+        "backlog": 0,
+        "k2c_p95": 4787
+      },
+      {
+        "batch_id": 78,
+        "offset_sec": 391.5,
+        "trigger_ms": 2996,
+        "input_rows": 37508,
+        "backlog": 0,
+        "k2c_p95": 4793
+      },
+      {
+        "batch_id": 79,
+        "offset_sec": 396.5,
+        "trigger_ms": 2556,
+        "input_rows": 37455,
+        "backlog": 0,
+        "k2c_p95": 4783
+      },
+      {
+        "batch_id": 80,
+        "offset_sec": 401.5,
+        "trigger_ms": 3019,
+        "input_rows": 37492,
+        "backlog": 0,
+        "k2c_p95": 4785
+      },
+      {
+        "batch_id": 81,
+        "offset_sec": 406.5,
+        "trigger_ms": 2880,
+        "input_rows": 37418,
+        "backlog": 0,
+        "k2c_p95": 4802
+      },
+      {
+        "batch_id": 82,
+        "offset_sec": 411.5,
+        "trigger_ms": 2690,
+        "input_rows": 37460,
+        "backlog": 0,
+        "k2c_p95": 4787
+      },
+      {
+        "batch_id": 83,
+        "offset_sec": 416.5,
+        "trigger_ms": 2477,
+        "input_rows": 37483,
+        "backlog": 0,
+        "k2c_p95": 4799
+      },
+      {
+        "batch_id": 84,
+        "offset_sec": 421.5,
+        "trigger_ms": 3060,
+        "input_rows": 37453,
+        "backlog": 0,
+        "k2c_p95": 4781
+      },
+      {
+        "batch_id": 85,
+        "offset_sec": 426.5,
+        "trigger_ms": 2612,
+        "input_rows": 37387,
+        "backlog": 0,
+        "k2c_p95": 4792
+      },
+      {
+        "batch_id": 86,
+        "offset_sec": 431.5,
+        "trigger_ms": 2564,
+        "input_rows": 37483,
+        "backlog": 0,
+        "k2c_p95": 4787
+      },
+      {
+        "batch_id": 87,
+        "offset_sec": 436.5,
+        "trigger_ms": 2373,
+        "input_rows": 37480,
+        "backlog": 0,
+        "k2c_p95": 4787
+      },
+      {
+        "batch_id": 88,
+        "offset_sec": 441.5,
+        "trigger_ms": 2785,
+        "input_rows": 37524,
+        "backlog": 0,
+        "k2c_p95": 4794
+      },
+      {
+        "batch_id": 89,
+        "offset_sec": 446.5,
+        "trigger_ms": 2566,
+        "input_rows": 37459,
+        "backlog": 0,
+        "k2c_p95": 4784
+      },
+      {
+        "batch_id": 90,
+        "offset_sec": 451.5,
+        "trigger_ms": 2447,
+        "input_rows": 37502,
+        "backlog": 0,
+        "k2c_p95": 4781
+      },
+      {
+        "batch_id": 91,
+        "offset_sec": 456.5,
+        "trigger_ms": 2844,
+        "input_rows": 37487,
+        "backlog": 0,
+        "k2c_p95": 4785
+      },
+      {
+        "batch_id": 92,
+        "offset_sec": 461.5,
+        "trigger_ms": 2605,
+        "input_rows": 37446,
+        "backlog": 0,
+        "k2c_p95": 4787
+      },
+      {
+        "batch_id": 93,
+        "offset_sec": 466.5,
+        "trigger_ms": 2418,
+        "input_rows": 37514,
+        "backlog": 0,
+        "k2c_p95": 4790
+      },
+      {
+        "batch_id": 94,
+        "offset_sec": 471.5,
+        "trigger_ms": 2599,
+        "input_rows": 37480,
+        "backlog": 0,
+        "k2c_p95": 4786
+      },
+      {
+        "batch_id": 95,
+        "offset_sec": 476.5,
+        "trigger_ms": 2594,
+        "input_rows": 37497,
+        "backlog": 0,
+        "k2c_p95": 4818
+      },
+      {
+        "batch_id": 96,
+        "offset_sec": 481.5,
+        "trigger_ms": 2770,
+        "input_rows": 37481,
+        "backlog": 0,
+        "k2c_p95": 4785
+      },
+      {
+        "batch_id": 97,
+        "offset_sec": 486.5,
+        "trigger_ms": 4608,
+        "input_rows": 37520,
+        "backlog": 0,
+        "k2c_p95": 4799
+      },
+      {
+        "batch_id": 98,
+        "offset_sec": 491.5,
+        "trigger_ms": 3235,
+        "input_rows": 31947,
+        "backlog": 0,
+        "k2c_p95": 4821
+      },
+      {
+        "batch_id": 99,
+        "offset_sec": 496.5,
+        "trigger_ms": 2618,
+        "input_rows": 37370,
+        "backlog": 0,
+        "k2c_p95": 4781
+      },
+      {
+        "batch_id": 100,
+        "offset_sec": 501.5,
+        "trigger_ms": 2732,
+        "input_rows": 37491,
+        "backlog": 0,
+        "k2c_p95": 4792
+      },
+      {
+        "batch_id": 101,
+        "offset_sec": 506.5,
+        "trigger_ms": 2586,
+        "input_rows": 37477,
+        "backlog": 0,
+        "k2c_p95": 4786
+      },
+      {
+        "batch_id": 102,
+        "offset_sec": 511.5,
+        "trigger_ms": 2748,
+        "input_rows": 37501,
+        "backlog": 0,
+        "k2c_p95": 4788
+      },
+      {
+        "batch_id": 103,
+        "offset_sec": 516.5,
+        "trigger_ms": 2653,
+        "input_rows": 37472,
+        "backlog": 0,
+        "k2c_p95": 4788
+      },
+      {
+        "batch_id": 104,
+        "offset_sec": 521.5,
+        "trigger_ms": 2816,
+        "input_rows": 37516,
+        "backlog": 0,
+        "k2c_p95": 4786
+      },
+      {
+        "batch_id": 105,
+        "offset_sec": 526.5,
+        "trigger_ms": 3037,
+        "input_rows": 37195,
+        "backlog": 0,
+        "k2c_p95": 4783
+      },
+      {
+        "batch_id": 106,
+        "offset_sec": 531.5,
+        "trigger_ms": 2625,
+        "input_rows": 37476,
+        "backlog": 0,
+        "k2c_p95": 4784
+      },
+      {
+        "batch_id": 107,
+        "offset_sec": 536.5,
+        "trigger_ms": 2732,
+        "input_rows": 37423,
+        "backlog": 0,
+        "k2c_p95": 4797
+      },
+      {
+        "batch_id": 108,
+        "offset_sec": 541.5,
+        "trigger_ms": 2677,
+        "input_rows": 37514,
+        "backlog": 0,
+        "k2c_p95": 4790
+      },
+      {
+        "batch_id": 109,
+        "offset_sec": 546.5,
+        "trigger_ms": 2605,
+        "input_rows": 37421,
+        "backlog": 0,
+        "k2c_p95": 4787
+      },
+      {
+        "batch_id": 110,
+        "offset_sec": 551.5,
+        "trigger_ms": 2700,
+        "input_rows": 37486,
+        "backlog": 0,
+        "k2c_p95": 4794
+      },
+      {
+        "batch_id": 111,
+        "offset_sec": 556.5,
+        "trigger_ms": 2580,
+        "input_rows": 37537,
+        "backlog": 0,
+        "k2c_p95": 4787
+      },
+      {
+        "batch_id": 112,
+        "offset_sec": 561.5,
+        "trigger_ms": 3136,
+        "input_rows": 37459,
+        "backlog": 0,
+        "k2c_p95": 4778
+      },
+      {
+        "batch_id": 113,
+        "offset_sec": 566.5,
+        "trigger_ms": 2879,
+        "input_rows": 37240,
+        "backlog": 0,
+        "k2c_p95": 4791
+      },
+      {
+        "batch_id": 114,
+        "offset_sec": 571.5,
+        "trigger_ms": 2582,
+        "input_rows": 37332,
+        "backlog": 0,
+        "k2c_p95": 4790
+      },
+      {
+        "batch_id": 115,
+        "offset_sec": 576.5,
+        "trigger_ms": 2564,
+        "input_rows": 37494,
+        "backlog": 0,
+        "k2c_p95": 4789
+      },
+      {
+        "batch_id": 116,
+        "offset_sec": 581.5,
+        "trigger_ms": 2621,
+        "input_rows": 37478,
+        "backlog": 0,
+        "k2c_p95": 4786
+      },
+      {
+        "batch_id": 117,
+        "offset_sec": 586.5,
+        "trigger_ms": 2620,
+        "input_rows": 37480,
+        "backlog": 0,
+        "k2c_p95": 4788
+      },
+      {
+        "batch_id": 118,
+        "offset_sec": 591.5,
+        "trigger_ms": 2670,
+        "input_rows": 37502,
+        "backlog": 0,
+        "k2c_p95": 4783
+      },
+      {
+        "batch_id": 119,
+        "offset_sec": 596.5,
+        "trigger_ms": 2972,
+        "input_rows": 37484,
+        "backlog": 0,
+        "k2c_p95": 4800
+      },
+      {
+        "batch_id": 120,
+        "offset_sec": 601.5,
+        "trigger_ms": 2256,
+        "input_rows": 26114,
+        "backlog": 0,
+        "k2c_p95": 4856
+      }
+    ]
+  },
+  "peak_actions_ms": {
+    "input": {
+      "n": 59,
+      "avg": 37370.2,
+      "p95": 37520,
+      "p99": 37537
+    },
+    "trigger": {
+      "n": 59,
+      "avg": 2767.5,
+      "p95": 3235,
+      "p99": 4608
+    },
+    "classify": {
+      "n": 59,
+      "avg": 1773.6,
+      "p95": 2076.6,
+      "p99": 3248.7
+    },
+    "jdbc": {
+      "n": 59,
+      "avg": 728.8,
+      "p95": 987.3,
+      "p99": 1098.4
+    },
+    "dlq": {
+      "n": 59,
+      "avg": 173.3,
+      "p95": 256.0,
+      "p99": 298.4
+    }
+  },
+  "selected_batch_ids": [
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+  ],
+  "spark_batch_totals": {
+    "input_rows": 3740350,
+    "order_rows": 3179752,
+    "excluded_rows": 373567,
+    "dlq_rows": 187031
+  },
+  "orders": [
+    {
+      "rows": 3179752,
+      "distinct_offsets": 3179752,
+      "distinct_event_ids": 3179752
+    }
+  ],
+  "generator_final": [
+    {
+      "worker": 0,
+      "status": "completed",
+      "elapsed_sec": 600.01,
+      "target_eps": {
+        "path": "/home/kang/projects/log-etlm-2-diagram3/apps/log_generator/profiles/steady.csv",
+        "segments": [
+          {
+            "duration_sec": 300,
+            "eps": 2500,
+            "label": "base"
+          },
+          {
+            "duration_sec": 300,
+            "eps": 3750,
+            "label": "peak"
+          }
+        ]
+      },
+      "actual_eps": 3116.6,
+      "events_written": 1869978,
+      "payload_bytes": 1483518391,
+      "payload_bytes_per_sec": 2472489.5,
+      "payload_avg": 793.3,
+      "payload_max": 898,
+      "kinds": {
+        "normal_order": {
+          "count": 1589697,
+          "avg": 865.4,
+          "max": 887
+        },
+        "health_check": {
+          "count": 186503,
+          "avg": 149.0,
+          "max": 149
+        },
+        "invalid_order": {
+          "count": 93778,
+          "avg": 852.4,
+          "max": 898
+        }
+      },
+      "anomalies": {
+        "malformed_json": 31304,
+        "missing_order_id": 31229,
+        "invalid_amount_type": 31245
+      },
+      "output_errors": 0,
+      "kafka": {
+        "generated": 1869978,
+        "queued": 1869978,
+        "acked": 1869978,
+        "failed": 0,
+        "undelivered": 0,
+        "ack_eps": 3116.5,
+        "interval_ack_eps": 3719.3,
+        "queue_len": 0,
+        "acks": "all",
+        "linger_ms": 5,
+        "compression": "lz4",
+        "ack_latency_ms": {
+          "p50": 5.8,
+          "p95": 7.6,
+          "p99": 13.6
+        },
+        "gen_to_kafka_ms": {
+          "p50": 5,
+          "p95": 6,
+          "p99": 9
+        },
+        "gen_to_kafka_samples": 1838674,
+        "gen_to_kafka_negative": 0,
+        "gen_to_kafka_min": 0,
+        "gen_to_kafka_unparseable": 31304,
+        "timestamp_not_log_append_time": 0,
+        "client_errors": 0,
+        "retries": 0,
+        "tx_errors": 0
+      },
+      "producer_stats": {
+        "run_id": "f539efb0417a47f690dbd3b61d9796ba",
+        "failed_rows": 0
+      }
+    },
+    {
+      "worker": 1,
+      "status": "completed",
+      "elapsed_sec": 600.073,
+      "target_eps": {
+        "path": "/home/kang/projects/log-etlm-2-diagram3/apps/log_generator/profiles/steady.csv",
+        "segments": [
+          {
+            "duration_sec": 300,
+            "eps": 2500,
+            "label": "base"
+          },
+          {
+            "duration_sec": 300,
+            "eps": 3750,
+            "label": "peak"
+          }
+        ]
+      },
+      "actual_eps": 3116.9,
+      "events_written": 1870372,
+      "payload_bytes": 1483455814,
+      "payload_bytes_per_sec": 2472123.5,
+      "payload_avg": 793.1,
+      "payload_max": 898,
+      "kinds": {
+        "normal_order": {
+          "count": 1590055,
+          "avg": 865.4,
+          "max": 887
+        },
+        "health_check": {
+          "count": 187064,
+          "avg": 149.0,
+          "max": 149
+        },
+        "invalid_order": {
+          "count": 93253,
+          "avg": 852.4,
+          "max": 898
+        }
+      },
+      "anomalies": {
+        "malformed_json": 31130,
+        "missing_order_id": 31064,
+        "invalid_amount_type": 31059
+      },
+      "output_errors": 0,
+      "kafka": {
+        "generated": 1870372,
+        "queued": 1870372,
+        "acked": 1870372,
+        "failed": 0,
+        "undelivered": 0,
+        "ack_eps": 3116.9,
+        "interval_ack_eps": 3499.8,
+        "queue_len": 0,
+        "acks": "all",
+        "linger_ms": 5,
+        "compression": "lz4",
+        "ack_latency_ms": {
+          "p50": 5.8,
+          "p95": 7.6,
+          "p99": 14.0
+        },
+        "gen_to_kafka_ms": {
+          "p50": 5,
+          "p95": 6,
+          "p99": 9
+        },
+        "gen_to_kafka_samples": 1839242,
+        "gen_to_kafka_negative": 0,
+        "gen_to_kafka_min": 0,
+        "gen_to_kafka_unparseable": 31130,
+        "timestamp_not_log_append_time": 0,
+        "client_errors": 0,
+        "retries": 0,
+        "tx_errors": 0
+      },
+      "producer_stats": {
+        "run_id": "49ad5e2f4727485d8614630c7b83a544",
+        "failed_rows": 0
+      }
+    }
+  ],
+  "generator_exit": 0,
+  "failed_attempts": [],
+  "query_runs": [
+    {
+      "n": 1
+    }
+  ],
+  "offsets_before": {
+    "raw.diagram3.steady.20261208": [
+      "raw.diagram3.steady.20261208:0:0",
+      "raw.diagram3.steady.20261208:1:0",
+      "raw.diagram3.steady.20261208:2:0"
+    ],
+    "dlq.diagram3.steady.20261208": [
+      "dlq.diagram3.steady.20261208:0:0"
+    ]
+  },
+  "offsets_after": {
+    "raw.diagram3.steady.20261208": [
+      "raw.diagram3.steady.20261208:0:1247343",
+      "raw.diagram3.steady.20261208:1:1244270",
+      "raw.diagram3.steady.20261208:2:1248737"
+    ],
+    "dlq.diagram3.steady.20261208": [
+      "dlq.diagram3.steady.20261208:0:187031"
+    ]
+  }
+}

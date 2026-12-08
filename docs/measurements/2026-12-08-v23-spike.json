@@ -1,0 +1,221 @@
+{
+  "v23-spike": {
+    "selected_batches": 21,
+    "per_input_batches": 20,
+    "input": {
+      "avg": 61849.8,
+      "p95": 64999,
+      "n": 21
+    },
+    "trigger": {
+      "avg": 7090.6,
+      "p95": 13144,
+      "n": 21
+    },
+    "classify": {
+      "avg": 4398.7,
+      "p95": 7889.2,
+      "n": 21
+    },
+    "jdbc": {
+      "avg": 1948.9,
+      "p95": 3550.4,
+      "n": 21
+    },
+    "dlq": {
+      "avg": 485.0,
+      "p95": 1054.3,
+      "n": 21
+    },
+    "per_input_us": {
+      "classify": {
+        "avg": 70.6,
+        "p95": 121.4,
+        "n": 20
+      },
+      "jdbc": {
+        "avg": 31.5,
+        "p95": 54.6,
+        "n": 20
+      },
+      "dlq": {
+        "avg": 7.8,
+        "p95": 16.2,
+        "n": 20
+      }
+    },
+    "checks": {
+      "generated": 4573371,
+      "acked": 4573371,
+      "failed": 0,
+      "raw_topic_offsets": 4573371,
+      "spark_input_rows": 4573371,
+      "orders": [
+        {
+          "rows": 3887720,
+          "distinct_offsets": 3887720,
+          "distinct_event_ids": 3887720
+        }
+      ],
+      "spark_order_rows": 3887720,
+      "dlq_topic_offsets": 228974,
+      "spark_dlq_rows": 228974,
+      "failed_attempts": 0,
+      "generator_exit": 0,
+      "status": "finished"
+    },
+    "over_5000ms": 16,
+    "max_trigger": 14091,
+    "memory_peak": "2708553728",
+    "host_before": "6.21 8.53 6.80 1/1168 932466",
+    "started_at": "2026-12-08T15:02:47.024+00:00",
+    "finished_at": "2026-12-08T15:16:39.531+00:00",
+    "run_id": "290508ef-3508-4eae-91bf-87727202e835"
+  },
+  "v23-spike2": {
+    "selected_batches": 30,
+    "per_input_batches": 30,
+    "input": {
+      "avg": 59133.6,
+      "p95": 59948,
+      "n": 30
+    },
+    "trigger": {
+      "avg": 3753.4,
+      "p95": 4396,
+      "n": 30
+    },
+    "classify": {
+      "avg": 2308.0,
+      "p95": 2755.0,
+      "n": 30
+    },
+    "jdbc": {
+      "avg": 1142.3,
+      "p95": 1405.5,
+      "n": 30
+    },
+    "dlq": {
+      "avg": 209.0,
+      "p95": 298.9,
+      "n": 30
+    },
+    "per_input_us": {
+      "classify": {
+        "avg": 39.0,
+        "p95": 46.0,
+        "n": 30
+      },
+      "jdbc": {
+        "avg": 19.3,
+        "p95": 23.8,
+        "n": 30
+      },
+      "dlq": {
+        "avg": 3.5,
+        "p95": 5.0,
+        "n": 30
+      }
+    },
+    "checks": {
+      "generated": 4784388,
+      "acked": 4784388,
+      "failed": 0,
+      "raw_topic_offsets": 4784388,
+      "spark_input_rows": 4784388,
+      "orders": [
+        {
+          "rows": 4067257,
+          "distinct_offsets": 4067257,
+          "distinct_event_ids": 4067257
+        }
+      ],
+      "spark_order_rows": 4067257,
+      "dlq_topic_offsets": 239368,
+      "spark_dlq_rows": 239368,
+      "failed_attempts": 0,
+      "generator_exit": 0,
+      "status": "finished"
+    },
+    "over_5000ms": 0,
+    "max_trigger": 4404,
+    "memory_peak": "2713481216",
+    "host_before": "3.61 5.55 6.47 1/1191 943651",
+    "started_at": "2026-12-08T15:16:51.525+00:00",
+    "finished_at": "2026-12-08T15:30:37.974+00:00",
+    "run_id": "96540019-5595-4b0e-991c-e78dc3f87074"
+  },
+  "v23-spike3": {
+    "selected_batches": 30,
+    "per_input_batches": 29,
+    "input": {
+      "avg": 58980.7,
+      "p95": 59986,
+      "n": 30
+    },
+    "trigger": {
+      "avg": 3893.9,
+      "p95": 4505,
+      "n": 30
+    },
+    "classify": {
+      "avg": 2398.2,
+      "p95": 2674.6,
+      "n": 30
+    },
+    "jdbc": {
+      "avg": 1183.0,
+      "p95": 1589.7,
+      "n": 30
+    },
+    "dlq": {
+      "avg": 221.1,
+      "p95": 369.9,
+      "n": 30
+    },
+    "per_input_us": {
+      "classify": {
+        "avg": 40.4,
+        "p95": 44.6,
+        "n": 29
+      },
+      "jdbc": {
+        "avg": 19.9,
+        "p95": 26.5,
+        "n": 29
+      },
+      "dlq": {
+        "avg": 3.7,
+        "p95": 6.2,
+        "n": 29
+      }
+    },
+    "checks": {
+      "generated": 4792594,
+      "acked": 4792594,
+      "failed": 0,
+      "raw_topic_offsets": 4792594,
+      "spark_input_rows": 4792594,
+      "orders": [
+        {
+          "rows": 4074303,
+          "distinct_offsets": 4074303,
+          "distinct_event_ids": 4074303
+        }
+      ],
+      "spark_order_rows": 4074303,
+      "dlq_topic_offsets": 239728,
+      "spark_dlq_rows": 239728,
+      "failed_attempts": 0,
+      "generator_exit": 0,
+      "status": "finished"
+    },
+    "over_5000ms": 0,
+    "max_trigger": 4520,
+    "memory_peak": "2642579456",
+    "host_before": "0.92 2.49 4.20 2/1185 954646",
+    "started_at": "2026-12-08T15:32:31.682+00:00",
+    "finished_at": "2026-12-08T15:46:12.768+00:00",
+    "run_id": "60cc8f5d-e52d-46af-9cc6-e04a4289b751"
+  }
+}

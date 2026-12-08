@@ -1,0 +1,26 @@
+
+==================================== ERRORS ====================================
+________________ ERROR collecting tests/test_streaming_spark.py ________________
+ImportError while importing test module '/opt/app/apps/streaming/tests/test_streaming_spark.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.10/importlib/__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests/test_streaming_spark.py:10: in <module>
+    from pyspark.sql import functions as F
+E   ModuleNotFoundError: No module named 'pyspark'
+=============================== warnings summary ===============================
+../../../../usr/local/lib/python3.10/dist-packages/_pytest/cacheprovider.py:487
+  /usr/local/lib/python3.10/dist-packages/_pytest/cacheprovider.py:487: PytestCacheWarning: could not create cache path /opt/app/apps/streaming/.pytest_cache/v/cache/nodeids: [Errno 30] Read-only file system: '/opt/app/apps/streaming/pytest-cache-files-t_yeng8_'
+    config.cache.set("cache/nodeids", sorted(str(n) for n in self.cached_nodeids))
+
+../../../../usr/local/lib/python3.10/dist-packages/_pytest/cacheprovider.py:439
+  /usr/local/lib/python3.10/dist-packages/_pytest/cacheprovider.py:439: PytestCacheWarning: could not create cache path /opt/app/apps/streaming/.pytest_cache/v/cache/lastfailed: [Errno 30] Read-only file system: '/opt/app/apps/streaming/pytest-cache-files-orcdko45'
+    config.cache.set("cache/lastfailed", current_lastfailed)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+ERROR tests/test_streaming_spark.py
+2 warnings, 1 error in 0.13s
+ERROR: found no collectors for /opt/app/apps/streaming/tests/test_streaming_spark.py::test_혼합_경로와_기존_경로의_출력이_같다
+

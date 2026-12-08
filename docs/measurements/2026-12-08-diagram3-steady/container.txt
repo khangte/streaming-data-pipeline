@@ -1,0 +1,1 @@
+["/opt/spark/bin/spark-submit","--master","local[3]","--driver-memory","1536m","/opt/app/apps/streaming/src/streaming/main.py"] 4000000000 3221225472 sha256:c368ca6d8dfe639a080a76fa869487af978a9ab982a03960def26378b3a975e2

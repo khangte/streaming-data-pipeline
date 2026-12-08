@@ -1,0 +1,225 @@
+{
+  "source": "/home/kang/projects/log-etlm-2/docs/measurements/2026-12-07-jdbc-decomp-steady",
+  "spark_run_id": "bae49624-4fb9-4992-af6a-dd8fd1a47bb5",
+  "generator_ids": [
+    "3cd90d3908f7409fa14a6e2e2d54007a",
+    "ae370fe1b3524a3fa51530a333c706ae"
+  ],
+  "t0_utc": "2026-12-07 10:37:22.744",
+  "peak_segment": {
+    "label": "peak",
+    "target_eps": 7500,
+    "start_sec": 300,
+    "end_sec": 600,
+    "judged_from_sec": 300,
+    "producer_rows": 300,
+    "generated_eps": 7451,
+    "acked_eps": 7451,
+    "ack_p95_max_ms": 93.4,
+    "ack_p95_over_limit_rows": 0,
+    "ack_p95_ok_ratio": 1.0,
+    "queue_max": 498,
+    "batches": 59,
+    "input_rows": 2197898,
+    "trigger_avg_ms": 2795,
+    "trigger_p99_ms": 7218,
+    "trigger_max_ms": 7218,
+    "trigger_over_5s": 1,
+    "throughput_eps": 13328,
+    "backlog_max": 0,
+    "backlog_last60_max": 0,
+    "backlog_slope_per_sec": 0.0,
+    "backlog_carried_batches": 0,
+    "e2e_sec": {
+      "rows": 1900139,
+      "p50": 4.72,
+      "p95": 7.17,
+      "p99": 9.66,
+      "max": 11.46,
+      "over10": 14724
+    },
+    "judgement": {
+      "generation": true,
+      "trigger_p99": false,
+      "e2e_p99": true,
+      "backlog": true
+    }
+  },
+  "batch_ids": [
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+  ],
+  "batches_found_in_analyze": 59,
+  "actions_ms": {
+    "input": {
+      "n": 59,
+      "avg": 37252.5,
+      "p95": 37530,
+      "p99": 47656,
+      "max": 47656
+    },
+    "trigger": {
+      "n": 59,
+      "avg": 2795.2,
+      "p95": 3786,
+      "p99": 7218,
+      "max": 7218
+    },
+    "classify": {
+      "n": 59,
+      "avg": 1518.4,
+      "p95": 2101.3,
+      "p99": 4296.3,
+      "max": 4296.3
+    },
+    "jdbc": {
+      "n": 59,
+      "avg": 1037.5,
+      "p95": 1556.7,
+      "p99": 2060.9,
+      "max": 2060.9
+    },
+    "dlq": {
+      "n": 59,
+      "avg": 147.4,
+      "p95": 192.6,
+      "p99": 386.8,
+      "max": 386.8
+    }
+  },
+  "over_3500": [
+    {
+      "batch": 61,
+      "trig": 7218,
+      "cls": 4296.3,
+      "ow": 2060.9,
+      "dw": 386.8,
+      "n": 37530
+    },
+    {
+      "batch": 62,
+      "trig": 4647,
+      "cls": 3098.5,
+      "ow": 1249.1,
+      "dw": 169.3,
+      "n": 47656
+    },
+    {
+      "batch": 93,
+      "trig": 3786,
+      "cls": 2011.7,
+      "ow": 1558.1,
+      "dw": 122.0,
+      "n": 37513
+    },
+    {
+      "batch": 95,
+      "trig": 3551,
+      "cls": 1935.0,
+      "ow": 1412.2,
+      "dw": 129.9,
+      "n": 37482
+    },
+    {
+      "batch": 97,
+      "trig": 3680,
+      "cls": 2101.3,
+      "ow": 1325.3,
+      "dw": 165.8,
+      "n": 37411
+    },
+    {
+      "batch": 100,
+      "trig": 3584,
+      "cls": 1844.8,
+      "ow": 1556.7,
+      "dw": 112.1,
+      "n": 37508
+    }
+  ],
+  "trigger_without_61_62": {
+    "n": 57,
+    "avg": 2685.1,
+    "p95": 3584,
+    "p99": 3786,
+    "max": 3786
+  },
+  "all_96_trigger": {
+    "n": 96,
+    "avg": 2513.2,
+    "p95": 3584,
+    "p99": 7218,
+    "max": 7218
+  },
+  "segments_summary": [
+    {
+      "label": "base",
+      "target_eps": 5000,
+      "batches": 35,
+      "trigger_ms": null
+    },
+    {
+      "label": "peak",
+      "target_eps": 7500,
+      "batches": 59,
+      "trigger_ms": null
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+{
+  "status": "finished",
+  "spark_run_id": "778ca74d-5748-4f4a-9ad0-7266ba3458d1",
+  "selected_batches": 30,
+  "spike": {
+    "trigger": {
+      "avg": 3716.8,
+      "p95": 4380,
+      "n": 30
+    },
+    "classify": {
+      "avg": 2369.2,
+      "p95": 2927.0,
+      "n": 30
+    },
+    "jdbc": {
+      "avg": 1070.9,
+      "p95": 1222.8,
+      "n": 30
+    },
+    "dlq": {
+      "avg": 188.3,
+      "p95": 257.8,
+      "n": 30
+    }
+  },
+  "batch_totals": {
+    "input_rows": 4792404,
+    "order_rows": 4074145,
+    "excluded_rows": 478538,
+    "dlq_rows": 239721
+  },
+  "orders": [
+    {
+      "rows": 4074145,
+      "distinct_offsets": 4074145
+    }
+  ],
+  "failed_attempts": [],
+  "producer": [
+    {
+      "run_id": "b8a76b7d2aaa49e59c5f71a2fedb27d6",
+      "target_eps": 2500,
+      "intervals": 600,
+      "generated": 1498627,
+      "acked": 1498663,
+      "failed": 0
+    },
+    {
+      "run_id": "b8a76b7d2aaa49e59c5f71a2fedb27d6",
+      "target_eps": 6000,
+      "intervals": 150,
+      "generated": 897758,
+      "acked": 897722,
+      "failed": 0
+    },
+    {
+      "run_id": "bc353f0c94a24c54befaae2ddfca3300",
+      "target_eps": 2500,
+      "intervals": 600,
+      "generated": 1498271,
+      "acked": 1498271,
+      "failed": 0
+    },
+    {
+      "run_id": "bc353f0c94a24c54befaae2ddfca3300",
+      "target_eps": 6000,
+      "intervals": 150,
+      "generated": 897748,
+      "acked": 897748,
+      "failed": 0
+    }
+  ],
+  "generator_final": [
+    {
+      "worker": 0,
+      "status": "completed",
+      "elapsed_sec": 750.075,
+      "target_eps": {
+        "path": "/home/kang/projects/log-etlm-2-diagram3/apps/log_generator/profiles/spike.csv",
+        "segments": [
+          {
+            "duration_sec": 300,
+            "eps": 2500,
+            "label": "warmup"
+          },
+          {
+            "duration_sec": 150,
+            "eps": 6000,
+            "label": "spike"
+          },
+          {
+            "duration_sec": 300,
+            "eps": 2500,
+            "label": "recovery"
+          }
+        ]
+      },
+      "actual_eps": 3194.4,
+      "events_written": 2396019,
+      "payload_bytes": 1900808779,
+      "payload_bytes_per_sec": 2534157.6,
+      "payload_avg": 793.3,
+      "payload_max": 898,
+      "kinds": {
+        "normal_order": {
+          "count": 2036918,
+          "avg": 865.4,
+          "max": 887
+        },
+        "health_check": {
+          "count": 239029,
+          "avg": 149.0,
+          "max": 149
+        },
+        "invalid_order": {
+          "count": 120072,
+          "avg": 852.4,
+          "max": 898
+        }
+      },
+      "anomalies": {
+        "malformed_json": 40087,
+        "missing_order_id": 39944,
+        "invalid_amount_type": 40041
+      },
+      "output_errors": 0,
+      "kafka": {
+        "generated": 2396019,
+        "queued": 2396019,
+        "acked": 2396019,
+        "failed": 0,
+        "undelivered": 0,
+        "ack_eps": 3194.3,
+        "interval_ack_eps": 2331.8,
+        "queue_len": 0,
+        "acks": "all",
+        "linger_ms": 5,
+        "compression": "lz4",
+        "ack_latency_ms": {
+          "p50": 5.8,
+          "p95": 7.8,
+          "p99": 13.6
+        },
+        "gen_to_kafka_ms": {
+          "p50": 5,
+          "p95": 6,
+          "p99": 9
+        },
+        "gen_to_kafka_samples": 2355932,
+        "gen_to_kafka_negative": 0,
+        "gen_to_kafka_min": 0,
+        "gen_to_kafka_unparseable": 40087,
+        "timestamp_not_log_append_time": 0,
+        "client_errors": 0,
+        "retries": 0,
+        "tx_errors": 0
+      },
+      "producer_stats": {
+        "run_id": "bc353f0c94a24c54befaae2ddfca3300",
+        "failed_rows": 0
+      }
+    },
+    {
+      "worker": 1,
+      "status": "completed",
+      "elapsed_sec": 750.075,
+      "target_eps": {
+        "path": "/home/kang/projects/log-etlm-2-diagram3/apps/log_generator/profiles/spike.csv",
+        "segments": [
+          {
+            "duration_sec": 300,
+            "eps": 2500,
+            "label": "warmup"
+          },
+          {
+            "duration_sec": 150,
+            "eps": 6000,
+            "label": "spike"
+          },
+          {
+            "duration_sec": 300,
+            "eps": 2500,
+            "label": "recovery"
+          }
+        ]
+      },
+      "actual_eps": 3194.9,
+      "events_written": 2396385,
+      "payload_bytes": 1900770556,
+      "payload_bytes_per_sec": 2534107.9,
+      "payload_avg": 793.2,
+      "payload_max": 898,
+      "kinds": {
+        "normal_order": {
+          "count": 2037227,
+          "avg": 865.4,
+          "max": 887
+        },
+        "health_check": {
+          "count": 239509,
+          "avg": 149.0,
+          "max": 149
+        },
+        "invalid_order": {
+          "count": 119649,
+          "avg": 852.4,
+          "max": 898
+        }
+      },
+      "anomalies": {
+        "malformed_json": 39857,
+        "missing_order_id": 39883,
+        "invalid_amount_type": 39909
+      },
+      "output_errors": 0,
+      "kafka": {
+        "generated": 2396385,
+        "queued": 2396385,
+        "acked": 2396385,
+        "failed": 0,
+        "undelivered": 0,
+        "ack_eps": 3194.8,
+        "interval_ack_eps": 2331.0,
+        "queue_len": 0,
+        "acks": "all",
+        "linger_ms": 5,
+        "compression": "lz4",
+        "ack_latency_ms": {
+          "p50": 5.8,
+          "p95": 7.8,
+          "p99": 13.6
+        },
+        "gen_to_kafka_ms": {
+          "p50": 5,
+          "p95": 6,
+          "p99": 9
+        },
+        "gen_to_kafka_samples": 2356528,
+        "gen_to_kafka_negative": 0,
+        "gen_to_kafka_min": 0,
+        "gen_to_kafka_unparseable": 39857,
+        "timestamp_not_log_append_time": 0,
+        "client_errors": 0,
+        "retries": 0,
+        "tx_errors": 0
+      },
+      "producer_stats": {
+        "run_id": "b8a76b7d2aaa49e59c5f71a2fedb27d6",
+        "failed_rows": 0
+      }
+    }
+  ],
+  "generator_exit": 0,
+  "topic_counts": {
+    "raw.diagram3.20261208": 4792404,
+    "dlq.diagram3.20261208": 239721
+  },
+  "target_5000ms_pass": true,
+  "baselines": {
+    "B1": {
+      "trigger": {
+        "avg": 5591.7,
+        "p50": 5526,
+        "p95": 6184,
+        "max": 6223,
+        "n": 27
+      },
+      "classify": {
+        "avg": 2840.5,
+        "p50": 2853.9,
+        "p95": 3335.6,
+        "max": 3508.0,
+        "n": 27
+      },
+      "jdbc": {
+        "avg": 2122.9,
+        "p50": 2087.4,
+        "p95": 2598.9,
+        "max": 2711.5,
+        "n": 27
+      },
+      "dlq": {
+        "avg": 531.0,
+        "p50": 535.7,
+        "p95": 681.0,
+        "max": 690.3,
+        "n": 27
+      }
+    },
+    "B2": {
+      "trigger": {
+        "avg": 5439.1,
+        "p50": 5311,
+        "p95": 5931,
+        "max": 6558,
+        "n": 27
+      },
+      "classify": {
+        "avg": 2778.2,
+        "p50": 2708.2,
+        "p95": 3279.3,
+        "max": 3305.3,
+        "n": 27
+      },
+      "jdbc": {
+        "avg": 2037.2,
+        "p50": 1966.3,
+        "p95": 2362.6,
+        "max": 2971.5,
+        "n": 27
+      },
+      "dlq": {
+        "avg": 540.2,
+        "p50": 529.8,
+        "p95": 691.7,
+        "max": 699.7,
+        "n": 27
+      }
+    }
+  }
+}

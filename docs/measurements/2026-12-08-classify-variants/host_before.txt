@@ -1,0 +1,3 @@
+log-etlm-2-clickhouse-1
+log-etlm-2-kafka-1
+ 17:16:14 up 15:44,  2 users,  load average: 4.04, 3.41, 2.53
